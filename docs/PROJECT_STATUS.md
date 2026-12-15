@@ -4,7 +4,7 @@ Last updated: 2026-12-15
 
 ## Current stage
 
-Working bilingual research preview. The web application, content records, grounded guide, learning paths and contribution review demo run from this repository. A static reading edition is published to GitHub Pages by `.github/workflows/pages.yml`; the server edition (guide API, contribution review API) runs locally and still has no production hosting. No user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
+Working bilingual research preview. The web application, content records, grounded guide, learning paths and contribution review demo run from this repository. A static reading edition is built for GitHub Pages by `.github/workflows/pages.yml`; the repository's Pages site still needs to be enabled once in Settings before the workflow can deploy. The server edition (guide API, contribution review API) runs locally and still has no production hosting. No user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
 
 ## Shipped in code
 
