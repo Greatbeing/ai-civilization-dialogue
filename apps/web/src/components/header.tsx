@@ -82,7 +82,7 @@ export function Header({
             className="group flex items-center gap-3"
             aria-label={`${BRAND.zh} / ${BRAND.en}`}
           >
-            <BrandMark size={44} />
+            <BrandMark size={40} />
             <span className="hidden flex-col leading-none sm:flex">
               <span className="font-serif text-[17px] tracking-[0.04em] text-ink">
                 {BRAND.zh}
@@ -158,7 +158,7 @@ export function Header({
               onClick={() => setMenuOpen(false)}
               className="flex items-center gap-3"
             >
-              <BrandMark size={44} />
+              <BrandMark size={40} />
               <span className="font-serif text-[17px]">{BRAND.zh}</span>
             </Link>
             <button

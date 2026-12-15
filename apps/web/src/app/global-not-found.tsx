@@ -32,7 +32,7 @@ export default function GlobalNotFound() {
         />
         <main className="wrap flex min-h-screen flex-col justify-center py-16">
           <div className="flex items-center gap-3">
-            <BrandMark size={42} />
+            <BrandMark size={40} />
             <div>
               <p className="font-serif text-[15px] leading-none">东西会客厅</p>
               <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.12em] text-ink-3">
