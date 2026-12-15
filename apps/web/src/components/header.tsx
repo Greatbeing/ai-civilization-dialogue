@@ -60,6 +60,9 @@ export function Header({
     pathname === localePath(locale, path) ||
     pathname.startsWith(`${localePath(locale, path)}/`);
 
+  const isHome =
+    pathname === localePath(locale) || pathname === `${localePath(locale)}/`;
+
   return (
     <>
       <a
@@ -73,7 +76,9 @@ export function Header({
         className={`fixed inset-x-0 top-0 z-[70] transition-all duration-300 ${
           scrolled
             ? "border-b border-line bg-paper/90 backdrop-blur-md"
-            : "border-b border-transparent bg-paper/60 backdrop-blur-sm"
+            : isHome
+              ? "border-b border-transparent bg-transparent"
+              : "border-b border-transparent bg-paper/60 backdrop-blur-sm"
         }`}
       >
         <div className="wrap flex h-[72px] items-center justify-between gap-4">
