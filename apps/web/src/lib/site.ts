@@ -27,6 +27,8 @@ export function formatNumber(locale: Locale, value: number): string {
   return new Intl.NumberFormat(locale === "zh" ? "zh-CN" : "en-GB").format(value);
 }
 
+export const STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+
 export const BRAND = {
   zh: "东西会客厅",
   en: "East-West Commons",
