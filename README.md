@@ -1,102 +1,82 @@
-# AI Civilization Dialogue / AI文明对话
+# 东西会客厅 | East-West Commons
 
-## Project Overview / 项目概述
+> **A global, AI-enabled commons for cross-civilizational understanding and dialogue.**  
+> 一个让不同文明彼此理解、让世界共同参与建设的开放平台。
 
-**English:** This repository is dedicated to AI-enabled cross-civilizational dialogue—research, learning, and translation of Chinese and Western philosophical traditions for mutual understanding. By leveraging modern AI tools while maintaining rigorous scholarly standards, we aim to bridge civilizational divides through thoughtful engagement with classical and contemporary texts.
+**东西会客厅（East-West Commons）** is the public-facing brand of this project. This repository is the collaborative research and engineering home for building it.
 
-**中文:** 本仓库致力于AI赋能的跨文明对话——研究、学习和翻译中西方哲学传统，以促进相互理解。在利用现代AI工具的同时保持严格的学术标准，我们旨在通过深思熟虑地接触经典和当代文本，架起文明之间的桥梁。
+## Why this project
 
-## Mission / 使命
+Language translation alone cannot resolve cultural misunderstanding. Ideas are shaped by history, institutions, religions, philosophical traditions and lived experience. A useful bridge must preserve those contexts while making ideas understandable across audiences.
 
-To foster mutual understanding between Chinese and Western philosophical traditions through AI-assisted research, translation, and dialogue, while preserving the integrity and distinctiveness of each intellectual heritage.
+We are building a platform where people can explore reliable cultural knowledge, compare concepts without flattening their differences, learn through AI-assisted explanations, and engage in respectful dialogue.
 
-促进中西方哲学传统之间的相互理解，通过AI辅助的研究、翻译和对话，同时保护每个知识遗产的完整性和独特性。
+## Mission
 
-## Principles / 原则
+Help people understand civilizations beyond stereotypes and language barriers; help knowledge travel with context; and invite developers, researchers, translators, educators and curious readers worldwide to build the commons together.
 
-1. **Source Fidelity / 源文本忠实性**: Maintain rigorous adherence to original texts, preserving their meaning and context.
-   保持对原始文本的严格忠实，保护其含义和语境。
+## Product pillars
 
-2. **Preserve Conceptual Differences / 保留概念差异**: Acknowledge and maintain fundamental differences between philosophical traditions rather than forcing artificial convergence.
-   承认并保持哲学传统之间的根本差异，而不是强行达成人为的统一。
+1. **Civilization Atlas** — curated, sourced knowledge about traditions, historical contexts, people, texts and concepts.
+2. **AI Thought Bridge** — audience-aware explanations and translations grounded in traceable sources, with uncertainty and conceptual differences made visible.
+3. **Dialogue Commons** — moderated, multilingual conversations, questions, annotations and collaborative interpretation.
+4. **Learning Paths** — structured journeys for readers with different backgrounds, languages and levels of prior knowledge.
+5. **Open Developer Platform** — documented data models, APIs, tools and contribution workflows that let the global community extend the platform.
 
-3. **Two-Way Dialogue / 双向对话**: Engage in genuine two-way exchange where both traditions inform and challenge each other.
-   参与真正的双向交流，其中两个传统相互启发和挑战。
+## Principles
 
-## Workstreams / 工作流
+- **Fidelity before fluency:** preserve the meaning, context and ambiguity of source materials.
+- **Difference before equivalence:** comparisons must not turn resemblance into identity.
+- **Plurality, not essentialism:** no civilization is internally uniform; avoid “East thinks X, West thinks Y” generalizations.
+- **Dialogue, not propaganda:** support reciprocal inquiry, disagreement and correction.
+- **Evidence and provenance:** cite sources, identify interpretive choices, distinguish fact from inference.
+- **Human accountability:** AI assists; people remain responsible for scholarship, moderation and consequential editorial decisions.
+- **Open by design, safe by practice:** welcome contributions while respecting privacy, copyright, security and community standards.
 
-1. **Civilization Studies / 文明研究**: Comparative analysis of civilizational development, values, and worldviews.
-   文明发展的比较分析，价值观和世界观。
+## Initial MVP
 
-2. **Intercultural Communication / 跨文化交际**: Research on effective communication strategies across cultural boundaries.
-   跨文化边界有效交流策略的研究。
+The first release will test one focused experience: **explore a curated concept, understand its source context, compare carefully selected perspectives, ask an AI guide for an audience-aware explanation, and submit a correction or contribution.**
 
-3. **Classical-Text Interpretation / 经典文本解读**: Rigorous interpretation and analysis of foundational texts from both traditions.
-   对两个传统的基础文本进行严格的解读和分析。
+The initial content scope will be deliberately small: selected concepts from the *Analects*, the *Daodejing* and Buddhist thought, alongside carefully sourced comparative materials. Expansion to additional Chinese and non-Chinese traditions will follow research quality and community capacity.
 
-4. **English Thought Translation / 英文思想翻译**: Careful translation of Chinese philosophical concepts into English while preserving their unique meaning.
-   将中国哲学概念仔细翻译成英文，同时保护其独特含义。
+## Workstreams
 
-5. **AI Knowledge and Publishing Tools / AI知识和出版工具**: Development of AI tools for knowledge management, translation assistance, and scholarly publishing.
-   开发用于知识管理、翻译辅助和学术出版的人工智能工具。
+- Product discovery and user research
+- Civilization studies and comparative philosophy
+- Classical texts, translations and interpretation
+- Intercultural communication and learning design
+- AI grounding, retrieval, evaluation and safety
+- Open-source engineering, documentation and community governance
 
-## 12-Month Roadmap / 12个月路线图
+## How to participate
 
-### Q1 (Months 1-3)
-- Establish project infrastructure and guidelines
-- Begin initial text collection and translation
-- Develop preliminary AI-assisted translation workflows
-- 建立项目基础设施和指南
-- 开始初始文本收集和翻译
-- 开发初步的AI辅助翻译工作流程
+The repository is currently being prepared for open collaboration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proposed workflow and [docs/OPEN_SOURCE_GOVERNANCE.md](docs/OPEN_SOURCE_GOVERNANCE.md) for the governance model. Repository visibility and the project’s software/content licenses must be confirmed before public launch.
 
-### Q2 (Months 4-6)
-- Launch first translation projects
-- Initiate comparative studies on key concepts
-- Build knowledge base for cross-civilizational references
-- 启动首批翻译项目
-- 开始关于关键概念的对比研究
-- 建立跨文明参考知识库
+## Project documents
 
-### Q3 (Months 7-9)
-- Publish initial research findings
-- Develop and refine AI tools for translation and analysis
-- Begin collaborative projects with scholars
-- 发布初步研究成果
-- 开发和完善用于翻译和分析的AI工具
-- 开始与学者的合作项目
+- [Brand and positioning](docs/BRAND.md)
+- [Product vision and strategy](docs/PRODUCT_VISION.md)
+- [MVP scope and acceptance criteria](docs/MVP_SCOPE.md)
+- [Content model](docs/CONTENT_MODEL.md)
+- [Research and editorial standards](docs/RESEARCH_STANDARDS.md)
+- [Technical architecture (provisional)](docs/TECHNICAL_ARCHITECTURE.md)
+- [Open-source governance](docs/OPEN_SOURCE_GOVERNANCE.md)
+- [License decision](docs/LICENSE_DECISION.md)
+- [12-month roadmap](docs/ROADMAP.md)
 
-### Q4 (Months 10-12)
-- Complete major translation projects
-- Host virtual dialogue sessions
-- Evaluate and improve project methodologies
-- 完成主要翻译项目
-- 举办虚拟对话会议
-- 评估和改进项目方法
+## Status
 
-## Initial Directory Structure / 初始目录结构建议
+**Stage:** Product definition and foundation.  
+**Not yet launched:** public website, user accounts, AI services, APIs or production infrastructure.
 
-```
-ai-civilization-dialogue/
-├── README.md
-├── docs/
-│   ├── mission.md
-│   └── principles.md
-├── research/
-│   ├── civilization-studies/
-│   ├── intercultural-communication/
-│   └── classical-text-interpretation/
-├── translations/
-│   ├── chinese-to-english/
-│   └── english-to-chinese/
-├── ai-tools/
-│   ├── translation-assistance/
-│   ├── knowledge-management/
-│   └── publishing-tools/
-├── resources/
-│   ├── bibliography/
-│   └── reference-materials/
-└── community/
-    ├── discussions/
-    └── contributions/
-```
+This project will prefer small, verifiable releases over promises of scale. “Billions of people” is the long-term aspiration; trust, usefulness, accessibility and sustained participation are the measures that must earn that scale.
+
+---
+
+**中文简介**
+
+东西会客厅是一个面向全球的AI文明交流平台，致力于让不同文化背景的人跨越语言与认知壁垒，理解彼此的思想、历史与价值观，并共同建设开放、可靠、可持续的知识与对话空间。
+
+我们从中国经典思想的跨文化阐释切入，但坚持双向、多元、平等的文明交流。平台不是简单翻译工具，也不是单向文化宣传渠道，而是由知识图谱、AI思想解释、学习体验、公众对话和全球开发者协作共同构成的开放项目。
+
+**长期愿景：让文明之间的理解像知识一样自由流动。**
