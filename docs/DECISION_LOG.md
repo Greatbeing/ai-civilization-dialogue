@@ -41,7 +41,7 @@ This log records important product, research, architecture and governance decisi
 - Revisit when: An evaluation shows that a constrained model can improve comprehension without weakening citation integrity, and a review workflow exists for its outputs.
 
 ## D-007 — Keep the contribution review store local and explicitly non-production
-- Status: Accepted — 2026-12-15
+- Status: Accepted — 2026-12-15; authentication-related part superseded by D-011.
 - Decision: Demonstrate the submit → review → decision-history state machine with a local JSON file written by the Next.js server routes. Show a persistent in-product notice that the desk is a demo with no authentication, abuse protection or public hosting. Seed contributions are read-only.
 - Rationale: The workflow is part of the MVP hypothesis and should be testable now, but exposing an unauthenticated moderation surface would be irresponsible. A local store keeps the demonstration honest and disposable.
 - Trade-offs: State is per instance, not durable in a hosted deployment; there is a single desk and no roles. It cannot be used for a real community until replaced.
@@ -67,3 +67,17 @@ This log records important product, research, architecture and governance decisi
 - Rationale: Pages is the only hosting available to the repository without a separate account or server credential. A static edition makes the reading experience, comparisons, search, citations and learning paths publicly accessible while keeping the source of truth single. Running the guide in the browser preserves the no-model, no-invented-citation guarantee without a server.
 - Trade-offs: The Pages edition cannot accept contributions or run the JSON API. It duplicates no content, but it does alter two behaviours at build time (`api`/`proxy` removal, `force-dynamic` removal) through a CI script, so the static build must be tested whenever server routes change. Base-path routing means the site is served under a repository subpath rather than a domain root.
 - Revisit when: A Node host with a domain is available for the full app, or GitHub Pages can be replaced by a deployment that supports route handlers and durable moderation storage.
+
+## D-011 — Make review writes fail-closed behind a server operator credential
+- Status: Accepted — 2026-12-15
+- Decision: `POST /api/contributions/[id]/review` returns `503 review_unavailable` unless both `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID` are configured on the server. When configured, it requires a constant-time-compared bearer token and records the actor from `EWC_REVIEWER_ID`; any `actor` in the request body is ignored. The dialogue UI reports the closed state, and an operator enters the token in memory for the session. This supersedes the authentication-related part of D-007.
+- Rationale: The previous review route trusted a client-supplied actor and accepted any request, which made an unauthenticated moderation surface reachable. Fail-closed configuration means the safe state is the default, including on the static Pages edition. Binding the actor to server configuration removes a trivial impersonation path while keeping the demo single-operator and disposable.
+- Trade-offs: A shared operator token is not an account, role model, revocation system or identity provider. It protects a local demonstration, not a public service. There is no tamper-evident audit store, reviewer separation, appeal path or multi-reviewer workflow. The token must be supplied securely at runtime and never committed.
+- Revisit when: A public contribution flow is approved. Replace this bridge with authenticated reviewer accounts, roles, revocation, durable audited storage, rate limiting, spam controls and an appeals process. Do not describe the bridge as production authentication.
+
+## D-012 — Deploy only from `main` and verify every pull request separately
+- Status: Accepted — 2026-12-15
+- Decision: `.github/workflows/pages.yml` deploys on `push` to `main` and manual dispatch only, with a deploy-job guard on `refs/heads/main`; it runs typecheck and tests before building the static artifact. `.github/workflows/ci.yml` runs install, typecheck, tests and a production build on pull requests and non-main branch pushes, with `contents: read`. Pull requests do not publish.
+- Rationale: A branch push previously started a Pages deployment and was stopped only by the environment's branch policy, after the artifact had been uploaded. That is an accidental safeguard, not a deployment policy. Separating verification from publication makes the public site's source branch explicit and ensures a broken branch cannot replace the live edition.
+- Trade-offs: A merged change is not live until the `main` workflow completes. The static build still mutates only its ephemeral workspace, so server routes must remain testable. Branch protection requiring the `verify` check is a repository setting outside this workflow and must be enabled by an administrator; the code cannot enforce it.
+- Revisit when: A staging environment or a multi-environment release process is introduced, or the server edition gets a host with its own deployment policy.

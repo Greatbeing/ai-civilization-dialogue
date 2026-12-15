@@ -128,6 +128,18 @@ describe("provenance integrity", () => {
     }
   });
 
+  it("does not claim external review without named reviewers and a date", () => {
+    for (const concept of concepts) {
+      if (concept.editorial.review_level > 1) {
+        expect(
+          concept.editorial.reviewers?.length ?? 0,
+          `${concept.id} reviewers`,
+        ).toBeGreaterThan(0);
+        expect(concept.editorial.last_reviewed_at, concept.id).toBeTruthy();
+      }
+    }
+  });
+
   it("marks every record as a sourced draft with visible limitations", () => {
     for (const concept of concepts) {
       expect(concept.editorial.review_level).toBeLessThanOrEqual(2);
