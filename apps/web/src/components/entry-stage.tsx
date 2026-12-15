@@ -2,9 +2,7 @@
 
 import { ArrowDown, ArrowRight, Sparkles } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
-import type { MouseEvent as ReactMouseEvent } from "react";
+import { useEffect, useRef } from "react";
 
 import type { Locale } from "@/lib/site";
 import { localePath } from "@/lib/site";
@@ -222,10 +220,7 @@ export function EntryStage({
   corpusMeta,
   inkSrc,
 }: EntryStageProps) {
-  const router = useRouter();
   const sectionRef = useRef<HTMLElement>(null);
-  const timerRef = useRef<number | null>(null);
-  const [entering, setEntering] = useState(false);
   const isZh = locale === "zh";
   const atlasHref = localePath(locale, "/atlas");
   const bridgeHref = localePath(locale, "/bridge");
@@ -260,49 +255,10 @@ export function EntryStage({
     };
   }, []);
 
-  useEffect(() => {
-    const reset = () => {
-      if (timerRef.current) window.clearTimeout(timerRef.current);
-      sectionRef.current?.setAttribute("data-entering", "false");
-      setEntering(false);
-    };
-    window.addEventListener("pageshow", reset);
-    return () => {
-      window.removeEventListener("pageshow", reset);
-      if (timerRef.current) window.clearTimeout(timerRef.current);
-    };
-  }, []);
-
-  const enter = (href: string) => (event: ReactMouseEvent<HTMLAnchorElement>) => {
-    if (
-      event.metaKey ||
-      event.ctrlKey ||
-      event.shiftKey ||
-      event.altKey ||
-      event.button !== 0
-    ) {
-      return;
-    }
-    event.preventDefault();
-
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      router.push(href);
-      return;
-    }
-
-    // Set the attribute synchronously so the zoom starts inside the click
-    // gesture, rather than one React commit later.
-    sectionRef.current?.setAttribute("data-entering", "true");
-    setEntering(true);
-    if (timerRef.current) window.clearTimeout(timerRef.current);
-    timerRef.current = window.setTimeout(() => router.push(href), 700);
-  };
-
   return (
     <section
       ref={sectionRef}
       className="entry relative isolate overflow-hidden border-b border-line"
-      data-entering={entering ? "true" : "false"}
       data-locale={locale}
     >
       <div className="entry-light" aria-hidden="true" />
@@ -387,19 +343,11 @@ export function EntryStage({
           <p className="entry-sub">{copy.sub}</p>
 
           <div className="entry-actions">
-            <Link
-              href={atlasHref}
-              onClick={enter(atlasHref)}
-              className="btn btn-accent entry-cta"
-            >
+            <Link href={atlasHref} className="btn btn-accent entry-cta">
               {copy.atlas}
               <ArrowRight size={15} strokeWidth={1.6} />
             </Link>
-            <Link
-              href={bridgeHref}
-              onClick={enter(bridgeHref)}
-              className="btn btn-ghost"
-            >
+            <Link href={bridgeHref} className="btn btn-ghost">
               {copy.bridge}
               <Sparkles size={14} strokeWidth={1.5} />
             </Link>
