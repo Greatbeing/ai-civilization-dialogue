@@ -1,9 +1,10 @@
 import { concepts, learningPaths } from "@ewc/content";
+import { comparedLabel, comparisonEntries, comparisonQuestion } from "./comparisons";
 import type { Locale } from "./site";
 import { NAV, TRADITIONS, localePath } from "./site";
 
 export interface SearchItem {
-  kind: "concept" | "path" | "page";
+  kind: "concept" | "path" | "page" | "comparison";
   id: string;
   title: string;
   subtitle: string;
@@ -59,6 +60,32 @@ export function buildSearchIndex(locale: Locale): SearchItem[] {
     glyph: TRADITIONS[path.tradition.id]?.glyph,
   }));
 
+  const comparisonItems: SearchItem[] = comparisonEntries.map((entry) => {
+    const compared = comparedLabel(entry, locale);
+    return {
+      kind: "comparison" as const,
+      id: entry.id,
+      title: `${entry.owner.labels[locale]} ↔ ${compared}`,
+      subtitle: comparisonQuestion(entry, locale),
+      href: localePath(locale, `/compare/${entry.id}`),
+      keywords: [
+        entry.owner.labels.zh,
+        entry.owner.labels.en,
+        entry.comparison.compared_concept,
+        entry.comparison.compared_concept_zh,
+        entry.comparison.comparison_question,
+        entry.comparison.comparison_question_zh,
+        ...entry.comparison.similarities,
+        ...entry.comparison.differences,
+        ...entry.comparison.limits_of_analogy,
+      ]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase(),
+      glyph: "↔",
+    };
+  });
+
   const pageItems: SearchItem[] = NAV.map((item) => ({
     kind: "page",
     id: item.key,
@@ -68,5 +95,5 @@ export function buildSearchIndex(locale: Locale): SearchItem[] {
     keywords: `${item.zh} ${item.en} ${item.key}`.toLowerCase(),
   }));
 
-  return [...conceptItems, ...pathItems, ...pageItems];
+  return [...conceptItems, ...comparisonItems, ...pathItems, ...pageItems];
 }

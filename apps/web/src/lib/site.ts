@@ -41,17 +41,18 @@ export const BRAND = {
 
 export const NAV = [
   { key: "atlas", path: "/atlas", zh: "文明图鉴", en: "Atlas", num: "01" },
-  { key: "bridge", path: "/bridge", zh: "思想桥", en: "Bridge", num: "02" },
-  { key: "paths", path: "/paths", zh: "学习路径", en: "Paths", num: "03" },
-  { key: "dialogue", path: "/dialogue", zh: "对话公地", en: "Dialogue", num: "04" },
+  { key: "compare", path: "/compare", zh: "对照", en: "Compare", num: "02" },
+  { key: "bridge", path: "/bridge", zh: "思想桥", en: "Bridge", num: "03" },
+  { key: "paths", path: "/paths", zh: "学习路径", en: "Paths", num: "04" },
+  { key: "dialogue", path: "/dialogue", zh: "对话公地", en: "Dialogue", num: "05" },
   {
     key: "developers",
     path: "/developers",
     zh: "开发者",
     en: "Developers",
-    num: "05",
+    num: "06",
   },
-  { key: "about", path: "/about", zh: "关于", en: "About", num: "06" },
+  { key: "about", path: "/about", zh: "关于", en: "About", num: "07" },
 ] as const;
 
 export type NavKey = (typeof NAV)[number]["key"];

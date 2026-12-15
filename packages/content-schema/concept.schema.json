@@ -366,6 +366,10 @@
             "type": "string",
             "description": "Chinese rendering of the compared concept label."
           },
+          "target_concept_id": {
+            "type": "string",
+            "description": "Optional corpus concept id when the comparandum is itself a record."
+          },
           "comparison_question": {
             "type": "string",
             "minLength": 1

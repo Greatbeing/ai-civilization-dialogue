@@ -83,7 +83,7 @@ export default async function AboutPage({
     <>
       <section className="border-b border-line">
         <div className="wrap py-12 md:py-16">
-          <p className="eyebrow">06 — {isZh ? "关于" : "About"}</p>
+          <p className="eyebrow">07 — {isZh ? "关于" : "About"}</p>
           <h1 className="display mt-5 max-w-3xl text-[clamp(2.6rem,5.2vw,4.6rem)]">
             {isZh ? "把客厅，而不是讲台，放在中心。" : "Put the room, not the lectern, at the centre."}
           </h1>

@@ -93,7 +93,7 @@ export function Header({
             </span>
           </Link>
 
-          <nav aria-label={ui.menu} className="hidden items-center gap-7 lg:flex">
+          <nav aria-label={ui.menu} className="hidden items-center gap-5 lg:flex">
             {NAV.map((item) => {
               const active = isActive(item.path);
               return (

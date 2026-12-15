@@ -6,10 +6,11 @@ This is a decision framework, not a final technology mandate. As of 2026-12-15 t
 ## 0. Implemented pilot (2026-12-15)
 - **Web:** Next.js 16 App Router, React 19, Tailwind CSS 4 with a CSS-first `@theme` token system, local `@fontsource` fonts (no CDN dependency), dark "ink" and light "paper" themes.
 - **Content:** versioned JSON records in `content/`, validated by a JSON Schema plus TypeScript types in `@ewc/content-schema`. No database in the pilot.
+- **Comparison Room:** `/compare` and `/compare/[id]` are a derived view over the comparison fields embedded in concept records. `apps/web/src/lib/comparisons.ts` is the single source of comparison entries; the fourteen dossiers, search index entries, sitemap URLs and static paths are all generated from it, so a comparison cannot drift from the record that owns it. `target_concept_id` links a comparandum to an atlas record when one exists.
 - **Guide:** deterministic bilingual normalisation, lexical retrieval, template composition, citation sealing and abstention in `@ewc/ai-core`. No generative model, no embeddings, no external network call.
 - **API:** stateless `POST /api/guide` with request validation, corpus metadata and per-IP rate limiting.
 - **Contributions:** `POST /api/contributions` and `POST /api/contributions/[id]/review` persist to a local JSON file (`.data/`) to demonstrate the review state machine. This is explicitly not production moderation: no authentication, abuse controls, multilingual moderators or durable hosted storage.
-- **Verification:** 29 automated tests cover content integrity, bilingual alignment, citation integrity, retrieval behaviour, abstention and 30 benchmark cases; `npm run build` prerenders the static pages.
+- **Verification:** 38 automated tests cover content integrity, bilingual alignment, citation integrity, comparison derivation, citation export, retrieval behaviour, abstention and 30 benchmark cases; `npm run build` prerenders 79 static pages across both locales.
 
 Sections 2–5 describe the intended production architecture and remain proposals. Do not read them as claims about the pilot.
 

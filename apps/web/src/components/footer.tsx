@@ -12,7 +12,7 @@ export function Footer({ locale }: { locale: Locale }) {
   const columns = [
     {
       title: isZh ? "探索" : "Explore",
-      links: NAV.filter((item) => ["atlas", "bridge", "paths"].includes(item.key)).map(
+      links: NAV.filter((item) => ["atlas", "compare", "bridge", "paths"].includes(item.key)).map(
         (item) => ({ label: item[locale], href: localePath(locale, item.path) }),
       ),
     },

@@ -589,7 +589,14 @@ export default async function ConceptPage({
                           </a>
                         );
                       })}
-                      <span className="ml-auto font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                      <Link
+                        href={localePath(locale, `/compare/${comparison.id}`)}
+                        className="ml-auto inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-vermilion underline-offset-2 hover:underline"
+                      >
+                        {isZh ? "在对照室细读" : "Read in the Comparison Room"}
+                        <ArrowUpRight size={9} strokeWidth={1.7} />
+                      </Link>
+                      <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
                         {COMPARISON_STATUS[comparison.status]?.[locale]}
                       </span>
                     </div>

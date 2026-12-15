@@ -70,7 +70,7 @@ export default async function DevelopersPage({
         <div className="wrap py-12 md:py-16">
           <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
             <div>
-              <p className="eyebrow">05 — {isZh ? "开发者" : "Developers"}</p>
+              <p className="eyebrow">06 — {isZh ? "开发者" : "Developers"}</p>
               <h1 className="display mt-5 max-w-2xl text-[clamp(2.6rem,5vw,4.4rem)]">
                 {isZh ? "没有魔法，只有可检查的步骤。" : "No magic. Only steps you can check."}
               </h1>

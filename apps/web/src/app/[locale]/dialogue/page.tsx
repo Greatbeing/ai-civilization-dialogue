@@ -55,7 +55,7 @@ export default async function DialoguePage({
         <div className="wrap py-12 md:py-16">
           <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
             <div>
-              <p className="eyebrow">04 — {isZh ? "对话公地" : "Dialogue Commons"}</p>
+              <p className="eyebrow">05 — {isZh ? "对话公地" : "Dialogue Commons"}</p>
               <h1 className="display mt-5 max-w-2xl text-[clamp(2.6rem,5vw,4.4rem)]">
                 {isZh ? "在分歧中，共同校正。" : "Correct one another, in disagreement."}
               </h1>

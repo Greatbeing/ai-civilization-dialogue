@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { concepts, learningPaths } from "@ewc/content";
+import { comparisonEntries } from "@/lib/comparisons";
 import { LOCALES } from "@/lib/site";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://eastwestcommons.org";
@@ -8,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
     "/atlas",
+    "/compare",
     "/bridge",
     "/paths",
     "/dialogue",
@@ -15,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     ...concepts.map((concept) => `/atlas/${concept.id}`),
     ...learningPaths.map((path) => `/paths/${path.id}`),
+    ...comparisonEntries.map((entry) => `/compare/${entry.id}`),
   ];
 
   return LOCALES.flatMap((locale) =>

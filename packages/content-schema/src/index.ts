@@ -134,6 +134,7 @@ export interface Comparison {
   id: string;
   compared_concept: string;
   compared_concept_zh?: string;
+  target_concept_id?: string;
   comparison_question: string;
   comparison_question_zh?: string;
   similarities: string[];

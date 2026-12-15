@@ -13,8 +13,9 @@ Working bilingual research preview. The web application, content records, ground
 - Next.js 16 App Router, React 19 and Tailwind CSS 4 with a paper/ink design-token system.
 - Bilingual routing (`/zh`, `/en`) with cookie- and `Accept-Language`-aware locale proxy, per-page metadata, hreflang alternates, Open Graph, sitemap, robots and a bilingual global 404.
 - Command palette search (`⌘K`), theme toggle with no-flash inline script, responsive header and mobile menu, skip link.
-- Pages: home, atlas index with tradition filters and text search, twelve concept records, three learning paths plus path runner, Thought Bridge console, Dialogue Commons, developer documentation, About.
+- Pages: home, atlas index with tradition filters and text search, twelve concept records, **Comparison Room** index and fourteen comparison dossiers, three learning paths plus path runner, Thought Bridge console, Dialogue Commons, developer documentation, About.
 - Concept records include definition, original passages with translation notes, interpretations, comparisons with required limits of analogy, source ledger with rights status, relations, editorial limits, sticky contents and previous/next paging.
+- Comparison dossiers render each embedded comparison as a standalone reading: the owner record and comparandum side by side, aligned similarities, differences and a vermilion limits-of-analogy panel, the owner's source ledger, status and review metadata, a related-dossier rail, previous/next paging and a citation block (Chicago, BibTeX, permalink, `.bib` download).
 
 ### Content (`content/`)
 
@@ -26,7 +27,7 @@ Working bilingual research preview. The web application, content records, ground
 
 ### Guide and schema (`packages/`)
 
-- `@ewc/content-schema` v0.2.0: TypeScript interfaces plus Draft 2020-12 JSON Schema. Comparisons require at least one limit of analogy.
+- `@ewc/content-schema` v0.2.0: TypeScript interfaces plus Draft 2020-12 JSON Schema. Comparisons require at least one limit of analogy; `target_concept_id` optionally links a comparandum to its own atlas record.
 - `@ewc/ai-core`: deterministic bilingual text normalisation, lexical retrieval with direct-mention ordering, template composition, citation sealing, abstention reasons (`insufficient_evidence`, `evaluative_ranking`, `unsupported_request`) and a benchmark runner.
 - `POST /api/guide`: validated, rate-limited, stateless JSON endpoint returning `GuideAnswer` with retrieval trace and corpus version. No external model or network call.
 
@@ -39,10 +40,10 @@ Working bilingual research preview. The web application, content records, ground
 
 ## Verification evidence
 
-- `npx vitest run` → 2 test files, 29 tests passing.
-- `npm run build` → production build succeeds; static pages prerendered for both locales.
+- `npx vitest run` → 4 test files, 38 tests passing (content provenance, guide behaviour, comparison derivation, citation export).
+- `npm run build` → production build succeeds; 79 static pages prerendered for both locales, including all fourteen comparison dossiers.
 - `npx tsc -p apps/web --noEmit` → no type errors.
-- Manual HTTP checks: locale redirect, all primary routes, guide POST, contribution create/review/validation, sitemap and security headers.
+- Manual HTTP checks: locale redirect, all primary routes including `/zh/compare`, `/en/compare` and comparison dossiers, guide POST, contribution create/review/validation, sitemap and security headers.
 - No browser-based visual regression or formal accessibility audit has been performed.
 
 ## Known limits
@@ -56,7 +57,7 @@ Working bilingual research preview. The web application, content records, ground
 
 ## Remaining work
 
-1. Specialist review (L3) of Classical Chinese glosses, Buddhist terminology, translation notes and comparisons.
+1. Specialist review (L3) of Classical Chinese glosses, Buddhist terminology, translation notes and all fourteen comparisons.
 2. Recruit reviewers and run the pilot study described in `docs/MVP_SCOPE.md`; measure comprehension gain, citation use and trust.
 3. Replace the local file store with authenticated, audited, durable moderation before any public contribution flow.
 4. Complete accessibility, privacy, security, copyright and abuse-review checks.

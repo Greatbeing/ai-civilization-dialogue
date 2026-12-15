@@ -41,6 +41,8 @@ Concept records keep English as the canonical research language and carry Chines
 
 - `scope_notes_zh` aligns by index with `scope_notes`.
 - Each comparison may carry `compared_concept_zh`, `comparison_question_zh`, `similarities_zh`, `differences_zh` and `limits_of_analogy_zh`; arrays align by index with their English counterparts.
+- `target_concept_id` is optional. When present it must name a concept record in the corpus and must not name the owner record itself. It makes the comparandum clickable from `/compare/[id]`; when absent the dossier states that the comparandum has no standalone record and compares only the aspect invoked in the argument.
+- Comparisons are not stored separately. `/compare` is generated from the `comparisons` array of each concept record; the owner record, ordinal (`CMP—NN`), status and source ledger shown on a dossier all come from that record.
 - Interpretations may carry `claim_zh`, `author_or_school_zh` and `alternatives_zh` (aligned by index).
 - `rights.notes_zh` translates the rights note.
 - Each source reference may carry `supports_zh`, aligned by index with `supports`.

@@ -283,7 +283,8 @@
         "src-kong-williams",
         "src-kong-siderits"
       ],
-      "status": "under_review"
+      "status": "under_review",
+      "target_concept_id": "concept-you-wu"
     }
   ],
   "relations": [

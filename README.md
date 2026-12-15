@@ -44,12 +44,13 @@ The initial content scope will be deliberately small: selected concepts from the
 The repository now contains a working, bilingual vertical slice of the MVP — not a mockup and not a production service.
 
 - **Civilization Atlas** — twelve sourced concept records (Confucian, Daoist, Buddhist), each with definition, original passages, bilingual translation notes, interpretations, comparisons with explicit *limits of analogy*, a source ledger, editing status, review level and known limitations.
+- **Comparison Room** — fourteen dossiers derived from the records themselves (CMP—01…14). Each reads owner and comparandum side by side, then similarities, differences and a mandatory *limits of analogy* panel, with the owner's source ledger, status, related dossiers and a citable permalink (Chicago, BibTeX, `.bib`).
 - **Thought Bridge** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external generative model, no API keys. Every answer carries sealed citations, a retrieval trace, and abstains when evidence is thin or the request is an evaluative ranking.
 - **Learning Paths** — three guided routes with an opening judgement question, four reading stops, a closing question and browser-local progress.
 - **Dialogue Commons** — a contribution form plus a reviewer desk with a submit → review → decision-history state machine. The demo store is a local JSON file and is deliberately not production moderation.
 - **Open developer surface** — documented JSON API (`POST /api/guide`), 30 internal grounding checks, bilingual sitemap, robots, locale proxy and static exports.
 
-Explore it in the running app at `/zh` or `/en`: atlas → concept record → bridge → contribution.
+Explore it in the running app at `/zh` or `/en`: atlas → concept record → comparison → bridge → contribution.
 
 ### Quickstart
 
@@ -58,7 +59,7 @@ Requires Node.js 20 or newer. No API keys or external services are needed.
 ```bash
 npm install
 npm run dev      # http://localhost:3000, binds 0.0.0.0
-npm test         # content + guide checks (29 tests)
+npm test         # content, guide, comparison and citation checks (38 tests)
 npm run build    # production build of all pages
 npm run typecheck
 ```
