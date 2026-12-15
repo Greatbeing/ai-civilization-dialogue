@@ -1,0 +1,72 @@
+name: Deploy static preview to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+      - arena/7cd2f371-ai-civilization-dialogue
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # The GitHub Pages edition is a static export. Server-only surfaces are
+      # removed from the build workspace (never from the repository): API routes
+      # need a Node host, and the locale proxy needs a server. The guide falls
+      # back to in-browser composition when NEXT_PUBLIC_STATIC_EXPORT is set;
+      # the contribution form is read-only and says so.
+      - name: Prepare static workspace
+        run: |
+          rm -rf apps/web/src/app/api
+          rm -f apps/web/src/proxy.ts
+          sed -i '/export const dynamic = "force-dynamic";/d' 'apps/web/src/app/[locale]/dialogue/page.tsx'
+
+      - name: Build static export
+        env:
+          STATIC_EXPORT: "1"
+          NEXT_PUBLIC_STATIC_EXPORT: "1"
+          NEXT_PUBLIC_SITE_URL: "https://greatbeing.github.io/ai-civilization-dialogue"
+        run: npm run build
+
+      - name: Prepare Pages artifact
+        run: |
+          touch apps/web/out/.nojekyll
+          test -f apps/web/out/index.html
+          test -f apps/web/out/404.html
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/web/out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

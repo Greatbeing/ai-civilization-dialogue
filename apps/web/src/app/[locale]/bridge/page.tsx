@@ -28,13 +28,10 @@ export async function generateMetadata({
 
 export default async function BridgePage({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ q?: string }>;
 }) {
   const { locale: raw } = await params;
-  const { q } = await searchParams;
   const locale = (isLocale(raw) ? raw : "zh") as Locale;
   const isZh = locale === "zh";
   const ui = UI[locale];
@@ -97,7 +94,6 @@ export default async function BridgePage({
         <GuideConsole
           locale={locale}
           suggestions={allSuggestions}
-          initialQuery={q}
           corpusStats={{ concepts: concepts.length, sources: sourceCount, checks: 30 }}
         />
       </section>

@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+
+export const dynamic = "force-static";
 import { concepts, learningPaths } from "@ewc/content";
 import { comparisonEntries } from "@/lib/comparisons";
 import { LOCALES } from "@/lib/site";

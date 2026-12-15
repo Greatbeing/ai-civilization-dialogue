@@ -16,6 +16,7 @@ import type { Locale } from "@/lib/site";
 import {
   CONTRIBUTION_STATUS,
   CONTRIBUTION_TYPES,
+  STATIC_EXPORT,
   TRADITIONS,
   UI,
   formatDate,
@@ -89,6 +90,7 @@ export function ContributionStudio({
   const [reviewError, setReviewError] = useState<string | null>(null);
 
   async function loadQueue() {
+    if (STATIC_EXPORT) return;
     setLoadingQueue(true);
     setQueueError(false);
     try {
@@ -114,6 +116,14 @@ export function ContributionStudio({
   async function submit(event: React.FormEvent) {
     event.preventDefault();
     setFormError(null);
+    if (STATIC_EXPORT) {
+      setFormError(
+        isZh
+          ? "这是 GitHub Pages 静态预览：表单不会提交。完整提交与审校流程需在本地运行应用。"
+          : "This is the GitHub Pages static preview: the form does not submit. Run the app locally for the full submission and review flow.",
+      );
+      return;
+    }
     if (!consent) {
       setFormError(isZh ? "请先确认许可条款。" : "Please confirm the licence terms.");
       return;
@@ -162,6 +172,14 @@ export function ContributionStudio({
   }
 
   async function review(id: string, decision: "approved" | "changes_requested" | "declined") {
+    if (STATIC_EXPORT) {
+      setReviewError(
+        isZh
+          ? "静态预览只展示示例决定记录，审校操作需在本地运行应用。"
+          : "The static preview shows seed decision records only. Run the app locally for review actions.",
+      );
+      return;
+    }
     setReviewing(id);
     setReviewError(null);
     try {
@@ -199,6 +217,16 @@ export function ContributionStudio({
 
   return (
     <div>
+      {STATIC_EXPORT ? (
+        <div className="mb-6 flex items-start gap-3 border border-gold/40 bg-gold/[0.05] px-4 py-3">
+          <ShieldCheck size={14} strokeWidth={1.6} className="mt-0.5 shrink-0 text-gold" />
+          <p className="text-[12px] leading-[1.8] text-ink-2">
+            {isZh
+              ? "当前是 GitHub Pages 静态预览。示例决定记录可以阅读，但提交与审校需要服务端存储；完整流程请在本机运行 npm run dev。"
+              : "This is the GitHub Pages static preview. Seed decision records are readable, but submission and review need server-side storage; run npm run dev locally for the full flow."}
+          </p>
+        </div>
+      ) : null}
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line">
         <div className="flex gap-6">
           <button
@@ -398,7 +426,8 @@ export function ContributionStudio({
 
             <button
               type="submit"
-              disabled={saving}
+              disabled={saving || STATIC_EXPORT}
+              title={STATIC_EXPORT ? (isZh ? "静态预览不提交" : "Static preview does not submit") : undefined}
               className="btn btn-primary mt-5 w-full disabled:opacity-50"
             >
               {saving ? (
@@ -594,7 +623,8 @@ export function ContributionStudio({
                               <button
                                 key={decision}
                                 type="button"
-                                disabled={reviewing === contribution.id}
+                                disabled={reviewing === contribution.id || STATIC_EXPORT}
+                                title={STATIC_EXPORT ? (isZh ? "静态预览不可审校" : "Review is unavailable in the static preview") : undefined}
                                 onClick={() => void review(contribution.id, decision)}
                                 className={`inline-flex items-center gap-1.5 border px-2.5 py-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] transition disabled:opacity-40 ${
                                   tone === "celadon"

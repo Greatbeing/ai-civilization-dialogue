@@ -15,9 +15,10 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import type { GuideAnswer, GuideLevel } from "@ewc/ai-core";
+import { answerQuestion, type GuideAnswer, type GuideLevel } from "@ewc/ai-core";
+import { CORPUS_UPDATED, CORPUS_VERSION, concepts } from "@ewc/content";
 import type { Locale } from "@/lib/site";
-import { UI, localePath } from "@/lib/site";
+import { STATIC_EXPORT, UI, localePath } from "@/lib/site";
 import { RightsBadge } from "./ui";
 
 interface Message {
@@ -399,9 +400,15 @@ export function GuideConsole({
   const autoAskedRef = useRef(false);
 
   useEffect(() => {
-    if (initialQuery && !autoAskedRef.current) {
+    if (autoAskedRef.current) return;
+    const query =
+      initialQuery ??
+      (typeof window === "undefined"
+        ? null
+        : new URLSearchParams(window.location.search).get("q"));
+    if (query) {
       autoAskedRef.current = true;
-      void ask(initialQuery);
+      void ask(query);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [initialQuery]);
@@ -426,13 +433,23 @@ export function GuideConsole({
     if (inputRef.current) inputRef.current.value = "";
 
     try {
-      const response = await fetch("/api/guide", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: trimmed, locale, level }),
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const answer = (await response.json()) as GuideAnswer;
+      let answer: GuideAnswer;
+      if (STATIC_EXPORT) {
+        answer = answerQuestion(trimmed, concepts, {
+          locale,
+          level,
+          corpusVersion: CORPUS_VERSION,
+          corpusUpdated: CORPUS_UPDATED,
+        });
+      } else {
+        const response = await fetch("/api/guide", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question: trimmed, locale, level }),
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        answer = (await response.json()) as GuideAnswer;
+      }
       setMessages((current) => [
         ...current,
         { id: `a-${Date.now()}`, role: "assistant", answer },
@@ -458,7 +475,11 @@ export function GuideConsole({
             <div>
               <p className="font-serif text-[15px] leading-none">{ui.guide}</p>
               <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.1em] text-ink-3">
-                {ui.modelNone}
+                {STATIC_EXPORT
+                  ? isZh
+                    ? "浏览器内组合 · 无外部模型"
+                    : "composed in your browser · no external model"
+                  : ui.modelNone}
               </p>
             </div>
           </div>

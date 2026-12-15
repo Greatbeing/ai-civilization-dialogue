@@ -4,9 +4,15 @@ import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(here, "../..");
+const staticExport = process.env.STATIC_EXPORT === "1";
+const pagesBasePath = "/ai-civilization-dialogue";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  output: staticExport ? "export" : undefined,
+  basePath: staticExport ? pagesBasePath : undefined,
+  trailingSlash: staticExport,
+  images: staticExport ? { unoptimized: true } : { formats: ["image/avif", "image/webp"] },
   agentRules: false,
   experimental: {
     agentUpgrade: false,
@@ -18,29 +24,30 @@ const nextConfig: NextConfig = {
     root: repoRoot,
   },
   allowedDevOrigins: ["*.e2b.app", "*.e2b.dev", "localhost:3000", "127.0.0.1:3000"],
-  images: {
-    formats: ["image/avif", "image/webp"],
-  },
-  async headers() {
-    return [
-      {
-        source: "/(.*)",
-        headers: [
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-          {
-            key: "Content-Security-Policy",
-            value:
-              "frame-ancestors 'self' https://*.e2b.app https://*.e2b.dev https://arena.ai https://*.arena.ai",
-          },
-          {
-            key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=()",
-          },
-        ],
-      },
-    ];
-  },
+  ...(staticExport
+    ? {}
+    : {
+        async headers() {
+          return [
+            {
+              source: "/(.*)",
+              headers: [
+                { key: "X-Content-Type-Options", value: "nosniff" },
+                { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+                {
+                  key: "Content-Security-Policy",
+                  value:
+                    "frame-ancestors 'self' https://*.e2b.app https://*.e2b.dev https://arena.ai https://*.arena.ai",
+                },
+                {
+                  key: "Permissions-Policy",
+                  value: "camera=(), microphone=(), geolocation=()",
+                },
+              ],
+            },
+          ];
+        },
+      }),
 };
 
 export default nextConfig;

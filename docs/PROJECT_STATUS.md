@@ -4,7 +4,7 @@ Last updated: 2026-12-15
 
 ## Current stage
 
-Working bilingual research preview. The web application, content records, grounded guide, learning paths and contribution review demo run from this repository. No public deployment, user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
+Working bilingual research preview. The web application, content records, grounded guide, learning paths and contribution review demo run from this repository. A static reading edition is built for GitHub Pages by `.github/workflows/pages.yml`; the repository's Pages site still needs to be enabled once in Settings before the workflow can deploy. The server edition (guide API, contribution review API) runs locally and still has no production hosting. No user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
 
 ## Shipped in code
 
@@ -42,6 +42,7 @@ Working bilingual research preview. The web application, content records, ground
 
 - `npx vitest run` → 4 test files, 38 tests passing (content provenance, guide behaviour, comparison derivation, citation export).
 - `npm run build` → production build succeeds; 79 static pages prerendered for both locales, including all fourteen comparison dossiers.
+- `STATIC_EXPORT=1 NEXT_PUBLIC_STATIC_EXPORT=1 npm run build` (with `src/app/api` and `src/proxy.ts` removed, as in CI) → static export succeeds, 79 pages, root redirect, `404.html`, assets under the Pages base path.
 - `npx tsc -p apps/web --noEmit` → no type errors.
 - Manual HTTP checks: locale redirect, all primary routes including `/zh/compare`, `/en/compare` and comparison dossiers, guide POST, contribution create/review/validation, sitemap and security headers.
 - No browser-based visual regression or formal accessibility audit has been performed.
@@ -53,6 +54,7 @@ Working bilingual research preview. The web application, content records, ground
 - Editorial limitation strings are stored in English; the Chinese interface uses a presentation-layer working translation.
 - The guide is lexical, not semantic: paraphrases outside its bilingual alias and topic vocabulary may abstain. This is intentional but limits recall.
 - The contribution store is file-based and single-desk; it must not be exposed publicly as-is.
+- The GitHub Pages edition has no server: guide answers are composed in the browser, contribution submission and review are disabled, and the JSON API is not available there. The full server flow requires `npm run dev` or a Node host.
 - The demo has no accounts, no persistence beyond the running instance, no analytics and no privacy policy for real user data.
 
 ## Remaining work
@@ -61,7 +63,7 @@ Working bilingual research preview. The web application, content records, ground
 2. Recruit reviewers and run the pilot study described in `docs/MVP_SCOPE.md`; measure comprehension gain, citation use and trust.
 3. Replace the local file store with authenticated, audited, durable moderation before any public contribution flow.
 4. Complete accessibility, privacy, security, copyright and abuse-review checks.
-5. Decide hosting, domain, observability and a content release process before public launch.
+5. Decide hosting for the **server** edition (the Pages edition is static only), plus domain, observability and a content release process before public launch.
 6. Expand the corpus only as reviewer capacity allows; do not trade coverage for sourcing quality.
 
 ## Operating rule

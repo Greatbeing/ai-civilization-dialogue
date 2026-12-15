@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { BrandMark } from "./brand-mark";
 import type { Locale } from "@/lib/site";
-import { BRAND, NAV, localePath } from "@/lib/site";
+import { BRAND, NAV, STATIC_EXPORT, localePath } from "@/lib/site";
 
 const REPO = "https://github.com/Greatbeing/ai-civilization-dialogue";
 
@@ -131,7 +131,14 @@ export function Footer({ locale }: { locale: Locale }) {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-line pt-6 md:flex-row md:items-center md:justify-between">
           <p className="font-mono text-[9.5px] uppercase tracking-[0.1em] text-ink-3">
-            © 2026 East-West Commons · {isZh ? "研究预览 · 尚未公开发布" : "Research preview · not publicly launched"}
+            © 2026 East-West Commons ·{" "}
+            {STATIC_EXPORT
+              ? isZh
+                ? "研究预览 · GitHub Pages 静态版"
+                : "Research preview · GitHub Pages static edition"
+              : isZh
+                ? "研究预览 · 尚未公开发布"
+                : "Research preview · not publicly launched"}
           </p>
           <p className="font-mono text-[9.5px] uppercase tracking-[0.1em] text-ink-3">
             {isZh
