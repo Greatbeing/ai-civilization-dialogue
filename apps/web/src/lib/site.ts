@@ -48,6 +48,7 @@ export const BRAND = {
 };
 
 export const NAV = [
+  { key: "questions", path: "/questions", zh: "人间问题", en: "Questions", num: "00" },
   { key: "atlas", path: "/atlas", zh: "文明图鉴", en: "Atlas", num: "01" },
   { key: "compare", path: "/compare", zh: "对照", en: "Compare", num: "02" },
   { key: "bridge", path: "/bridge", zh: "思想桥", en: "Bridge", num: "03" },
@@ -173,6 +174,7 @@ export const UI = {
     searchEmpty: "没有找到相关结果。试试「仁」「无为」或「缘空」。",
     searchHint: "⌘K 打开 · Esc 关闭",
     concepts: "概念",
+    questions: "问题",
     paths: "路径",
     pages: "页面",
     menu: "菜单",
@@ -298,6 +300,7 @@ export const UI = {
     searchEmpty: "No results. Try 'ren', 'wuwei' or 'emptiness'.",
     searchHint: "⌘K to open · Esc to close",
     concepts: "Concepts",
+    questions: "Questions",
     paths: "Paths",
     pages: "Pages",
     menu: "Menu",

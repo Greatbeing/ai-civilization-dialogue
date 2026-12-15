@@ -14,11 +14,12 @@ Exit gate: foundation documents and public repository are available. (Applicatio
 
 ## Pilot build note (2026-12-15)
 
-A working bilingual research preview now exists (twelve L1 records, fourteen comparisons, three paths, a deterministic guide, a static Pages edition and a local contribution/review demo). This is **technical progress, not a passed validation gate**. Phase 1 interviews, brand-comprehension testing and schema validation are still outstanding; Phase 2's interface largely exists but its exit gate (internal users completing explore–read–compare–ask–contribute unaided) has not been tested; Phase 3's specialist review and pilot study have not begun. No record is above L1, and the review bridge is a single-operator demonstration, not moderation operations. Do not move the roadmap gate on code volume alone.
+A working bilingual research preview now exists (twelve L1 records, fourteen comparisons, three Human Question readings, three paths, a deterministic guide, a static Pages edition and a local contribution/review demo). This is **technical progress, not a passed validation gate**. Phase 1 interviews, brand-comprehension testing and schema validation are still outstanding; Phase 2's interface largely exists but its exit gate (internal users completing explore–read–compare–ask–contribute unaided) has not been tested; Phase 3's specialist review and pilot study have not begun, and the new Human Questions layer has not yet been tested with ordinary readers. No record is above L1, and the review bridge is a single-operator demonstration, not moderation operations. Do not move the roadmap gate on code volume alone.
 
 ## Phase 1 — Discovery and schema (current)
 - Interview 10–15 prospective users across learner, bilingual, educator/researcher and developer groups.
 - Test brand comprehension with Chinese and English speakers.
+- Put the three Human Questions readings in front of 20–30 ordinary readers and test whether they can restate the key distinction in their own words and find it useful (`docs/HUMAN_QUESTIONS.md`).
 - Create three fully sourced concept records from different pilot traditions.
 - Test content schema against original passages, translation variants and competing interpretations.
 - Build a 30–50 question benchmark, including ambiguity and insufficient-evidence cases.

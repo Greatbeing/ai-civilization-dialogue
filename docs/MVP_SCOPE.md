@@ -4,6 +4,7 @@
 A reader with little prior knowledge can understand one important concept from another tradition better when a single experience combines source context, multiple interpretations, careful comparison, an AI guide grounded in curated materials and a way to ask or correct.
 
 ## Primary journey
+0. Optionally start from a Human Question — a real-life situation rather than a concept — and leave with one distinction.
 1. Discover a concept, text, question or learning path.
 2. Orient through a plain-language introduction, tradition, period, source and scope.
 3. Read source context, permitted original passages and translation variants.
@@ -65,6 +66,7 @@ These are candidates, not settled definitions. Identify Buddhist school, textual
 
 | MVP requirement | Status in the research preview |
 | --- | --- |
+| Human Questions entry layer | Implemented: three bilingual 5–6 minute readings at `/questions`, each composed from existing concept records. All L1; not yet tested with ordinary readers. |
 | Curated concept pages | Implemented for 12 records; all at L1 editorial review, none at specialist review. |
 | Grounded AI guide | Implemented as deterministic retrieval + composition with citation validation and abstention. No generative model is used. |
 | Contribution workflow | Implemented as a demo state machine persisted to a local JSON file. Submission is unauthenticated; review writes are fail-closed unless the server operator configures `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`. No accounts, roles, appeals or production moderation. |
@@ -76,5 +78,7 @@ These are candidates, not settled definitions. Identify Buddhist school, textual
 
 ## Validation
 Test with readers familiar and unfamiliar with each tradition, bilingual readers, translators and people from distinct cultural or educational backgrounds. Measure task completion, comprehension gain, misinterpretations, citation use, perceived fairness and trust.
+
+For the Human Questions layer, run 20–30 ordinary readers (Chinese and English) through a short reading, ask them to retell the key distinction, and check whether it felt useful, preachy or condescending. Rewrite before adding a fourth reading. See `docs/HUMAN_QUESTIONS.md`.
 
 Proceed to broader beta only if learning value is demonstrated and the review process is sustainable.

@@ -39,6 +39,7 @@ type EntryStageProps = {
   corpora: string[];
   corpusMeta: string;
   inkSrc: string;
+  primaryHref: string;
 };
 
 /* ------------------------------------------------------------------ drawing */
@@ -219,10 +220,10 @@ export function EntryStage({
   corpora,
   corpusMeta,
   inkSrc,
+  primaryHref,
 }: EntryStageProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const isZh = locale === "zh";
-  const atlasHref = localePath(locale, "/atlas");
   const bridgeHref = localePath(locale, "/bridge");
 
   useEffect(() => {
@@ -343,7 +344,7 @@ export function EntryStage({
           <p className="entry-sub">{copy.sub}</p>
 
           <div className="entry-actions">
-            <Link href={atlasHref} className="btn btn-accent entry-cta">
+            <Link href={primaryHref} className="btn btn-accent entry-cta">
               {copy.atlas}
               <ArrowRight size={15} strokeWidth={1.6} />
             </Link>

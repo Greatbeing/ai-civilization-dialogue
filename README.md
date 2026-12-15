@@ -43,6 +43,9 @@ The initial content scope will be deliberately small: selected concepts from the
 
 The repository now contains a working, bilingual vertical slice of the MVP — not a mockup and not a production service.
 
+**Start here:** [**人间问题 / Human Questions**](docs/HUMAN_QUESTIONS.md) — three five-to-six-minute bilingual readings that begin with a situation rather than a concept. They reuse the existing sourced records, keep the evidence folded at the end, and make no specialist-review claim.
+
+- **Human Questions** — `/questions`: 我为什么总觉得自己不够？ / 别人冒犯我，我该不该反击？ / 怎样才算好好生活？ Each reading starts from a real scene, borrows two or three traditions, and leaves one distinction. The underlying atlas stays one click away.
 - **Civilization Atlas** — twelve sourced concept records (Confucian, Daoist, Buddhist), each with definition, original passages, bilingual translation notes, interpretations, comparisons with explicit *limits of analogy*, a source ledger, editing status, review level and known limitations.
 - **Comparison Room** — fourteen dossiers derived from the records themselves (CMP—01…14). Each reads owner and comparandum side by side, then similarities, differences and a mandatory *limits of analogy* panel, with the owner's source ledger, status, related dossiers and a citable permalink (Chicago, BibTeX, `.bib`).
 - **Thought Bridge** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external generative model, no API keys. Every answer carries sealed citations, a retrieval trace, and abstains when evidence is thin or the request is an evaluative ranking.
@@ -50,7 +53,7 @@ The repository now contains a working, bilingual vertical slice of the MVP — n
 - **Dialogue Commons** — a contribution form plus a reviewer desk with a submit → review → decision-history state machine. The demo store is a local JSON file and is deliberately not production moderation. Contribution submission is unauthenticated in the local demo; review writes are **fail-closed** unless the server is configured with a single operator credential.
 - **Open developer surface** — documented JSON API (`POST /api/guide`), 30 internal grounding checks, bilingual sitemap, robots, locale proxy and static exports.
 
-Explore it in the running app at `/zh` or `/en`: atlas → concept record → comparison → bridge → contribution.
+Explore it in the running app at `/zh` or `/en`. The ordinary-reader route is **question → reading → concept → comparison → bridge**; the atlas remains the deeper layer.
 
 ### Static GitHub Pages edition
 
@@ -66,10 +69,10 @@ Requires Node.js 20 or newer. No API keys or external services are needed.
 ```bash
 npm install
 npm run dev      # http://localhost:3000, binds 0.0.0.0
-npm test              # content, guide, comparison, citation, security and API checks
+npm test              # content, questions, guide, comparison, citation, security and API checks
 npm run build         # production build of all pages
 npm run typecheck
-npm run audit:content # repeatable 12-concept / 14-comparison inventory
+npm run audit:content # repeatable 12-concept / 14-comparison / 3-reading inventory
 ```
 
 Review writes are disabled by default. For a local single-operator demonstration, copy `.env.example` to `.env.local` and set `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`; never commit real values. This is not user authentication.
@@ -109,8 +112,10 @@ See [the verified project status](docs/PROJECT_STATUS.md) for completed work, op
 - [Technical architecture (provisional)](docs/TECHNICAL_ARCHITECTURE.md)
 - [Deployment boundaries](docs/DEPLOYMENT.md)
 - [Security boundaries](docs/SECURITY_BOUNDARIES.md)
+- [Human Questions editorial standard](docs/HUMAN_QUESTIONS.md)
 - [Content audit — baseline](docs/CONTENT_AUDIT.md)
-- [Implementation report](docs/IMPLEMENTATION_REPORT.md)
+- [Implementation report — plan §8](docs/IMPLEMENTATION_REPORT.md)
+- [Implementation report — Human Questions](docs/IMPLEMENTATION_REPORT_QUESTIONS.md)
 - [Open-source governance](docs/OPEN_SOURCE_GOVERNANCE.md)
 - [License decision](docs/LICENSE_DECISION.md)
 - [12-month roadmap](docs/ROADMAP.md)
@@ -118,8 +123,8 @@ See [the verified project status](docs/PROJECT_STATUS.md) for completed work, op
 ## Status
 
 **Stage:** Working bilingual research preview.  
-**Shipped in code:** public web app, twelve curated records, three learning paths, grounded guide with citations and abstention, contribution review workflow, fail-closed review authorization, CI verification, main-only Pages deployment, JSON API, automated checks and a production build.
-**Not yet:** specialist (L3) review, community testing (L4), bilateral evidence in the comparison schema, accounts, production moderation, a hosted server deployment or a completed accessibility/security audit.
+**Shipped in code:** public web app, three bilingual Human Questions readings, twelve curated records, three learning paths, grounded guide with citations and abstention, contribution review workflow, fail-closed review authorization, CI verification, main-only Pages deployment, JSON API, automated checks and a production build.
+**Not yet:** ordinary-reader testing of the new reading layer, specialist (L3) review, community testing (L4), bilateral evidence in the comparison schema, accounts, production moderation, a hosted server deployment or a completed accessibility/security audit.
 
 Every record is currently marked `under_review` at review level L1. Do not treat the preview as scholarly, legal, medical or religious authority. We prefer small, verifiable releases over promises of scale: trust, usefulness and sustained participation are the measures that must earn scale.
 
@@ -127,8 +132,10 @@ Every record is currently marked `under_review` at review level L1. Do not treat
 
 **中文简介**
 
-东西会客厅是一个面向全球的AI文明交流平台，致力于让不同文化背景的人跨越语言与认知壁垒，理解彼此的思想、历史与价值观，并共同建设开放、可靠、可持续的知识与对话空间。
+东西会客厅是一个面向普通人、面向全球的开放阅读空间，致力于让不同文化背景的人跨越语言与认知壁垒，理解彼此的思想、历史与价值观。
 
-我们从中国经典思想的跨文化阐释切入，但坚持双向、多元、平等的文明交流。平台不是简单翻译工具，也不是单向文化宣传渠道，而是由知识图谱、AI思想解释、学习体验、公众对话和全球开发者协作共同构成的开放项目。
+我们从人真正会问的问题开始：我为什么总觉得自己不够？别人冒犯我，我该不该反击？怎样才算好好生活？每篇读本借两三个传统的眼光，留下一个可以带走的区分，再把来源与限制交给想继续深入的人。
+
+平台不是简单翻译工具，也不是单向文化宣传渠道，而是由可核查的概念记录、短读本、AI 阅读向导、学习体验、公众纠错和全球开发者协作共同构成的开放项目。
 
 **长期愿景：让文明之间的理解像知识一样自由流动。**

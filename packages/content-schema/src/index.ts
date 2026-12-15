@@ -293,3 +293,81 @@ export interface BenchmarkCase {
   should_abstain: boolean;
   note: string;
 }
+
+/* ------------------------------------------------------ human questions --- */
+
+/**
+ * A short, ordinary-reader entry point. A human question is not a new
+ * tradition record: it is an editorial reading that composes existing concept
+ * records, their passages and their source ledgers into a five-minute piece.
+ * Every section must resolve to an existing concept and passage; the reading
+ * inherits the evidentiary limits of those records.
+ */
+export interface HumanQuestionSection {
+  id: string;
+  concept_id: string;
+  passage_id: string;
+  label_zh: string;
+  label_en: string;
+  heading_zh: string;
+  heading_en: string;
+  body_zh: string[];
+  body_en: string[];
+  takeaway_zh: string;
+  takeaway_en: string;
+  not_zh: string;
+  not_en: string;
+}
+
+export interface HumanQuestionDistinctionItem {
+  label_zh: string;
+  label_en: string;
+  text_zh: string;
+  text_en: string;
+}
+
+export interface HumanQuestionDistinction {
+  title_zh: string;
+  title_en: string;
+  lead_zh: string;
+  lead_en: string;
+  items: HumanQuestionDistinctionItem[];
+}
+
+export interface HumanQuestionPractice {
+  title_zh: string;
+  title_en: string;
+  body_zh: string;
+  body_en: string;
+  note_zh: string;
+  note_en: string;
+}
+
+export interface HumanQuestionEditorial {
+  status: EditorialStatus;
+  review_level: ReviewLevel;
+  limitations_zh: string[];
+  limitations_en: string[];
+}
+
+export interface HumanQuestion {
+  schema_version: "0.1";
+  record_type: "human_question";
+  id: string;
+  number: number;
+  slug: string;
+  question_zh: string;
+  question_en: string;
+  standfirst_zh: string;
+  standfirst_en: string;
+  reading_minutes: number;
+  scene_zh: string[];
+  scene_en: string[];
+  sections: HumanQuestionSection[];
+  distinction: HumanQuestionDistinction;
+  practice: HumanQuestionPractice;
+  closing_zh: string;
+  closing_en: string;
+  editorial: HumanQuestionEditorial;
+  version: string;
+}

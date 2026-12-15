@@ -13,6 +13,7 @@ Reproduce with: `npm run audit:content`
 - Comparison targets linked to another atlas record: **1**; not linked: **13**
 - Review levels: **L1 × 12**
 - Explicit bilateral source arrays: **none** — the current schema has no left/right source fields.
+- Human Question readings: **3**, each with **3** tradition sections, all **L1** and `under_review`
 
 ## Concepts
 
@@ -52,6 +53,18 @@ Reproduce with: `npm run audit:content`
 | `comp-yuanqi-causation` | `concept-yuanqi` | Linear efficient causation (cause → effect) | — (no atlas target) | 3 | 0 | not modelled |
 | `comp-ziran-nature` | `concept-ziran` | The modern concept of 'nature' (environment, wilderness, the non-human) | — (no atlas target) | 3 | 0 | not modelled |
 
+## Human Questions
+
+The three readings reuse existing atlas records and passages; they add no new concept records and no second source store.
+
+| Reading | Question | Sections | Concepts | Review | Status |
+| --- | --- | ---: | --- | --- | --- |
+| `not-enough` | 我为什么总觉得自己不够？ / Why do I never feel like enough? | 3 | `concept-junzi`, `concept-wuwei`, `concept-kong` | L1 | under_review |
+| `when-someone-hurts-me` | 别人冒犯我，我该不该反击？ / When someone hurts me, should I hit back? | 3 | `concept-shu`, `concept-wuwei`, `concept-cibei` | L1 | under_review |
+| `a-good-life` | 怎样才算好好生活？ / What would it mean to live well? | 3 | `concept-ren`, `concept-dao`, `concept-ziran` | L1 | under_review |
+
+`npm run audit:content` separates structural errors from advisory findings and exits non-zero on any structural error: a reading citing a concept or passage that does not exist, a comparison without a limit of analogy, or an unresolved comparison source id. Advisory findings — review level claims without a named reviewer, a reading marked `published` without reader testing, third-party rights not marked reviewed — are printed but do not fail the run. Today the structural block is empty.
+
 ## Findings
 
 - No structural source errors or missing limits of analogy were found.
@@ -74,3 +87,4 @@ Reproduce with: `npm run audit:content`
 - It does not appoint reviewers or record expert sign-off.
 - It does not add a bilateral evidence schema. The proposed `left_sources` / `right_sources` structure in the improvement plan is a design input, not implemented in `packages/content-schema`.
 - It does not promote any record above L1.
+- It does not measure whether a reading is comprehensible or useful to an ordinary reader. That requires the reader test described in [HUMAN_QUESTIONS.md](HUMAN_QUESTIONS.md).

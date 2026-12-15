@@ -1,0 +1,136 @@
+{
+  "schema_version": "0.1",
+  "record_type": "human_question",
+  "id": "question-retaliation",
+  "number": 2,
+  "slug": "when-someone-hurts-me",
+  "question_zh": "别人冒犯我，我该不该反击？",
+  "question_en": "When someone hurts me, should I hit back?",
+  "standfirst_zh": "反击、设界、报复，看起来都是「回应」，但它们保护的东西并不相同。",
+  "standfirst_en": "Retaliation, a boundary and revenge can all look like responses, but they are protecting different things.",
+  "reading_minutes": 5,
+  "scene_zh": [
+    "会议室里，同事第三次打断你。家庭聚餐上，亲戚笑着说了一句让你不舒服的话。地铁里，有人径直插到你前面。",
+    "身体通常比脑子先反应：脸热、僵住，或者在三小时后突然想到一句完美的回击。问题不只是「我要不要反击」，而是：什么样的回应，既保护了我，又没有让我变成另一个施害者？"
+  ],
+  "scene_en": [
+    "In a meeting, a colleague interrupts you for the third time. At a family dinner, a relative makes a remark that lands badly. On the train, someone steps straight in front of you.",
+    "The body usually reacts before the mind: heat in the face, a freeze, or the perfect comeback arriving three hours later. The question is not only 'should I hit back?' but: what kind of response protects me without turning me into another source of harm?"
+  ],
+  "sections": [
+    {
+      "id": "shu",
+      "concept_id": "concept-shu",
+      "passage_id": "passage-shu-15-24",
+      "label_zh": "儒家 · 恕",
+      "label_en": "Confucian · Shu",
+      "heading_zh": "先别把自己不愿意承受的，加给别人",
+      "heading_en": "Do not impose what you would not bear",
+      "body_zh": [
+        "孔子对「恕」的表述很克制：「己所不欲，勿施于人。」它不是「对别人好一点」的泛泛劝告，而是一种判断方法：用自己的所恶，检查自己即将做出的回应。",
+        "这不要求你沉默。它甚至可以支持一个清楚的「不」。因为它问的不是「怎样让对方喜欢我」，而是「我愿不愿意成为那个把伤害传下去的人」。"
+      ],
+      "body_en": [
+        "Confucius states shu with great restraint: 'Do not impose on others what you yourself do not want.' This is not a vague instruction to be nicer. It is a method of judgement: use your own experience of being harmed to check the response you are about to make.",
+        "This does not require silence. It can support a clear no. The question is not 'how do I make them like me?' but 'do I want to become someone who passes the harm on?'"
+      ],
+      "takeaway_zh": "在回应前问：这是我希望收到的回应吗？不是因为对方配得到什么，而是因为我不想成为怎样的人。",
+      "takeaway_en": "Before responding, ask: is this the response I would want to receive? Not because the other person deserves it, but because of who I do not want to become.",
+      "not_zh": "恕不是无底线忍让，不是没有问责的原谅，也不是留在伤害里。",
+      "not_en": "Shu is not endless submission, forgiveness without accountability, or staying inside harm."
+    },
+    {
+      "id": "wuwei",
+      "concept_id": "concept-wuwei",
+      "passage_id": "passage-wuwei-37",
+      "label_zh": "道家 · 无为",
+      "label_en": "Daoist · Wuwei",
+      "heading_zh": "行动，但不被反击的冲动牵着走",
+      "heading_en": "Act, without being pulled by the reflex to retaliate",
+      "body_zh": [
+        "老子说：「道常无为而无不为。」无为不是不行动，而是不以强制和勉强的方式行动。报复的冲动常常想通过让对方也痛，来取消自己的痛。",
+        "无为把问题换了一个问法：有没有一种行动，能停止伤害，却不需要把对方也压碎？清楚设界、说出事实、离开现场，都可能是行动。"
+      ],
+      "body_en": [
+        "Laozi writes: 'Dao constantly acts without acting, and nothing is left undone.' Wuwei is not inaction; it is action without coercion or forcing. The impulse to retaliate often wants to cancel your pain by making the other person feel it too.",
+        "Wuwei changes the question: is there an action that stops the harm without needing to crush the other person? A clear boundary, a statement of fact, or leaving the room can all be actions."
+      ],
+      "takeaway_zh": "区分「我想停止伤害」和「我想让他也痛」。前者是行动，后者是反应的惯性。",
+      "takeaway_en": "Distinguish 'I want the harm to stop' from 'I want them to hurt too.' The first is action; the second is the inertia of reaction.",
+      "not_zh": "无为不是回避冲突，不是压抑愤怒，也不是「算了吧」。",
+      "not_en": "Wuwei is not conflict avoidance, suppressed anger, or 'just let it go'."
+    },
+    {
+      "id": "cibei",
+      "concept_id": "concept-cibei",
+      "passage_id": "passage-cibei-dazhidu",
+      "label_zh": "佛教 · 慈悲",
+      "label_en": "Buddhist · Compassion",
+      "heading_zh": "慈悲不等于继续承受",
+      "heading_en": "Compassion is not continued exposure",
+      "body_zh": [
+        "《大智度论》说：「大慈与一切众生乐，大悲拔一切众生苦。」慈悲不是居高临下的怜悯，也不是一种必须靠近伤害的姿态。它是希望众生离苦的能力。",
+        "这个愿望可以和一个清楚的边界同时存在：我希望你不再被自己的伤害性模式困住，但我不必继续留在你能伤害我的位置。"
+      ],
+      "body_en": [
+        "The Mahāprajñāpāramitāśāstra says: 'Great maitrī gives happiness to all beings; great karuṇā removes the suffering of all beings.' Compassion is not condescending pity, nor a posture that must stay close to harm. It is a cultivated wish that beings be free from suffering.",
+        "That wish can coexist with a clear boundary: I hope you are no longer trapped by your own harmful patterns, but I do not have to remain where you can keep hurting me."
+      ],
+      "takeaway_zh": "问：如果我希望对方离苦，同时也不放弃自己的安全，我会怎样做？",
+      "takeaway_en": "Ask: if I wish them freedom from suffering and do not abandon my own safety, what would I do?",
+      "not_zh": "慈悲不是做受气包，不是用「理解」掩盖暴力，也不是要求你在危险中留下。若有暴力或虐待，先保证安全，再谈这些文本。",
+      "not_en": "Compassion is not being a doormat, using 'understanding' to cover violence, or requiring you to stay in danger. If there is violence or abuse, safety comes first; these texts come later."
+    }
+  ],
+  "distinction": {
+    "title_zh": "反击、设界、报复",
+    "title_en": "Retaliation, boundary, revenge",
+    "lead_zh": "三个词都像「回应」，但它们保护的东西不同。",
+    "lead_en": "All three can look like a response, but each protects something different.",
+    "items": [
+      {
+        "label_zh": "反击",
+        "label_en": "Retaliation",
+        "text_zh": "在当下制止伤害，可能是必要的；它的目标是停止。",
+        "text_en": "Stopping harm in the moment may be necessary. Its aim is to stop."
+      },
+      {
+        "label_zh": "设界",
+        "label_en": "Boundary",
+        "text_zh": "告诉对方什么不可接受，并说明后果；它的目标是关系中的安全。",
+        "text_en": "Stating what is unacceptable and what follows. Its aim is safety in the relationship."
+      },
+      {
+        "label_zh": "报复",
+        "label_en": "Revenge",
+        "text_zh": "让对方也痛；它的目标是平衡，但常常扩大伤害。",
+        "text_en": "Making the other hurt. Its aim is balance, but it often expands the harm."
+      }
+    ]
+  },
+  "practice": {
+    "title_zh": "把回应拆成三种可能",
+    "title_en": "Split the response into three possibilities",
+    "body_zh": "写下三种回应：立刻反击、沉默离开、清楚设界。分别问：哪一种保护了我的尊严？哪一种只是在重复伤害？哪一种在明天仍然是我愿意成为的人？",
+    "body_en": "Write down three responses: hit back immediately, leave in silence, state a clear boundary. Ask of each: which protects my dignity? Which merely repeats the harm? Which one would I still recognise as myself tomorrow?",
+    "note_zh": "如果你正处在暴力、控制或虐待关系中，请优先寻求现实中的安全支持。这些文本不是安全计划，也不是法律建议。",
+    "note_en": "If you are in a situation involving violence, control or abuse, prioritise real-world safety support. These texts are not a safety plan or legal advice."
+  },
+  "closing_zh": "这些传统没有要求你做圣人。它们只是把「反击」从一个二选一，拆成几种更清楚的选择。",
+  "closing_en": "These traditions do not ask you to become a saint. They only split 'hit back' from a binary into several clearer choices.",
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "limitations_zh": [
+      "这是一篇编辑性导读，不是法律、安全或心理治疗建议。",
+      "三个传统对愤怒、惩罚与宽恕的看法并不一致；这里的并置不构成统一教义。",
+      "引文来自项目已收录的 L1 记录，完整来源与权利状态在文末。"
+    ],
+    "limitations_en": [
+      "This is an editorial reading, not legal, safety or psychotherapeutic advice.",
+      "The traditions disagree about anger, punishment and forgiveness. Their juxtaposition is not a unified doctrine.",
+      "Quotations come from the project's L1 records; full sources and rights status are listed below."
+    ]
+  },
+  "version": "0.1.0"
+}

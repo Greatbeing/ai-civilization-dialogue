@@ -14,6 +14,7 @@ import {
 
 import { ConceptCard } from "@/components/concept-card";
 import { EntryStage } from "@/components/entry-stage";
+import { HumanQuestionCard } from "@/components/human-question-card";
 import { JourneyStepper } from "@/components/journey-stepper";
 import { Overture } from "@/components/overture";
 import { Reveal } from "@/components/reveal";
@@ -22,6 +23,7 @@ import { answerQuestion } from "@ewc/ai-core";
 import {
   benchmark,
   concepts,
+  humanQuestions,
   learningPaths,
 } from "@ewc/content";
 import { assetPath } from "@/lib/site";
@@ -99,9 +101,9 @@ export default async function HomePage({
     h1a: isZh ? "让思想跨越边界，" : "Ideas can travel.",
     h1b: isZh ? "而不失去它的来处。" : "Context must travel with them.",
     sub: isZh
-      ? "一个以可追溯来源为基础、双语、开放的跨文明理解与对话平台。"
-      : "An open, bilingual commons for cross-civilizational understanding — grounded in sources, not slogans.",
-    ctaAtlas: isZh ? "进入文明图鉴" : "Enter the Atlas",
+      ? "从一个真问题开始，借不同传统的眼光，把眼前的生活看得更清楚。"
+      : "Start with a real question. Borrow the eyes of different traditions to see your own life more clearly.",
+    ctaAtlas: isZh ? "从一个问题开始" : "Start with a question",
     ctaBridge: isZh ? "与思想向导对话" : "Ask the Thought Bridge",
     stats: [
       [String(concepts.length), isZh ? "已收录的概念" : "indexed concepts"],
@@ -179,6 +181,7 @@ export default async function HomePage({
           isZh ? "段原文" : "passages"
         } · 2 ${isZh ? "种语言" : "languages"}`}
         inkSrc={assetPath("/art/hero-ink.jpg")}
+        primaryHref={localePath(locale, "/questions")}
         preview={{
           glyph: previewConcept.labels.original_script ?? previewConcept.labels.zh,
           zh: previewConcept.labels.zh,
@@ -202,6 +205,71 @@ export default async function HomePage({
           corpusLabel: strings.corpusLabel,
         }}
       />
+
+      {/* -------------------------------------------------------- questions */}
+      <section className="border-b border-line">
+        <div className="wrap py-12 md:py-16">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-2xl">
+              <Eyebrow>00 — {isZh ? "人间问题" : "Human questions"}</Eyebrow>
+              <h2 className="display mt-4 text-[clamp(2.1rem,4.2vw,3.5rem)] text-balance">
+                {isZh ? "先从一个真问题开始。" : "Start with a real question."}
+              </h2>
+              <p className="mt-4 max-w-xl text-[14.5px] leading-[1.9] text-ink-2 text-pretty">
+                {isZh
+                  ? "不需要先读懂一个传统。每篇五到六分钟，从一个具体处境出发，借两三个传统的眼光，留下一个可以带走的区分。"
+                  : "You do not need to finish reading a tradition first. In five or six minutes, each reading starts from a concrete situation, borrows two or three lenses, and leaves one distinction worth carrying."}
+              </p>
+            </div>
+            <Link
+              href={localePath(locale, "/questions")}
+              className="link-quiet shrink-0 text-[12.5px]"
+            >
+              {isZh ? "查看全部问题" : "All questions"}
+              <ArrowRight size={13} strokeWidth={1.5} />
+            </Link>
+          </div>
+
+          {humanQuestions[0] ? (
+            <div className="mt-8 grid gap-4 lg:grid-cols-[1.45fr_0.55fr]">
+              <HumanQuestionCard
+                question={humanQuestions[0]}
+                locale={locale}
+                featured
+              />
+              <div className="border-t border-line">
+                {humanQuestions.slice(1, 3).map((question) => (
+                  <Link
+                    key={question.id}
+                    href={localePath(locale, `/questions/${question.slug}`)}
+                    className="group flex items-start justify-between gap-4 border-b border-line py-5 transition"
+                  >
+                    <div className="min-w-0">
+                      <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-vermilion">
+                        Q{String(question.number).padStart(2, "0")} ·{" "}
+                        {question.reading_minutes} {isZh ? "分钟" : "min"}
+                      </p>
+                      <p className="mt-2 font-serif text-[1.25rem] leading-[1.35] text-ink transition group-hover:text-vermilion">
+                        {isZh ? question.question_zh : question.question_en}
+                      </p>
+                    </div>
+                    <ArrowUpRight
+                      size={14}
+                      className="mt-1 shrink-0 text-ink-3 transition group-hover:text-vermilion"
+                      strokeWidth={1.5}
+                    />
+                  </Link>
+                ))}
+                <p className="pt-4 text-[11.5px] leading-[1.8] text-ink-3">
+                  {isZh
+                    ? "先读一篇就好。理解通常不是从「全部」开始的。"
+                    : "One reading is enough to begin. Understanding rarely starts with 'everything'."}
+                </p>
+              </div>
+            </div>
+          ) : null}
+        </div>
+      </section>
 
       {/* --------------------------------------------------------- problem */}
       <section id="after-entry" className="scroll-mt-[72px] border-b border-line">

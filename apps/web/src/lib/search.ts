@@ -1,10 +1,10 @@
-import { concepts, learningPaths } from "@ewc/content";
+import { concepts, humanQuestions, learningPaths } from "@ewc/content";
 import { comparedLabel, comparisonEntries, comparisonQuestion } from "./comparisons";
 import type { Locale } from "./site";
 import { NAV, TRADITIONS, localePath } from "./site";
 
 export interface SearchItem {
-  kind: "concept" | "path" | "page" | "comparison";
+  kind: "concept" | "path" | "page" | "comparison" | "question";
   id: string;
   title: string;
   subtitle: string;
@@ -38,6 +38,29 @@ export function buildSearchIndex(locale: Locale): SearchItem[] {
       .join(" ")
       .toLowerCase(),
     glyph: concept.labels.original_script,
+  }));
+
+  const questionItems: SearchItem[] = humanQuestions.map((question) => ({
+    kind: "question",
+    id: question.id,
+    title: isZh ? question.question_zh : question.question_en,
+    subtitle: isZh ? question.standfirst_zh : question.standfirst_en,
+    href: localePath(locale, `/questions/${question.slug}`),
+    keywords: [
+      question.question_zh,
+      question.question_en,
+      question.standfirst_zh,
+      question.standfirst_en,
+      ...question.sections.flatMap((section) => [
+        section.heading_zh,
+        section.heading_en,
+        section.takeaway_zh,
+        section.takeaway_en,
+      ]),
+    ]
+      .join(" ")
+      .toLowerCase(),
+    glyph: "问",
   }));
 
   const pathItems: SearchItem[] = learningPaths.map((path) => ({
@@ -95,5 +118,11 @@ export function buildSearchIndex(locale: Locale): SearchItem[] {
     keywords: `${item.zh} ${item.en} ${item.key}`.toLowerCase(),
   }));
 
-  return [...conceptItems, ...comparisonItems, ...pathItems, ...pageItems];
+  return [
+    ...questionItems,
+    ...conceptItems,
+    ...comparisonItems,
+    ...pathItems,
+    ...pageItems,
+  ];
 }
