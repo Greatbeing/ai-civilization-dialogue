@@ -60,10 +60,12 @@ export function ContributionStudio({
   locale,
   conceptOptions,
   initialContributions,
+  reviewWritesEnabled,
 }: {
   locale: Locale;
   conceptOptions: ConceptOption[];
   initialContributions: Contribution[];
+  reviewWritesEnabled: boolean;
 }) {
   const ui = UI[locale];
   const isZh = locale === "zh";
@@ -88,6 +90,7 @@ export function ContributionStudio({
   const [reviewNotes, setReviewNotes] = useState<Record<string, string>>({});
   const [reviewing, setReviewing] = useState<string | null>(null);
   const [reviewError, setReviewError] = useState<string | null>(null);
+  const [operatorToken, setOperatorToken] = useState("");
 
   async function loadQueue() {
     if (STATIC_EXPORT) return;
@@ -180,12 +183,29 @@ export function ContributionStudio({
       );
       return;
     }
+    if (!reviewWritesEnabled) {
+      setReviewError(
+        isZh
+          ? "此服务器未配置审校写入。未配置可信操作员凭证时，审校接口会拒绝所有写操作。"
+          : "Review writes are closed on this server. The endpoint fails closed until a trusted operator credential is configured.",
+      );
+      return;
+    }
+    if (!operatorToken.trim()) {
+      setReviewError(
+        isZh ? "请先输入操作员令牌。" : "Enter the operator token first.",
+      );
+      return;
+    }
     setReviewing(id);
     setReviewError(null);
     try {
       const response = await fetch(`/api/contributions/${id}/review`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${operatorToken.trim()}`,
+        },
         body: JSON.stringify({
           decision,
           note: reviewNotes[id] ?? "",
@@ -226,6 +246,15 @@ export function ContributionStudio({
               : "This is the GitHub Pages static preview. Seed decision records are readable, but submission and review need server-side storage; run npm run dev locally for the full flow."}
           </p>
         </div>
+      ) : !reviewWritesEnabled ? (
+        <div className="mb-6 flex items-start gap-3 border border-vermilion/30 bg-vermilion/[0.04] px-4 py-3">
+          <ShieldCheck size={14} strokeWidth={1.6} className="mt-0.5 shrink-0 text-vermilion" />
+          <p className="text-[12px] leading-[1.8] text-ink-2">
+            {isZh
+              ? "审校写入当前关闭。服务器未配置可信操作员凭证时，审校接口会拒绝所有写操作；贡献提交仍写入本地演示存储。"
+              : "Review writes are closed. Without a trusted operator credential on the server, every review write is refused; contribution submissions still go to the local demo store."}
+          </p>
+        </div>
       ) : null}
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line">
         <div className="flex gap-6">
@@ -260,7 +289,17 @@ export function ContributionStudio({
           </button>
         </div>
         <p className="pb-3 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
-          {isZh ? "本地演示 · 单一编辑台 · 无身份认证" : "Local demo · single desk · no authentication"}
+          {STATIC_EXPORT
+            ? isZh
+              ? "静态预览 · 审校只读"
+              : "Static preview · review read-only"
+            : reviewWritesEnabled
+              ? isZh
+                ? "本地演示 · 单一操作员凭证"
+                : "Local demo · single operator credential"
+              : isZh
+                ? "本地演示 · 审校写入关闭"
+                : "Local demo · review writes closed"}
         </p>
       </div>
 
@@ -451,7 +490,7 @@ export function ContributionStudio({
                 {[
                   isZh ? "提交不会自动发布。" : "Nothing is auto-published.",
                   isZh ? "审校者必须给出理由，无论采纳与否。" : "Reviewers must give reasons, whether accepting or not.",
-                  isZh ? "决定历史保留在记录中，包含时间与署名人。" : "Decision history is kept with time and actor.",
+                  isZh ? "决定历史保留在记录中，包含时间与服务端认定的操作员。" : "Decision history is kept with time and a server-attributed operator.",
                   isZh ? "AI 不参与采纳决定，也不改写你的原文。" : "AI does not decide acceptance and does not rewrite your text.",
                 ].map((item, index) => (
                   <li key={item} className="grid grid-cols-[18px_1fr] gap-2 text-[12px] leading-relaxed text-ink-2">
@@ -466,8 +505,8 @@ export function ContributionStudio({
               <p className="eyebrow">{isZh ? "演示边界" : "Demo boundary"}</p>
               <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
                 {isZh
-                  ? "这条流程把贡献写入当前实例的本地 JSON 文件，用于展示「提交 → 审校 → 决定历史」的状态机。它没有身份认证、反滥用、多语言版主或公开托管，不能直接用于真实社区。"
-                  : "This workflow writes to a local JSON file in the running instance to demonstrate the submit → review → decision-history state machine. It has no authentication, abuse protection, multilingual moderators or public hosting, and must not be used for a real community as-is."}
+                  ? "这条流程把贡献写入当前实例的本地 JSON 文件，用于展示「提交 → 审校 → 决定历史」的状态机。贡献提交没有身份认证或反滥用；审校写入默认关闭，只有服务器配置了单一操作员凭证时才可执行。它不是用户账户、角色系统或生产审校，不能直接用于真实社区。"
+                  : "This workflow writes to a local JSON file in the running instance to demonstrate the submit → review → decision-history state machine. Contribution submissions have no authentication or abuse protection. Review writes are closed by default and work only when the server is configured with a single operator credential. This is not a user account, role system or production moderation, and must not be used for a real community as-is."}
               </p>
               <ShieldCheck size={15} className="mt-4 text-celadon" strokeWidth={1.5} />
             </div>
@@ -493,6 +532,29 @@ export function ContributionStudio({
         </div>
       ) : (
         <div className="mt-6">
+          {reviewWritesEnabled && !STATIC_EXPORT ? (
+            <div className="mb-4 border border-line bg-surface p-4">
+              <label className="block">
+                <span className="mono-label">
+                  {isZh ? "操作员令牌" : "Operator token"}
+                </span>
+                <input
+                  type="password"
+                  autoComplete="off"
+                  spellCheck={false}
+                  value={operatorToken}
+                  onChange={(event) => setOperatorToken(event.target.value)}
+                  placeholder={isZh ? "输入服务器配置的 EWC_REVIEW_TOKEN" : "Enter the server's EWC_REVIEW_TOKEN"}
+                  className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 font-mono text-[11px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
+                />
+              </label>
+              <p className="mt-2 text-[10.5px] leading-relaxed text-ink-3">
+                {isZh
+                  ? "仅用于本地演示的单一操作员写入；不是用户登录，也不会保存到浏览器存储。"
+                  : "For local single-operator writes only. This is not a user login and is not saved to browser storage."}
+              </p>
+            </div>
+          ) : null}
           {queueError ? (
             <div className="flex items-center justify-between gap-4 border border-vermilion/30 bg-vermilion/[0.04] px-4 py-3">
               <p className="text-[12px] text-ink-2">
@@ -532,6 +594,8 @@ export function ContributionStudio({
                   (option) => option.id === contribution.concept_id,
                 );
                 const canReview =
+                  reviewWritesEnabled &&
+                  !STATIC_EXPORT &&
                   !contribution.seed &&
                   ["submitted", "in_review", "changes_requested"].includes(
                     contribution.status,
@@ -623,8 +687,22 @@ export function ContributionStudio({
                               <button
                                 key={decision}
                                 type="button"
-                                disabled={reviewing === contribution.id || STATIC_EXPORT}
-                                title={STATIC_EXPORT ? (isZh ? "静态预览不可审校" : "Review is unavailable in the static preview") : undefined}
+                                disabled={
+                                  reviewing === contribution.id ||
+                                  !reviewWritesEnabled ||
+                                  !operatorToken.trim()
+                                }
+                                title={
+                                  !reviewWritesEnabled
+                                    ? isZh
+                                      ? "服务器未配置审校写入"
+                                      : "Review writes are closed on this server"
+                                    : !operatorToken.trim()
+                                      ? isZh
+                                        ? "请先输入操作员令牌"
+                                        : "Enter the operator token first"
+                                      : undefined
+                                }
                                 onClick={() => void review(contribution.id, decision)}
                                 className={`inline-flex items-center gap-1.5 border px-2.5 py-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] transition disabled:opacity-40 ${
                                   tone === "celadon"

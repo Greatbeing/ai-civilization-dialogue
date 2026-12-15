@@ -10,7 +10,11 @@ This roadmap is outcome-based. Re-estimate scope after each validation gate. The
 - Apache-2.0 and CC BY 4.0 selected and documented.
 - Repository made public and verified.
 
-Exit gate: foundation documents and public repository are available. Application features are not yet implemented.
+Exit gate: foundation documents and public repository are available. (Application features were added after this gate was recorded; they do not by themselves satisfy the Phase 1 discovery gate.)
+
+## Pilot build note (2026-12-15)
+
+A working bilingual research preview now exists (twelve L1 records, fourteen comparisons, three paths, a deterministic guide, a static Pages edition and a local contribution/review demo). This is **technical progress, not a passed validation gate**. Phase 1 interviews, brand-comprehension testing and schema validation are still outstanding; Phase 2's interface largely exists but its exit gate (internal users completing explore–read–compare–ask–contribute unaided) has not been tested; Phase 3's specialist review and pilot study have not begun. No record is above L1, and the review bridge is a single-operator demonstration, not moderation operations. Do not move the roadmap gate on code volume alone.
 
 ## Phase 1 — Discovery and schema (current)
 - Interview 10–15 prospective users across learner, bilingual, educator/researcher and developer groups.

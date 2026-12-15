@@ -88,8 +88,14 @@ export async function reviewContribution(
   id: string,
   decision: ReviewDecision,
   note: string,
-  actor = "编辑台",
+  actor: string,
 ): Promise<Contribution> {
+  if (!actor.trim()) {
+    throw Object.assign(new Error("A trusted reviewer identity is required."), {
+      code: "ACTOR_REQUIRED",
+    });
+  }
+
   const seed = dialogueSeeds.find((item) => item.id === id);
   if (seed) {
     throw Object.assign(new Error("Seed contributions are read-only."), {

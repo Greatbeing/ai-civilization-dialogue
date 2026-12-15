@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { concepts, dialogueSeeds } from "@ewc/content";
 import { createContribution, listContributions } from "@/lib/contribution-store";
+import { reviewWritesConfigured } from "@/lib/review-auth";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -9,18 +10,26 @@ const TYPES = ["question", "correction", "translation_note", "alternative_readin
 
 export async function GET() {
   const contributions = await listContributions();
-  return NextResponse.json({
-    contributions,
-    counts: {
-      total: contributions.length,
-      awaiting_review: contributions.filter(
-        (item) => item.status === "submitted" || item.status === "in_review",
-      ).length,
-      seeds: dialogueSeeds.length,
+  return NextResponse.json(
+    {
+      contributions,
+      counts: {
+        total: contributions.length,
+        awaiting_review: contributions.filter((item) =>
+          ["submitted", "in_review", "changes_requested"].includes(item.status),
+        ).length,
+        seeds: dialogueSeeds.length,
+      },
+      capabilities: {
+        review_writes: reviewWritesConfigured(),
+        contribution_writes: true,
+        durable_storage: false,
+      },
+      note:
+        "Demo store: JSON file in the local instance. Contribution submissions are unauthenticated and local-only. Review writes are fail-closed unless a server operator credential is configured. Do not expose publicly.",
     },
-    note:
-      "Demo store: JSON file in the local instance. No authentication; do not expose publicly.",
-  });
+    { headers: { "Cache-Control": "no-store" } },
+  );
 }
 
 export async function POST(request: NextRequest) {
@@ -72,11 +81,14 @@ export async function POST(request: NextRequest) {
       language,
       contributor: contributor || undefined,
     });
-    return NextResponse.json({ contribution }, { status: 201 });
+    return NextResponse.json(
+      { contribution },
+      { status: 201, headers: { "Cache-Control": "no-store" } },
+    );
   } catch {
     return NextResponse.json(
       { error: "storage_failed", message: "The demo store could not be written." },
-      { status: 500 },
+      { status: 500, headers: { "Cache-Control": "no-store" } },
     );
   }
 }

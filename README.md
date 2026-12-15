@@ -47,16 +47,16 @@ The repository now contains a working, bilingual vertical slice of the MVP — n
 - **Comparison Room** — fourteen dossiers derived from the records themselves (CMP—01…14). Each reads owner and comparandum side by side, then similarities, differences and a mandatory *limits of analogy* panel, with the owner's source ledger, status, related dossiers and a citable permalink (Chicago, BibTeX, `.bib`).
 - **Thought Bridge** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external generative model, no API keys. Every answer carries sealed citations, a retrieval trace, and abstains when evidence is thin or the request is an evaluative ranking.
 - **Learning Paths** — three guided routes with an opening judgement question, four reading stops, a closing question and browser-local progress.
-- **Dialogue Commons** — a contribution form plus a reviewer desk with a submit → review → decision-history state machine. The demo store is a local JSON file and is deliberately not production moderation.
+- **Dialogue Commons** — a contribution form plus a reviewer desk with a submit → review → decision-history state machine. The demo store is a local JSON file and is deliberately not production moderation. Contribution submission is unauthenticated in the local demo; review writes are **fail-closed** unless the server is configured with a single operator credential.
 - **Open developer surface** — documented JSON API (`POST /api/guide`), 30 internal grounding checks, bilingual sitemap, robots, locale proxy and static exports.
 
 Explore it in the running app at `/zh` or `/en`: atlas → concept record → comparison → bridge → contribution.
 
 ### Static GitHub Pages edition
 
-A **static GitHub Pages edition is live** at [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/). Reading, atlas records, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only because GitHub Pages has no server storage. The complete server edition, including `/api/guide` and the contribution review endpoints, runs locally with `npm run dev`.
+A **static GitHub Pages edition is live** at [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/). Reading, atlas records, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only because GitHub Pages has no server storage. The server edition runs locally with `npm run dev`; review writes there are closed until an operator sets `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`. See [deployment boundaries](docs/DEPLOYMENT.md) and [security boundaries](docs/SECURITY_BOUNDARIES.md).
 
-The Pages build is produced by `.github/workflows/pages.yml` with `STATIC_EXPORT=1`. It is the same source and content as the server app; only `src/app/api` and `src/proxy.ts` are removed for the static build, and the guide selects its in-browser path at build time.
+The Pages build is produced by `.github/workflows/pages.yml` with `STATIC_EXPORT=1` and deploys **only from `main`**. `.github/workflows/ci.yml` runs typecheck, tests and a production build on every pull request and non-main branch push. The static build is the same source and content as the server app; only `src/app/api` and `src/proxy.ts` are removed for the export, and the guide selects its in-browser path at build time.
 
 
 ### Quickstart
@@ -66,10 +66,13 @@ Requires Node.js 20 or newer. No API keys or external services are needed.
 ```bash
 npm install
 npm run dev      # http://localhost:3000, binds 0.0.0.0
-npm test         # content, guide, comparison and citation checks (38 tests)
-npm run build    # production build of all pages
+npm test              # content, guide, comparison, citation, security and API checks
+npm run build         # production build of all pages
 npm run typecheck
+npm run audit:content # repeatable 12-concept / 14-comparison inventory
 ```
+
+Review writes are disabled by default. For a local single-operator demonstration, copy `.env.example` to `.env.local` and set `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`; never commit real values. This is not user authentication.
 
 The workspace layout is `apps/web` (Next.js 16 App Router), `packages/ai-core` (retrieval, composition, benchmark), `packages/content-schema` (TypeScript types + JSON Schema) and `content` (versioned records). See [the decision log](docs/DECISION_LOG.md) for the stack and grounding decisions.
 
@@ -104,6 +107,10 @@ See [the verified project status](docs/PROJECT_STATUS.md) for completed work, op
 - [Content model](docs/CONTENT_MODEL.md)
 - [Research and editorial standards](docs/RESEARCH_STANDARDS.md)
 - [Technical architecture (provisional)](docs/TECHNICAL_ARCHITECTURE.md)
+- [Deployment boundaries](docs/DEPLOYMENT.md)
+- [Security boundaries](docs/SECURITY_BOUNDARIES.md)
+- [Content audit — baseline](docs/CONTENT_AUDIT.md)
+- [Implementation report](docs/IMPLEMENTATION_REPORT.md)
 - [Open-source governance](docs/OPEN_SOURCE_GOVERNANCE.md)
 - [License decision](docs/LICENSE_DECISION.md)
 - [12-month roadmap](docs/ROADMAP.md)
@@ -111,8 +118,8 @@ See [the verified project status](docs/PROJECT_STATUS.md) for completed work, op
 ## Status
 
 **Stage:** Working bilingual research preview.  
-**Shipped in code:** public web app, twelve curated records, three learning paths, grounded guide with citations and abstention, contribution review workflow, JSON API, automated checks and a production build.  
-**Not yet:** specialist (L3) review, community testing (L4), accounts, production moderation, a hosted public deployment or a completed accessibility/security audit.
+**Shipped in code:** public web app, twelve curated records, three learning paths, grounded guide with citations and abstention, contribution review workflow, fail-closed review authorization, CI verification, main-only Pages deployment, JSON API, automated checks and a production build.
+**Not yet:** specialist (L3) review, community testing (L4), bilateral evidence in the comparison schema, accounts, production moderation, a hosted server deployment or a completed accessibility/security audit.
 
 Every record is currently marked `under_review` at review level L1. Do not treat the preview as scholarly, legal, medical or religious authority. We prefer small, verifiable releases over promises of scale: trust, usefulness and sustained participation are the measures that must earn scale.
 

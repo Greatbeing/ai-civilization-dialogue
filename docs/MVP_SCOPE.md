@@ -67,11 +67,12 @@ These are candidates, not settled definitions. Identify Buddhist school, textual
 | --- | --- |
 | Curated concept pages | Implemented for 12 records; all at L1 editorial review, none at specialist review. |
 | Grounded AI guide | Implemented as deterministic retrieval + composition with citation validation and abstention. No generative model is used. |
-| Contribution workflow | Implemented as a demo state machine persisted to a local JSON file; no authentication or production moderation. |
+| Contribution workflow | Implemented as a demo state machine persisted to a local JSON file. Submission is unauthenticated; review writes are fail-closed unless the server operator configures `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`. No accounts, roles, appeals or production moderation. |
 | Multilingual foundation | Implemented: zh/en routes, records, navigation, editorial metadata and a locale proxy. |
 | Trust and accessibility | Implemented: status badges, source ledger, AI disclosure, keyboard search palette, semantic headings, skip link. A formal accessibility audit has not been run. |
 | New user completes the journey unaided | **Not yet tested.** Requires the pilot study described under Validation. |
-| Security, privacy and abuse checks | **Incomplete.** The demo store, rate limiting and hosting model are not production-grade. |
+| Bilateral comparison evidence | **Incomplete.** Fourteen comparisons each have one source list on the owner record; no comparison has separate comparandum-side primary texts, translations and scholarship. See `docs/CONTENT_AUDIT.md`. |
+| Security, privacy and abuse checks | **Incomplete.** Review writes fail closed and the static/server boundary is documented, but the demo store, public contribution write, rate limiting and hosting model are not production-grade. No external audit. |
 
 ## Validation
 Test with readers familiar and unfamiliar with each tradition, bilingual readers, translators and people from distinct cultural or educational backgrounds. Measure task completion, comprehension gain, misinterpretations, citation use, perceived fairness and trust.

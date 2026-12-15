@@ -4,6 +4,7 @@ import { ArrowUpRight, Clock3, FileCheck2, Users2 } from "lucide-react";
 
 import { ContributionStudio } from "@/components/contribution-studio";
 import { listContributions } from "@/lib/contribution-store";
+import { reviewWritesConfigured } from "@/lib/review-auth";
 import { concepts, dialogueSeeds } from "@ewc/content";
 import type { Locale } from "@/lib/site";
 import { isLocale, localePath } from "@/lib/site";
@@ -45,6 +46,7 @@ export default async function DialoguePage({
   }));
 
   const contributions = await listContributions();
+  const reviewWritesEnabled = reviewWritesConfigured();
   const pending = contributions.filter((item) =>
     ["submitted", "in_review", "changes_requested"].includes(item.status),
   ).length;
@@ -88,6 +90,7 @@ export default async function DialoguePage({
           locale={locale}
           conceptOptions={conceptOptions}
           initialContributions={contributions}
+          reviewWritesEnabled={reviewWritesEnabled}
         />
       </section>
 
