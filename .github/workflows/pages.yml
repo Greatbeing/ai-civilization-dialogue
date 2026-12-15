@@ -44,6 +44,7 @@ jobs:
         env:
           STATIC_EXPORT: "1"
           NEXT_PUBLIC_STATIC_EXPORT: "1"
+          NEXT_PUBLIC_BASE_PATH: "/ai-civilization-dialogue"
           NEXT_PUBLIC_SITE_URL: "https://greatbeing.github.io/ai-civilization-dialogue"
         run: npm run build
 

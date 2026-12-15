@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { assetPath } from "@/lib/site";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -166,7 +167,7 @@ export default async function HomePage({
       <section className="relative overflow-hidden border-b border-line">
         <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[58%] lg:block">
           <Image
-            src="/art/hero-ink.jpg"
+            src={assetPath("/art/hero-ink.jpg")}
             alt=""
             fill
             priority
@@ -268,7 +269,7 @@ export default async function HomePage({
 
           <div className="relative mt-4 aspect-[16/9] overflow-hidden border border-line lg:hidden">
             <Image
-              src="/art/hero-ink.jpg"
+              src={assetPath("/art/hero-ink.jpg")}
               alt=""
               fill
               priority
