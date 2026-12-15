@@ -6,6 +6,11 @@ Build a global, multilingual commons that helps people understand ideas across c
 The long-term aspiration is to serve hundreds of millions—and potentially billions—of people. That is an ambition, not a launch metric or a claim. The project must earn scale through usefulness, trust, accessibility and durable participation.
 
 ## 2. The problem
+
+The project began with one conversation. A well-read European reader opened the *Analects* and put it down: short sayings, no arguments, no system — on his account, not philosophy, and Confucius not a philosopher. He was not hostile; he had no way in. Nothing told him who compiled the book, what genre it belongs to, what 仁 loses as the single word "benevolence", or that the question *is this philosophy?* depends on which philosophy he was taught first. The Chinese word for "philosophy" itself, 哲學, was coined to translate a Greek category by a scholar who did not think the East had one.
+
+That failure was not his, and not Confucius's. It was a failure of the conditions for reading: no context, a translation that dropped the argument, no account of what the text was trying to do. The same failure runs the other way — a Chinese reader who dismisses the *Republic* after ten pages has been given the same non-conditions.
+
 People encounter unfamiliar traditions through fragments: decontextualized quotations, machine translations, stereotypes, ideological summaries, short-form content and AI answers without provenance. These channels often remove the historical and conceptual context that gives an idea its meaning.
 
 The problem is linguistic, contextual, conceptual, epistemic, social and practical. Readers often lack historical background; similar words may carry different assumptions; primary sources and interpretations are blended; online discussion rewards speed and conflict; and high-quality cross-cultural learning is difficult to access in multiple languages.

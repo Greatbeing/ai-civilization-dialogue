@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>A place for the world to understand one another.</strong><br>
-  <sub>An open, source-grounded commons for reading across traditions — beginning with a question, not a definition.</sub><br>
+  <sub>Using AI to take down two walls: the wall of language, and the wall of what we assume a text is supposed to be.</sub><br>
   <sub><i>One unbroken corridor around a shared courtyard, returning to a single vermilion square — the passage every explanation comes back to.</i></sub>
 </p>
 
@@ -24,13 +24,39 @@
 
 ---
 
-Cross-cultural reading usually arrives in fragments: a quotation stripped of its history, one translated word doing the work of two different ideas, a confident answer with no source behind it. This project builds the opposite — a small, traceable body of reading that starts from a question an ordinary person actually asks, borrows two or three traditions to answer it, and leaves their disagreement intact.
+## The conversation this began with
 
-**This repository is the whole thing:** the readings, the atlas they point into, the app that renders both, and the editorial standards that govern them. It runs today as a bilingual research preview. Nothing here has been specialist-reviewed or reader-tested, and this page says so wherever it matters.
+A few years ago I was talking with a well-read man from Europe about the *Analects*. He had opened it and put it down. Short sayings, no arguments, no system — as far as he was concerned, this was not philosophy, and Confucius did not deserve the name.
 
-## Start here
+He was not being hostile. He simply had no way in. Nobody had told him that the book was put together by students after the teacher died, that its genre is not the treatise, that 仁 does not survive translation as the single word "benevolence", or that the question *is this philosophy?* depends on which philosophy you were taught first.
 
-Three readings, about six minutes each. One ordinary situation, two or three traditions, one distinction worth keeping.
+That last question is sharper than it looks. The Chinese word now used for "philosophy", 哲學, was coined by the Japanese scholar Nishi Amane to translate *philosophy*, first in print in 1874 — and he did not believe the East had any. The category arrived with its borders already drawn.
+
+The failure in that conversation was not his, and it was not Confucius's. It was a failure of the **conditions for reading**: no context, a translation that had quietly dropped the argument, no way to see what the text was trying to do.
+
+This project exists to rebuild those conditions.
+
+## The two walls
+
+Understanding breaks at two places. Translation only addresses the first.
+
+**The wall of language.** Words do not map one to one. 仁 is not "benevolence". 道 is not "the Way". 礼 is not "ritual". A fluent translation that is subtly wrong is worse than a slow one that shows its seams.
+
+**The wall of assumptions.** What a text is supposed to look like. What counts as an argument. Whether a thinker must have a system. Whether a tradition must justify itself in another tradition's vocabulary. These assumptions are rarely stated, so they are almost never examined — and they decide the verdict before the reading starts.
+
+AI can help with both, but not the way it usually does. Asked to explain the *Analects*, a language model will produce something fluent, confident and smooth — and smooth is exactly the problem: it hands you the conclusion and hides the distance. Our use is narrower and less glamorous. Retrieve from a curated corpus. Show the passage in the original next to a plain rendering. Mark what is translation, what is interpretation, what is contested. Keep the source attached to the sentence. And when the evidence is thin, say so instead of guessing.
+
+## A line this project does not cross
+
+**We are not here to prove that Confucius was great.** We are here so that someone who has actually read him — with the context, the genre, the untranslatable words and the counter-readings in front of them — can decide for themselves.
+
+If what we publish only works on people who already agree, it is not this project any more.
+
+The same test runs the other way. A Chinese reader who closes the *Republic* after ten pages and concludes that Plato is mysticism deserves exactly the same help, and the same respect for their objection.
+
+## Read one now
+
+The front door is not a defence of any tradition. It is three ordinary questions, each read through two or three traditions, each leaving one distinction behind.
 
 | Reading | Lenses | The distinction it leaves |
 | --- | --- | --- |
@@ -38,24 +64,22 @@ Three readings, about six minutes each. One ordinary situation, two or three tra
 | **[When someone hurts me, should I hit back?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/when-someone-hurts-me)** | 恕 reciprocity · 无为 noncoercive action · 慈悲 compassion | **反击 / 设界 / 报复** — retaliate, set a boundary, take revenge |
 | **[What would it mean to live well?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/a-good-life)** | 仁 humaneness · 道 the way · 自然 self-so | **方向 / 模板 / 表演** — direction, template, performance |
 
-Each one follows the same shape: a concrete scene → two or three views, left unreconciled → one real distinction → a short passage with a plain-language rendering → what this does *not* mean → a question you can carry → sources and limits, folded away at the end.
+About six minutes each. After reading, you should be able to say the distinction in your own words and point to where it comes from. If you cannot, the reading has failed — [open an issue](https://github.com/Greatbeing/ai-civilization-dialogue/issues/new).
 
-After five minutes you should be able to say the distinction in your own words and point to where it comes from. If you cannot, the reading has failed — [open an issue](https://github.com/Greatbeing/ai-civilization-dialogue/issues/new).
-
-<sub>The live site is built from `main`. Pages added on this branch appear online once it is merged.</sub>
+<sub>The live site is built from `main`; pages added on a branch appear once it is merged.</sub>
 
 ## What runs today
 
-A working bilingual vertical slice, not a mockup and not a production service. Numbers match the site's own navigation.
+A working bilingual vertical slice. Not a mockup, not a production service.
 
-- **00 · Questions (人间问题)** — the three readings above, in Chinese and English, each resolving every section to an existing concept record and one of its passages. No new sources are invented for the sake of readability.
-- **01 · Atlas (文明图鉴)** — twelve sourced concept records from Confucian, Daoist and Buddhist thought: definition, original passages, translation notes, interpretations, comparisons with mandatory *limits of analogy*, a source ledger with rights status, and known limitations.
-- **02 · Compare (对照)** — fourteen dossiers derived from the records themselves. Owner and comparandum side by side, then similarities, differences and a mandatory limits panel; citable permalink in Chicago and BibTeX.
-- **03 · Bridge (思想桥)** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external model, no API keys. Every answer carries sealed citations and a retrieval trace, and abstains when evidence is thin or the question asks for a ranking.
-- **04 · Paths (学习路径)** — three guided routes, each with an opening judgement question, four reading stops and a closing question; progress stays in the browser.
-- **05 · Dialogue (对话公地)** — a contribution form and a reviewer desk with a submit → review → decision-history state machine. Writes are **fail-closed** without a server-configured operator credential. This is a single-desk demonstration, not moderation.
+- **00 · Questions (人间问题)** — the three readings above, in Chinese and English. Every section resolves to an existing concept record and one of its passages; no source is invented for the sake of readability.
+- **01 · Atlas (文明图鉴)** — twelve sourced concept records from Confucian, Daoist and Buddhist thought: definition, original passages, translation notes, competing interpretations, comparisons with mandatory *limits of analogy*, a source ledger with rights status, and known limitations. This is where a question like *is the Analects philosophy?* is actually argued, with sources on the table.
+- **02 · Compare (对照)** — fourteen dossiers derived from the records. Owner and comparandum side by side, then similarities, differences and a limits panel; thirteen of them say plainly that the other side has no atlas record yet.
+- **03 · Bridge (思想桥)** — the grounded guide. Deterministic retrieval and composition over the curated corpus, no external model, no API keys. Sealed citations, a retrieval trace, and abstention when evidence is thin.
+- **04 · Paths (学习路径)** — three guided routes: an opening judgement question, four reading stops, a closing question. Progress stays in the browser.
+- **05 · Dialogue (对话公地)** — a contribution form and a reviewer desk. Writes are fail-closed without a server-configured operator credential. A single-desk demonstration, not moderation.
 
-The reader's route is short on purpose: **entrance → question → reading → concept → comparison → bridge**. The atlas is the deeper layer, not a separate product.
+The reader's route is short on purpose: **entrance → question → reading → concept → comparison → bridge**.
 
 ## Run it
 
@@ -72,7 +96,7 @@ npm run audit:content  # inventory + structural content checks (non-zero on erro
 
 Review writes are off by default. For a single-operator demonstration, copy `.env.example` to `.env.local` and set `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`; never commit real values. This is a shared operator token, not user authentication.
 
-**Static edition:** [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/) is generated by `.github/workflows/pages.yml`, and only `main` deploys it. Reading, the atlas, comparisons, search and citations are fully static; the guide runs the same deterministic logic in the browser; contributions are read-only because Pages has no server. The static build is the same source as the server app — only `src/app/api` and `src/proxy.ts` are removed for the export. Details: [deployment](docs/DEPLOYMENT.md) · [security boundaries](docs/SECURITY_BOUNDARIES.md).
+**Static edition:** [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/) is generated by `.github/workflows/pages.yml`, and only `main` deploys it. Reading, the atlas, comparisons, search and citations are fully static; the guide runs the same deterministic logic in the browser; contributions are read-only there. The static build is the same source as the server app — only `src/app/api` and `src/proxy.ts` are removed for the export. Details: [deployment](docs/DEPLOYMENT.md) · [security boundaries](docs/SECURITY_BOUNDARIES.md).
 
 ## How it is put together
 
@@ -89,9 +113,9 @@ Content is data, not markup: records are versioned, checked against a schema, an
 
 ## What this refuses to do
 
-- **Difference before equivalence.** A resemblance is not an identity. Every comparison carries a mandatory limits-of-analogy panel, and thirteen of the fourteen say plainly that the other side has no atlas record yet.
+- **Difference before equivalence.** A resemblance is not an identity. Every comparison carries a mandatory limits-of-analogy panel.
 - **Provenance travels with the idea.** Sources are not a footer; they are part of the record. Translations are marked as working translations, not as scholarly ones.
-- **No manufactured consensus.** Readings leave traditions disagreeing where they disagree. Where a question touches safety — the one about being hurt — the reading says so before it says anything else.
+- **No manufactured consensus.** Readings leave traditions disagreeing where they disagree. The one about being hurt puts safety first, before any classical text.
 - **AI as assistant, never authority.** The guide composes from the corpus and abstains when it cannot. It does not generate a fluent answer and hope.
 - **Ordinary readers are not a simplified audience.** Plain language, not shallow language. The distinction is the product; the scholarship is what makes it trustworthy.
 
@@ -106,7 +130,7 @@ It is not a translation engine, a universal encyclopedia, a debate arena tuned f
 | Fail-closed review writes, main-only deployment, CI on every pull request | Accounts, roles, durable moderation, hosted server edition |
 | Browser QA at 390 / 1280 / 1440 px | Accessibility audit with assistive technology; security and copyright review |
 
-Every record is marked `under_review` at review level **L1**. Nothing here is scholarly, legal, medical or religious authority. We would rather be small and checkable than large and unverifiable: trust, usefulness and sustained participation are the things that must earn scale, not page views.
+Every record is marked `under_review` at review level **L1**. Nothing here is scholarly, legal, medical or religious authority. We would rather be small and checkable than large and unverifiable.
 
 ## Take part
 
