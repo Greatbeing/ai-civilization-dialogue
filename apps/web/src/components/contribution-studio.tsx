@@ -302,7 +302,7 @@ export function ContributionStudio({
                 <select
                   value={conceptId}
                   onChange={(event) => setConceptId(event.target.value)}
-                  className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none focus:border-line-strong"
+                  className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none focus:border-vermilion/70"
                 >
                   {conceptOptions.map((concept) => (
                     <option key={concept.id} value={concept.id}>
@@ -316,7 +316,7 @@ export function ContributionStudio({
                 <select
                   value={language}
                   onChange={(event) => setLanguage(event.target.value as "zh" | "en")}
-                  className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none focus:border-line-strong"
+                  className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none focus:border-vermilion/70"
                 >
                   <option value="zh">中文</option>
                   <option value="en">English</option>
@@ -351,7 +351,7 @@ export function ContributionStudio({
                 placeholder={
                   isZh ? "用一句话说明这条贡献要修正或补充什么" : "One sentence on what this changes"
                 }
-                className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none placeholder:text-ink-3 focus:border-line-strong"
+                className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
               />
             </label>
 
@@ -369,7 +369,7 @@ export function ContributionStudio({
                     ? "具体说明你的依据、推理与建议修改之处。请区分文本证据、学术解释与个人推论。"
                     : "Set out your evidence, reasoning and proposed change. Distinguish textual evidence, scholarship and your own inference."
                 }
-                className="mt-1.5 w-full resize-y border border-line bg-paper px-3 py-2.5 text-[13px] leading-relaxed outline-none placeholder:text-ink-3 focus:border-line-strong"
+                className="mt-1.5 w-full resize-y border border-line bg-paper px-3 py-2.5 text-[13px] leading-relaxed outline-none placeholder:text-ink-3 focus:border-vermilion/70"
               />
               <span className="mt-1 block text-right font-mono text-[8px] text-ink-3">
                 {body.length} / 2000
@@ -390,7 +390,7 @@ export function ContributionStudio({
                     ? "给出可核查的出处：章节、版本、页码或链接。"
                     : "Give a checkable reference: chapter, edition, page or link."
                 }
-                className="mt-1.5 w-full resize-y border border-line bg-paper px-3 py-2.5 text-[13px] leading-relaxed outline-none placeholder:text-ink-3 focus:border-line-strong"
+                className="mt-1.5 w-full resize-y border border-line bg-paper px-3 py-2.5 text-[13px] leading-relaxed outline-none placeholder:text-ink-3 focus:border-vermilion/70"
               />
             </label>
 
@@ -403,7 +403,7 @@ export function ContributionStudio({
                 onChange={(event) => setContributor(event.target.value)}
                 maxLength={60}
                 placeholder={ui.anonymous}
-                className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none placeholder:text-ink-3 focus:border-line-strong"
+                className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 text-[13px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
               />
             </label>
 
@@ -610,7 +610,7 @@ export function ContributionStudio({
                               }))
                             }
                             placeholder={ui.reviewerNote}
-                            className="w-full border border-line bg-paper px-2.5 py-2 text-[11.5px] outline-none placeholder:text-ink-3 focus:border-line-strong"
+                            className="w-full border border-line bg-paper px-2.5 py-2 text-[11.5px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
                           />
                           <div className="mt-2 flex flex-wrap gap-2">
                             {(

@@ -143,7 +143,13 @@ export default async function ComparisonPage({
                 </span>
               </div>
               <h1 className="display mt-4 max-w-3xl text-[clamp(2.2rem,4.8vw,4rem)]">
-                {title}
+                {isZh && title.includes("（")
+                  ? title.split(/(?=（)/).map((part) => (
+                      <span key={part} className="block">
+                        {part}
+                      </span>
+                    ))
+                  : title}
               </h1>
               <p className="mt-5 max-w-2xl font-serif text-[18px] leading-[1.7] text-ink-2 text-pretty md:text-[20px]">
                 {comparisonQuestion(entry, locale)}
@@ -182,7 +188,7 @@ export default async function ComparisonPage({
               <div className="relative overflow-hidden border border-line bg-surface p-5 md:p-6">
                 <span
                   aria-hidden="true"
-                  className="glyph-watermark pointer-events-none absolute -right-3 -top-6 font-serif text-[7rem] leading-none"
+                  className="glyph-watermark pointer-events-none absolute -right-3 -top-6 font-serif text-[7rem] leading-none opacity-[0.09] dark:opacity-[0.13]"
                 >
                   {owner.labels.original_script ?? owner.labels.zh}
                 </span>

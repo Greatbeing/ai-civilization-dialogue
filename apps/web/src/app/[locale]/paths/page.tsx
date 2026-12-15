@@ -14,7 +14,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const isZh = locale === "zh";
   return {
-    title: isZh ? "学习路径 · 四条有入口的路线" : "Learning paths · four routes with an entrance",
+    title: isZh ? "学习路径 · 三条有入口的路线" : "Learning paths · three routes with an entrance",
     description: isZh
       ? "以问题而非章节组织的引导路径：入门前先答一问，读四站记录，离开前再判断一次。"
       : "Guided routes organised by question rather than chapter: answer before you start, read four records, judge again at the end.",
@@ -64,7 +64,7 @@ export default async function PathsPage({
       </section>
 
       <section className="wrap py-10 md:py-12">
-        <div className="grid gap-4 lg:grid-cols-2">
+        <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
           {learningPaths.map((path, index) => {
             const tradition = TRADITIONS[path.tradition.id]?.[locale] ?? path.tradition.name;
             return (
@@ -88,7 +88,7 @@ export default async function PathsPage({
                   </span>
                 </div>
 
-                <h2 className="mt-4 max-w-[92%] font-serif text-[22px] leading-[1.35] text-ink">
+                <h2 className="mt-4 font-serif text-[20px] leading-[1.35] text-ink">
                   <Link href={localePath(locale, `/paths/${path.id}`)} className="hover:text-vermilion">
                     {isZh ? path.title_zh : path.title_en}
                   </Link>

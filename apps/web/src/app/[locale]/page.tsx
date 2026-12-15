@@ -172,16 +172,16 @@ export default async function HomePage({
             fill
             priority
             sizes="60vw"
-            className="object-cover object-center"
+            className="object-cover object-center dark:opacity-[0.35] dark:contrast-[.9] dark:invert dark:hue-rotate-180 dark:mix-blend-screen"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-paper via-paper/35 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-paper to-transparent" />
           <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-paper to-transparent" />
         </div>
 
-        <div className="wrap relative z-10 grid gap-10 py-14 md:py-20 lg:min-h-[720px] lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-          <div className="max-w-2xl">
-            <div className="flex items-center gap-3">
+        <div className="wrap relative z-10 grid gap-10 py-14 md:py-20 lg:min-h-[720px] lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+          <div className="max-w-3xl">
+            <div className="animate-rise flex items-center gap-3">
               <span className="relative flex h-2 w-2">
                 <span className="pulse-dot absolute inset-0 rounded-full bg-vermilion" />
                 <span className="relative h-2 w-2 rounded-full bg-vermilion" />
@@ -189,17 +189,22 @@ export default async function HomePage({
               <p className="eyebrow">{strings.preview}</p>
             </div>
 
-            <h1 className="display mt-7 text-[clamp(2.85rem,6vw,5.4rem)]">
-              {strings.h1a}
-              <br />
-              <span className="text-vermilion">{strings.h1b}</span>
+            <h1
+              className={`animate-rise display mt-7 [animation-delay:60ms] ${
+                isZh
+                  ? "text-[clamp(2.7rem,5.4vw,4.6rem)]"
+                  : "text-[clamp(2.4rem,4.6vw,4rem)]"
+              }`}
+            >
+              <span className="block">{strings.h1a}</span>
+              <span className="mt-1 block text-vermilion">{strings.h1b}</span>
             </h1>
 
-            <p className="mt-7 max-w-lg font-serif text-[17px] leading-[1.8] text-ink-2 text-pretty md:text-lg">
+            <p className="animate-rise mt-7 max-w-lg font-serif text-[17px] leading-[1.8] text-ink-2 text-pretty [animation-delay:120ms] md:text-lg">
               {strings.sub}
             </p>
 
-            <div className="mt-9 flex flex-wrap items-center gap-3">
+            <div className="animate-rise mt-9 flex flex-wrap items-center gap-3 [animation-delay:200ms]">
               <Link href={localePath(locale, "/atlas")} className="btn btn-accent">
                 {strings.ctaAtlas}
                 <ArrowRight size={15} strokeWidth={1.6} />
@@ -210,7 +215,7 @@ export default async function HomePage({
               </Link>
             </div>
 
-            <dl className="mt-12 grid max-w-xl grid-cols-2 gap-x-6 gap-y-6 border-t border-line pt-6 sm:grid-cols-4">
+            <dl className="animate-rise mt-12 grid max-w-xl grid-cols-2 gap-x-6 gap-y-6 border-t border-line pt-6 [animation-delay:280ms] sm:grid-cols-4">
               {strings.stats.map(([value, label]) => (
                 <div key={label}>
                   <dt className="font-serif text-[1.7rem] leading-none text-ink">
@@ -224,7 +229,7 @@ export default async function HomePage({
             </dl>
           </div>
 
-          <div className="relative hidden lg:block" aria-hidden="true">
+          <div className="animate-rise relative hidden [animation-delay:340ms] lg:block" aria-hidden="true">
             <div className="absolute bottom-4 right-4 w-[310px] border border-line bg-paper/95 p-5 shadow-[0_30px_80px_-40px_rgba(30,24,12,0.55)] backdrop-blur">
               <div className="flex items-center justify-between">
                 <p className="eyebrow">{isZh ? "试点记录 · C—01" : "Pilot record · C—01"}</p>
@@ -267,14 +272,14 @@ export default async function HomePage({
             </span>
           </div>
 
-          <div className="relative mt-4 aspect-[16/9] overflow-hidden border border-line lg:hidden">
+          <div className="animate-rise relative mt-4 aspect-[16/9] overflow-hidden border border-line [animation-delay:200ms] lg:hidden">
             <Image
               src={assetPath("/art/hero-ink.jpg")}
               alt=""
               fill
               priority
-              sizes="100vw"
-              className="object-cover"
+              sizes="(min-width: 768px) 640px, 100vw"
+              className="object-cover dark:opacity-[0.35] dark:contrast-[.9] dark:invert dark:hue-rotate-180 dark:mix-blend-screen"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-paper/70 via-transparent to-transparent" />
           </div>
@@ -381,7 +386,7 @@ export default async function HomePage({
               className="group relative flex min-h-[290px] flex-col justify-between overflow-hidden border border-ink bg-ink p-6 text-paper transition hover:border-vermilion md:col-span-4 md:p-8"
             >
               <div className="flex items-start justify-between">
-                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-paper/45">
+                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-paper/60">
                   01 · {isZh ? "文明图鉴" : "Civilization Atlas"}
                 </span>
                 <Compass size={18} className="text-paper/50" strokeWidth={1.3} />
@@ -390,7 +395,7 @@ export default async function HomePage({
                 <h3 className="font-serif text-[2.4rem] leading-none">
                   {isZh ? "文明图鉴" : "Civilization Atlas"}
                 </h3>
-                <p className="mt-2 font-mono text-[9.5px] uppercase tracking-[0.1em] text-paper/40">
+                <p className="mt-2 font-mono text-[9.5px] uppercase tracking-[0.1em] text-paper/55">
                   {concepts.length} records · {sourceCount} source entries
                 </p>
                 <p className="mt-5 max-w-md text-[13.5px] leading-[1.8] text-paper/65">
@@ -619,7 +624,7 @@ export default async function HomePage({
 
             <aside className="flex flex-col justify-between gap-8 border border-line bg-ink p-6 text-paper md:p-8">
               <div>
-                <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-paper/45">
+                <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-paper/60">
                   {isZh ? "它如何工作" : "How it works"}
                 </p>
                 <ol className="mt-5 space-y-5">
@@ -669,7 +674,7 @@ export default async function HomePage({
                 </p>
                 <Link
                   href={localePath(locale, "/bridge")}
-                  className="mt-4 inline-flex items-center gap-2 border border-paper/25 px-3 py-2 font-mono text-[9.5px] uppercase tracking-[0.08em] text-paper transition hover:border-paper/60"
+                  className="mt-4 inline-flex items-center gap-2 border border-paper/25 px-3 py-2 font-mono text-[9.5px] uppercase tracking-[0.08em] text-paper transition hover:border-[#f4efe3]/60"
                 >
                   {ui.ask}
                   <ArrowRight size={12} strokeWidth={1.5} />
@@ -817,23 +822,23 @@ export default async function HomePage({
       </section>
 
       {/* ------------------------------------------------------------- cta */}
-      <section className="relative overflow-hidden bg-ink text-paper">
+      <section className="relative overflow-hidden bg-[#14130f] text-[#f4efe3]">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-10 top-0 select-none font-serif text-[16rem] leading-none text-paper/[0.04] md:text-[24rem]"
+          className="pointer-events-none absolute -right-10 top-0 select-none font-serif text-[16rem] leading-none text-[#f4efe3]/[0.04] md:text-[24rem]"
         >
           和
         </div>
         <div className="wrap relative z-10 py-16 md:py-24">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
             <div>
-              <p className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-paper/45">
+              <p className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-[#f4efe3]/60">
                 07 — {isZh ? "共建" : "Build together"}
               </p>
-              <h2 className="display mt-5 max-w-2xl text-[clamp(2.2rem,4.6vw,4rem)] text-paper">
+              <h2 className="display mt-5 max-w-2xl text-[clamp(2.2rem,4.6vw,4rem)] text-[#f4efe3]">
                 {strings.ctaTitle}
               </h2>
-              <p className="mt-6 max-w-xl text-[14px] leading-[1.9] text-paper/60">
+              <p className="mt-6 max-w-xl text-[14px] leading-[1.9] text-[#f4efe3]/60">
                 {strings.ctaBody}
               </p>
             </div>
@@ -842,19 +847,19 @@ export default async function HomePage({
                 href="https://github.com/Greatbeing/ai-civilization-dialogue/blob/main/CONTRIBUTING.md"
                 target="_blank"
                 rel="noreferrer"
-                className="btn w-full border-paper/30 bg-paper text-ink hover:bg-vermilion hover:text-white lg:w-auto"
+                className="btn w-full border-[#f4efe3]/30 bg-[#f4efe3] text-[#191712] hover:bg-vermilion hover:text-white lg:w-auto"
               >
                 {isZh ? "阅读贡献指南" : "Read the contribution guide"}
                 <ArrowUpRight size={15} strokeWidth={1.5} />
               </Link>
               <Link
                 href={localePath(locale, "/developers")}
-                className="btn w-full border-paper/25 text-paper hover:border-paper/60 lg:w-auto"
+                className="btn w-full border-[#f4efe3]/25 text-[#f4efe3] hover:border-[#f4efe3]/60 lg:w-auto"
               >
                 {isZh ? "打开开发者平台" : "Open the developer platform"}
                 <ArrowRight size={15} strokeWidth={1.5} />
               </Link>
-              <p className="mt-2 text-right font-mono text-[9px] uppercase tracking-[0.08em] text-paper/35">
+              <p className="mt-2 text-right font-mono text-[9px] uppercase tracking-[0.08em] text-[#f4efe3]/55">
                 {isZh
                   ? "无需代表一个文明 · 只需把一件事说清楚"
                   : "No need to represent a civilisation · just make one thing clearer"}
@@ -862,14 +867,14 @@ export default async function HomePage({
             </div>
           </div>
 
-          <div className="mt-14 flex flex-col gap-3 border-t border-paper/15 pt-6 md:flex-row md:items-center md:justify-between">
-            <p className="font-serif text-[15px] text-paper/60">
+          <div className="mt-14 flex flex-col gap-3 border-t border-[#f4efe3]/15 pt-6 md:flex-row md:items-center md:justify-between">
+            <p className="font-serif text-[15px] text-[#f4efe3]/60">
               「君子和而不同。」
-              <span className="ml-3 font-mono text-[9px] uppercase tracking-[0.08em] text-paper/35">
+              <span className="ml-3 font-mono text-[9px] uppercase tracking-[0.08em] text-[#f4efe3]/55">
                 {isZh ? "《论语》13.23" : "Analects 13.23"}
               </span>
             </p>
-            <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-paper/35">
+            <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-[#f4efe3]/55">
               {BRAND.en} · 2026
             </p>
           </div>

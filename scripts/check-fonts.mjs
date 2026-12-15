@@ -12,6 +12,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const required = [
   "node_modules/@fontsource-variable/source-serif-4/index.css",
   "node_modules/@fontsource-variable/instrument-sans/index.css",
+  "node_modules/@fontsource-variable/noto-sans-sc/index.css",
   "node_modules/@fontsource/noto-serif-sc/400.css",
   "node_modules/@fontsource/noto-serif-sc/600.css",
   "node_modules/@fontsource/jetbrains-mono/400.css",

@@ -23,7 +23,14 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: repoRoot,
   },
-  allowedDevOrigins: ["*.e2b.app", "*.e2b.dev", "localhost:3000", "127.0.0.1:3000"],
+  allowedDevOrigins: [
+    "*.e2b.app",
+    "*.e2b.dev",
+    "localhost",
+    "127.0.0.1",
+    "localhost:3000",
+    "127.0.0.1:3000",
+  ],
   ...(staticExport
     ? {}
     : {

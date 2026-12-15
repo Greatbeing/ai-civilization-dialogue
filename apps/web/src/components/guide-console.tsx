@@ -397,6 +397,7 @@ export function GuideConsole({
   const [feedback, setFeedback] = useState<Record<string, "up" | "down" | undefined>>({});
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const lastAnswerRef = useRef<HTMLDivElement>(null);
   const autoAskedRef = useRef(false);
 
   useEffect(() => {
@@ -414,10 +415,22 @@ export function GuideConsole({
   }, [initialQuery]);
 
   useEffect(() => {
-    scrollRef.current?.scrollTo({
-      top: scrollRef.current.scrollHeight,
-      behavior: "smooth",
-    });
+    if (loading) {
+      scrollRef.current?.scrollTo({
+        top: scrollRef.current.scrollHeight,
+        behavior: "smooth",
+      });
+      return;
+    }
+    const answer = lastAnswerRef.current;
+    const container = scrollRef.current;
+    if (answer && container) {
+      const offset =
+        answer.getBoundingClientRect().top -
+        container.getBoundingClientRect().top +
+        container.scrollTop;
+      container.scrollTo({ top: Math.max(0, offset - 16), behavior: "smooth" });
+    }
   }, [messages, loading]);
 
   async function ask(question: string) {
@@ -548,7 +561,7 @@ export function GuideConsole({
             </div>
           ) : (
             <div className="space-y-8">
-              {messages.map((message) =>
+              {messages.map((message, index) =>
                 message.role === "user" ? (
                   <div key={message.id} className="flex flex-col items-end">
                     <p className="font-mono text-[8px] uppercase tracking-[0.1em] text-ink-3">
@@ -573,18 +586,22 @@ export function GuideConsole({
                     </button>
                   </div>
                 ) : (
-                  <AnswerCard
+                  <div
                     key={message.id}
-                    message={message}
-                    locale={locale}
-                    feedback={feedback}
-                    onFeedback={(id, value) =>
-                      setFeedback((current) => ({
-                        ...current,
-                        [id]: current[id] === value ? undefined : value,
-                      }))
-                    }
-                  />
+                    ref={index === messages.length - 1 ? lastAnswerRef : undefined}
+                  >
+                    <AnswerCard
+                      message={message}
+                      locale={locale}
+                      feedback={feedback}
+                      onFeedback={(id, value) =>
+                        setFeedback((current) => ({
+                          ...current,
+                          [id]: current[id] === value ? undefined : value,
+                        }))
+                      }
+                    />
+                  </div>
                 ),
               )}
 
@@ -616,7 +633,7 @@ export function GuideConsole({
           }}
           className="border-t border-line p-3 md:p-4"
         >
-          <div className="flex items-end gap-2 border border-line bg-surface p-2 focus-within:border-line-strong">
+          <div className="flex items-end gap-2 border border-line bg-surface p-2 transition focus-within:border-vermilion/70">
             <textarea
               id="guide-input"
               ref={inputRef}

@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/instrument-sans";
+import "@fontsource-variable/noto-sans-sc";
 import "@fontsource/noto-serif-sc/400.css";
 import "@fontsource/noto-serif-sc/600.css";
 import "./globals.css";
