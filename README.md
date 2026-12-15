@@ -1,149 +1,141 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg">
-    <img src="brand/logo-primary.svg" alt="东西会客厅 · East-West Commons" width="420">
-  </picture>
-</p>
+# 东西会客厅 | East-West Commons
 
-<p align="center">
-  <strong>A place for the world to understand one another.</strong><br>
-  <sub>An open, source-grounded commons for reading across traditions — beginning with a question, not a definition.</sub><br>
-  <sub><i>One unbroken corridor around a shared courtyard, returning to a single vermilion square — the passage every explanation comes back to.</i></sub>
-</p>
+> **A global, AI-enabled commons for cross-civilizational understanding and dialogue.**  
+> 一个让不同文明彼此理解、让世界共同参与建设的开放平台。
 
-<p align="center">
-  <a href="README.zh-CN.md">中文</a> · <strong>English</strong>
-</p>
+**东西会客厅（East-West Commons）** is the public-facing brand of this project. This repository is the collaborative research and engineering home for building it.
 
-<p align="center">
-  <a href="https://github.com/Greatbeing/ai-civilization-dialogue/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/ai-civilization-dialogue/ci.yml?branch=main&label=verify&style=flat-square&labelColor=191712&color=4A6757" alt="CI"></a>
-  <a href="https://github.com/Greatbeing/ai-civilization-dialogue/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/ai-civilization-dialogue/pages.yml?branch=main&label=pages&style=flat-square&labelColor=191712&color=A3342B" alt="Pages"></a>
-  <img src="https://img.shields.io/badge/stage-research%20preview%20%C2%B7%20L1-A3342B?style=flat-square&labelColor=191712" alt="Stage: research preview, L1">
-  <a href="LICENSES.md"><img src="https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-4A6757?style=flat-square&labelColor=191712" alt="Licence"></a>
-</p>
+## Why this project
 
----
+Language translation alone cannot resolve cultural misunderstanding. Ideas are shaped by history, institutions, religions, philosophical traditions and lived experience. A useful bridge must preserve those contexts while making ideas understandable across audiences.
 
-Cross-cultural reading usually arrives in fragments: a quotation stripped of its history, one translated word doing the work of two different ideas, a confident answer with no source behind it. This project builds the opposite — a small, traceable body of reading that starts from a question an ordinary person actually asks, borrows two or three traditions to answer it, and leaves their disagreement intact.
+We are building a platform where people can explore reliable cultural knowledge, compare concepts without flattening their differences, learn through AI-assisted explanations, and engage in respectful dialogue.
 
-**This repository is the whole thing:** the readings, the atlas they point into, the app that renders both, and the editorial standards that govern them. It runs today as a bilingual research preview. Nothing here has been specialist-reviewed or reader-tested, and this page says so wherever it matters.
+## Mission
 
-## Start here
+Help people understand civilizations beyond stereotypes and language barriers; help knowledge travel with context; and invite developers, researchers, translators, educators and curious readers worldwide to build the commons together.
 
-Three readings, about six minutes each. One ordinary situation, two or three traditions, one distinction worth keeping.
+## Product pillars
 
-| Reading | Lenses | The distinction it leaves |
-| --- | --- | --- |
-| **[Why do I never feel like enough?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/not-enough)** | 君子 the exemplary person · 无为 noncoercive action · 空 emptiness | **改善 / 证明 / 执取** — improve, prove, grasp |
-| **[When someone hurts me, should I hit back?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/when-someone-hurts-me)** | 恕 reciprocity · 无为 noncoercive action · 慈悲 compassion | **反击 / 设界 / 报复** — retaliate, set a boundary, take revenge |
-| **[What would it mean to live well?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/a-good-life)** | 仁 humaneness · 道 the way · 自然 self-so | **方向 / 模板 / 表演** — direction, template, performance |
+1. **Civilization Atlas** — curated, sourced knowledge about traditions, historical contexts, people, texts and concepts.
+2. **AI Thought Bridge** — audience-aware explanations and translations grounded in traceable sources, with uncertainty and conceptual differences made visible.
+3. **Dialogue Commons** — moderated, multilingual conversations, questions, annotations and collaborative interpretation.
+4. **Learning Paths** — structured journeys for readers with different backgrounds, languages and levels of prior knowledge.
+5. **Open Developer Platform** — documented data models, APIs, tools and contribution workflows that let the global community extend the platform.
 
-Each one follows the same shape: a concrete scene → two or three views, left unreconciled → one real distinction → a short passage with a plain-language rendering → what this does *not* mean → a question you can carry → sources and limits, folded away at the end.
+## Principles
 
-After five minutes you should be able to say the distinction in your own words and point to where it comes from. If you cannot, the reading has failed — [open an issue](https://github.com/Greatbeing/ai-civilization-dialogue/issues/new).
+- **Fidelity before fluency:** preserve the meaning, context and ambiguity of source materials.
+- **Difference before equivalence:** comparisons must not turn resemblance into identity.
+- **Plurality, not essentialism:** no civilization is internally uniform; avoid “East thinks X, West thinks Y” generalizations.
+- **Dialogue, not propaganda:** support reciprocal inquiry, disagreement and correction.
+- **Evidence and provenance:** cite sources, identify interpretive choices, distinguish fact from inference.
+- **Human accountability:** AI assists; people remain responsible for scholarship, moderation and consequential editorial decisions.
+- **Open by design, safe by practice:** welcome contributions while respecting privacy, copyright, security and community standards.
 
-<sub>The live site is built from `main`. Pages added on this branch appear online once it is merged.</sub>
+## Initial MVP
 
-## What runs today
+The first release will test one focused experience: **explore a curated concept, understand its source context, compare carefully selected perspectives, ask an AI guide for an audience-aware explanation, and submit a correction or contribution.**
 
-A working bilingual vertical slice, not a mockup and not a production service. Numbers match the site's own navigation.
+The initial content scope will be deliberately small: selected concepts from the *Analects*, the *Daodejing* and Buddhist thought, alongside carefully sourced comparative materials. Expansion to additional Chinese and non-Chinese traditions will follow research quality and community capacity.
 
-- **00 · Questions (人间问题)** — the three readings above, in Chinese and English, each resolving every section to an existing concept record and one of its passages. No new sources are invented for the sake of readability.
-- **01 · Atlas (文明图鉴)** — twelve sourced concept records from Confucian, Daoist and Buddhist thought: definition, original passages, translation notes, interpretations, comparisons with mandatory *limits of analogy*, a source ledger with rights status, and known limitations.
-- **02 · Compare (对照)** — fourteen dossiers derived from the records themselves. Owner and comparandum side by side, then similarities, differences and a mandatory limits panel; citable permalink in Chicago and BibTeX.
-- **03 · Bridge (思想桥)** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external model, no API keys. Every answer carries sealed citations and a retrieval trace, and abstains when evidence is thin or the question asks for a ranking.
-- **04 · Paths (学习路径)** — three guided routes, each with an opening judgement question, four reading stops and a closing question; progress stays in the browser.
-- **05 · Dialogue (对话公地)** — a contribution form and a reviewer desk with a submit → review → decision-history state machine. Writes are **fail-closed** without a server-configured operator credential. This is a single-desk demonstration, not moderation.
+## Research preview: what runs today
 
-The reader's route is short on purpose: **entrance → question → reading → concept → comparison → bridge**. The atlas is the deeper layer, not a separate product.
+The repository now contains a working, bilingual vertical slice of the MVP — not a mockup and not a production service.
 
-## Run it
+**Start here:** [**人间问题 / Human Questions**](docs/HUMAN_QUESTIONS.md) — three five-to-six-minute bilingual readings that begin with a situation rather than a concept. They reuse the existing sourced records, keep the evidence folded at the end, and make no specialist-review claim.
 
-Node.js 20.9 or newer. No API keys, no external services, no paid resources.
+- **Human Questions** — `/questions`: 我为什么总觉得自己不够？ / 别人冒犯我，我该不该反击？ / 怎样才算好好生活？ Each reading starts from a real scene, borrows two or three traditions, and leaves one distinction. The underlying atlas stays one click away.
+- **Civilization Atlas** — twelve sourced concept records (Confucian, Daoist, Buddhist), each with definition, original passages, bilingual translation notes, interpretations, comparisons with explicit *limits of analogy*, a source ledger, editing status, review level and known limitations.
+- **Comparison Room** — fourteen dossiers derived from the records themselves (CMP—01…14). Each reads owner and comparandum side by side, then similarities, differences and a mandatory *limits of analogy* panel, with the owner's source ledger, status, related dossiers and a citable permalink (Chicago, BibTeX, `.bib`).
+- **Thought Bridge** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external generative model, no API keys. Every answer carries sealed citations, a retrieval trace, and abstains when evidence is thin or the request is an evaluative ranking.
+- **Learning Paths** — three guided routes with an opening judgement question, four reading stops, a closing question and browser-local progress.
+- **Dialogue Commons** — a contribution form plus a reviewer desk with a submit → review → decision-history state machine. The demo store is a local JSON file and is deliberately not production moderation. Contribution submission is unauthenticated in the local demo; review writes are **fail-closed** unless the server is configured with a single operator credential.
+- **Open developer surface** — documented JSON API (`POST /api/guide`), 30 internal grounding checks, bilingual sitemap, robots, locale proxy and static exports.
+
+Explore it in the running app at `/zh` or `/en`. The ordinary-reader route is **question → reading → concept → comparison → bridge**; the atlas remains the deeper layer.
+
+### Static GitHub Pages edition
+
+A **static GitHub Pages edition is live** at [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/). Reading, atlas records, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only because GitHub Pages has no server storage. The server edition runs locally with `npm run dev`; review writes there are closed until an operator sets `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`. See [deployment boundaries](docs/DEPLOYMENT.md) and [security boundaries](docs/SECURITY_BOUNDARIES.md).
+
+The Pages build is produced by `.github/workflows/pages.yml` with `STATIC_EXPORT=1` and deploys **only from `main`**. `.github/workflows/ci.yml` runs typecheck, tests and a production build on every pull request and non-main branch push. The static build is the same source and content as the server app; only `src/app/api` and `src/proxy.ts` are removed for the export, and the guide selects its in-browser path at build time.
+
+
+### Quickstart
+
+Requires Node.js 20 or newer. No API keys or external services are needed.
 
 ```bash
 npm install
-npm run dev            # http://localhost:3000 — /zh or /en
-npm test               # 59 tests: content, questions, guide, citations, security
-npm run build          # production build, 87 prerendered routes
+npm run dev      # http://localhost:3000, binds 0.0.0.0
+npm test              # content, questions, guide, comparison, citation, security and API checks
+npm run build         # production build of all pages
 npm run typecheck
-npm run audit:content  # inventory + structural content checks (non-zero on error)
+npm run audit:content # repeatable 12-concept / 14-comparison / 3-reading inventory
 ```
 
-Review writes are off by default. For a single-operator demonstration, copy `.env.example` to `.env.local` and set `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`; never commit real values. This is a shared operator token, not user authentication.
+Review writes are disabled by default. For a local single-operator demonstration, copy `.env.example` to `.env.local` and set `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`; never commit real values. This is not user authentication.
 
-**Static edition:** [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/) is generated by `.github/workflows/pages.yml`, and only `main` deploys it. Reading, the atlas, comparisons, search and citations are fully static; the guide runs the same deterministic logic in the browser; contributions are read-only because Pages has no server. The static build is the same source as the server app — only `src/app/api` and `src/proxy.ts` are removed for the export. Details: [deployment](docs/DEPLOYMENT.md) · [security boundaries](docs/SECURITY_BOUNDARIES.md).
+The workspace layout is `apps/web` (Next.js 16 App Router), `packages/ai-core` (retrieval, composition, benchmark), `packages/content-schema` (TypeScript types + JSON Schema) and `content` (versioned records). See [the decision log](docs/DECISION_LOG.md) for the stack and grounding decisions.
 
-## How it is put together
+## Workstreams
 
-```
-apps/web                  Next.js 16 · App Router · bilingual routes · paper/ink design tokens
-packages/ai-core          retrieval · composition · citation sealing · abstention · benchmark
-packages/content-schema   TypeScript types + Draft 2020-12 JSON Schema
-content/                  12 concepts · 14 comparisons · 3 readings · 3 paths · corpus 0.2.0
-docs/                     vision · editorial standards · audit · decision log · limits
-tests/                    content integrity, bilingual parity, grounding, security
-```
+- Product discovery and user research
+- Civilization studies and comparative philosophy
+- Classical texts, translations and interpretation
+- Intercultural communication and learning design
+- AI grounding, retrieval, evaluation and safety
+- Open-source engineering, documentation and community governance
 
-Content is data, not markup: records are versioned, checked against a schema, and rendered by routes that cannot invent a source. The stack and grounding decisions are recorded one by one in the [decision log](docs/DECISION_LOG.md).
+## How to participate
 
-## What this refuses to do
+The repository is open for global collaboration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow, [docs/OPEN_SOURCE_GOVERNANCE.md](docs/OPEN_SOURCE_GOVERNANCE.md) for governance, and [LICENSES.md](LICENSES.md) for the software/content licence boundaries. Please do not submit third-party material unless its rights permit the proposed use and redistribution.
 
-- **Difference before equivalence.** A resemblance is not an identity. Every comparison carries a mandatory limits-of-analogy panel, and thirteen of the fourteen say plainly that the other side has no atlas record yet.
-- **Provenance travels with the idea.** Sources are not a footer; they are part of the record. Translations are marked as working translations, not as scholarly ones.
-- **No manufactured consensus.** Readings leave traditions disagreeing where they disagree. Where a question touches safety — the one about being hurt — the reading says so before it says anything else.
-- **AI as assistant, never authority.** The guide composes from the corpus and abstains when it cannot. It does not generate a fluent answer and hope.
-- **Ordinary readers are not a simplified audience.** Plain language, not shallow language. The distinction is the product; the scholarship is what makes it trustworthy.
+## Licences
 
-It is not a translation engine, a universal encyclopedia, a debate arena tuned for outrage, or a channel for one civilization to explain another.
+- Software and schemas: [Apache-2.0](LICENSE).
+- Original documentation and educational content: [CC BY 4.0](LICENSE-CONTENT.md).
+- Third-party materials and brand assets are excluded unless a separate notice expressly says otherwise. See [the licence map](LICENSES.md).
+
+## Project status
+
+See [the verified project status](docs/PROJECT_STATUS.md) for completed work, open blockers and immediate next actions.
+
+## Project documents
+
+- [Brand and positioning](docs/BRAND.md)
+- [Product vision and strategy](docs/PRODUCT_VISION.md)
+- [MVP scope and acceptance criteria](docs/MVP_SCOPE.md)
+- [Content model](docs/CONTENT_MODEL.md)
+- [Research and editorial standards](docs/RESEARCH_STANDARDS.md)
+- [Technical architecture (provisional)](docs/TECHNICAL_ARCHITECTURE.md)
+- [Deployment boundaries](docs/DEPLOYMENT.md)
+- [Security boundaries](docs/SECURITY_BOUNDARIES.md)
+- [Human Questions editorial standard](docs/HUMAN_QUESTIONS.md)
+- [Content audit — baseline](docs/CONTENT_AUDIT.md)
+- [Implementation report — plan §8](docs/IMPLEMENTATION_REPORT.md)
+- [Implementation report — Human Questions](docs/IMPLEMENTATION_REPORT_QUESTIONS.md)
+- [Open-source governance](docs/OPEN_SOURCE_GOVERNANCE.md)
+- [License decision](docs/LICENSE_DECISION.md)
+- [12-month roadmap](docs/ROADMAP.md)
 
 ## Status
 
-| Running and checked | Not yet |
-| --- | --- |
-| Bilingual app, three readings, twelve records, fourteen dossiers, three paths, grounded guide, citation export, search, sitemap | Ordinary-reader testing of the readings (the north-star measure) |
-| 59 tests, content audit that fails on structural errors, typecheck, 87-route production build, static export | Specialist (L3) review with named reviewers, scope and dates |
-| Fail-closed review writes, main-only deployment, CI on every pull request | Accounts, roles, durable moderation, hosted server edition |
-| Browser QA at 390 / 1280 / 1440 px | Accessibility audit with assistive technology; security and copyright review |
+**Stage:** Working bilingual research preview.  
+**Shipped in code:** public web app, three bilingual Human Questions readings, twelve curated records, three learning paths, grounded guide with citations and abstention, contribution review workflow, fail-closed review authorization, CI verification, main-only Pages deployment, JSON API, automated checks and a production build.
+**Not yet:** ordinary-reader testing of the new reading layer, specialist (L3) review, community testing (L4), bilateral evidence in the comparison schema, accounts, production moderation, a hosted server deployment or a completed accessibility/security audit.
 
-Every record is marked `under_review` at review level **L1**. Nothing here is scholarly, legal, medical or religious authority. We would rather be small and checkable than large and unverifiable: trust, usefulness and sustained participation are the things that must earn scale, not page views.
+Every record is currently marked `under_review` at review level L1. Do not treat the preview as scholarly, legal, medical or religious authority. We prefer small, verifiable releases over promises of scale: trust, usefulness and sustained participation are the measures that must earn scale.
 
-## Take part
+---
 
-The work needs several kinds of people, and not all of them write code:
+**中文简介**
 
-- **Readers** — read one of the three readings and tell us where it lost you. That is currently the most valuable contribution the project can receive.
-- **Researchers and translators** — Classical Chinese glosses, Buddhist terminology, translation notes, comparative sources.
-- **Educators and learning designers** — whether the format actually teaches, and how to test that.
-- **Engineers** — retrieval quality, accessibility, evaluation, the contribution and review pipeline.
-- **Reviewers** — the L3 step that would let a record leave L1.
+东西会客厅是一个面向普通人、面向全球的开放阅读空间，致力于让不同文化背景的人跨越语言与认知壁垒，理解彼此的思想、历史与价值观。
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md), the [editorial standard for the readings](docs/HUMAN_QUESTIONS.md), and [governance](docs/OPEN_SOURCE_GOVERNANCE.md). Please do not submit third-party material unless its rights permit the proposed use and redistribution.
+我们从人真正会问的问题开始：我为什么总觉得自己不够？别人冒犯我，我该不该反击？怎样才算好好生活？每篇读本借两三个传统的眼光，留下一个可以带走的区分，再把来源与限制交给想继续深入的人。
 
-<details>
-<summary><strong>Project documents</strong></summary>
+平台不是简单翻译工具，也不是单向文化宣传渠道，而是由可核查的概念记录、短读本、AI 阅读向导、学习体验、公众纠错和全球开发者协作共同构成的开放项目。
 
-- [Product vision and strategy](docs/PRODUCT_VISION.md)
-- [Brand and positioning](docs/BRAND.md)
-- [MVP scope and acceptance criteria](docs/MVP_SCOPE.md)
-- [Human Questions editorial standard](docs/HUMAN_QUESTIONS.md)
-- [Content model](docs/CONTENT_MODEL.md)
-- [Research and editorial standards](docs/RESEARCH_STANDARDS.md)
-- [Content audit — baseline](docs/CONTENT_AUDIT.md)
-- [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
-- [Deployment boundaries](docs/DEPLOYMENT.md)
-- [Security boundaries](docs/SECURITY_BOUNDARIES.md)
-- [Verified project status](docs/PROJECT_STATUS.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Decision log](docs/DECISION_LOG.md)
-- [Implementation report — Human Questions](docs/IMPLEMENTATION_REPORT_QUESTIONS.md)
-- [Implementation report — verification and delivery](docs/IMPLEMENTATION_REPORT.md)
-- [Open-source governance](docs/OPEN_SOURCE_GOVERNANCE.md)
-
-</details>
-
-## Licence
-
-Software and schemas under [Apache-2.0](LICENSE); original documentation and educational content under [CC BY 4.0](LICENSE-CONTENT.md). Third-party material and brand assets are excluded unless a separate notice says otherwise — see [the licence map](LICENSES.md).
-
-<p align="center"><sub>东西会客厅 · 回廊 — built in the open, and honest about how far it has actually got.</sub></p>
+**长期愿景：让文明之间的理解像知识一样自由流动。**
