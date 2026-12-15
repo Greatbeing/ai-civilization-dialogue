@@ -50,7 +50,13 @@ The initial content scope will be deliberately small: selected concepts from the
 
 ## How to participate
 
-The repository is currently being prepared for open collaboration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proposed workflow and [docs/OPEN_SOURCE_GOVERNANCE.md](docs/OPEN_SOURCE_GOVERNANCE.md) for the governance model. Repository visibility and the project’s software/content licenses must be confirmed before public launch.
+The repository is open for global collaboration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow, [docs/OPEN_SOURCE_GOVERNANCE.md](docs/OPEN_SOURCE_GOVERNANCE.md) for governance, and [LICENSES.md](LICENSES.md) for the software/content licence boundaries. Please do not submit third-party material unless its rights permit the proposed use and redistribution.
+
+## Licences
+
+- Software and schemas: [Apache-2.0](LICENSE).
+- Original documentation and educational content: [CC BY 4.0](LICENSE-CONTENT.md).
+- Third-party materials and brand assets are excluded unless a separate notice expressly says otherwise. See [the licence map](LICENSES.md).
 
 ## Project status
 
