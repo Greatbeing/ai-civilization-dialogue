@@ -52,6 +52,10 @@ The initial content scope will be deliberately small: selected concepts from the
 
 The repository is currently being prepared for open collaboration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proposed workflow and [docs/OPEN_SOURCE_GOVERNANCE.md](docs/OPEN_SOURCE_GOVERNANCE.md) for the governance model. Repository visibility and the project’s software/content licenses must be confirmed before public launch.
 
+## Project status
+
+See [the verified project status](docs/PROJECT_STATUS.md) for completed work, open blockers and immediate next actions.
+
 ## Project documents
 
 - [Brand and positioning](docs/BRAND.md)
