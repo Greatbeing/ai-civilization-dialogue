@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.1",
+  "record_type": "learning_path",
+  "id": "path-buddhist-empty",
+  "title_zh": "从缘起到慈悲：空的四个层次",
+  "title_en": "From conditions to compassion: four layers of emptiness",
+  "subtitle_zh": "理解「空」为何不是虚无，以及它如何与无我、慈悲相连。",
+  "subtitle_en": "Understand why emptiness is not nihilism, and how it connects to non-self and compassion.",
+  "tradition": {
+    "id": "buddhist",
+    "name": "佛教 / Buddhist",
+    "school_or_lineage": "Early Buddhist teaching and Mahāyāna Madhyamaka",
+    "historical_scope": "Early canon to Nāgārjuna and later Mahāyāna",
+    "geographical_scope": "South Asia and East Asia"
+  },
+  "audience_zh": "对佛教哲学好奇、希望避免「空＝什么都没有」这一常见误解的读者。",
+  "audience_en": "Readers curious about Buddhist philosophy who want to avoid the common 'emptiness = nothing' misreading.",
+  "duration_minutes": 28,
+  "objectives_zh": [
+    "能用条件性解释缘起，而不把它等同于线性因果。",
+    "能说明空不是虚无，也不是道家的无。",
+    "能解释无我为何不等于否认人的存在。",
+    "能说明大乘为何把慈悲与空性相连。"
+  ],
+  "objectives_en": [
+    "Explain dependent origination as conditionality, not linear causation.",
+    "Explain why emptiness is neither nihilism nor Daoist wu.",
+    "Explain why non-self does not deny persons.",
+    "Explain why Mahāyāna connects compassion to emptiness."
+  ],
+  "steps": [
+    {
+      "id": "step-yuanqi",
+      "concept_id": "concept-yuanqi",
+      "title_zh": "缘起：条件，而非第一因",
+      "title_en": "Dependent origination: conditions, not a first cause",
+      "prompt_zh": "读「此有故彼有」。这里的「故」是时间上的先后，还是逻辑上的依赖？两者都可能，但后果不同。",
+      "prompt_en": "Read 'when this exists, that comes to be'. Is the 'because' temporal or logical? Both are possible, with different consequences."
+    },
+    {
+      "id": "step-kong",
+      "concept_id": "concept-kong",
+      "title_zh": "空：没有自性，不是没有事物",
+      "title_en": "Emptiness: no essence, not no things",
+      "prompt_zh": "《心经》说「色即是空」。如果空等于什么都没有，这句话会变成什么？",
+      "prompt_en": "The Heart Sutra says 'form is emptiness'. If emptiness meant nothing at all, what would the sentence become?"
+    },
+    {
+      "id": "step-wuwo",
+      "concept_id": "concept-wuwo",
+      "title_zh": "无我：谁在受苦？",
+      "title_en": "Non-self: who suffers?",
+      "prompt_zh": "如果五蕴中没有恒常的「我」，业与解脱的连续性如何说明？注意不同部派给出的不同答案。",
+      "prompt_en": "If no permanent self is found among the aggregates, how is the continuity of karma and liberation explained? Note the different answers schools give."
+    },
+    {
+      "id": "step-cibei",
+      "concept_id": "concept-cibei",
+      "title_zh": "慈悲：空性如何不变成冷漠",
+      "title_en": "Compassion: how emptiness avoids indifference",
+      "prompt_zh": "《金刚经》中，菩萨发愿度尽众生，随即又说实无众生得度。这两句话如何共存？",
+      "prompt_en": "In the Diamond Sutra the bodhisattva vows to liberate all beings, then says no being is liberated. How do the two claims coexist?"
+    }
+  ],
+  "before_question": {
+    "id": "q-buddhist-before",
+    "prompt_zh": "「缘起」主要说明的是？",
+    "prompt_en": "Dependent origination primarily explains:",
+    "options": [
+      {
+        "id": "a",
+        "zh": "万物由第一因创造。",
+        "en": "That all things are created by a first cause."
+      },
+      {
+        "id": "b",
+        "zh": "现象依条件而生起与息灭。",
+        "en": "That phenomena arise and cease in dependence on conditions."
+      },
+      {
+        "id": "c",
+        "zh": "一切早已被命运注定。",
+        "en": "That everything is predetermined by fate."
+      },
+      {
+        "id": "d",
+        "zh": "万物拥有永恒不变的自性。",
+        "en": "That things possess an eternal, unchanging essence."
+      }
+    ],
+    "answer_id": "b",
+    "explanation_zh": "缘起说的是条件性：此有故彼有，此无故彼无。它既否定无因生，也否定第一因。",
+    "explanation_en": "Dependent origination is conditionality: when this exists, that comes to be; when this ceases, that ceases. It denies both causeless arising and a first cause."
+  },
+  "after_question": {
+    "id": "q-buddhist-after",
+    "prompt_zh": "下列哪一项最准确地表达「空」？",
+    "prompt_en": "Which best captures emptiness?",
+    "options": [
+      {
+        "id": "a",
+        "zh": "什么都没有，世界是幻觉。",
+        "en": "Nothing exists; the world is an illusion."
+      },
+      {
+        "id": "b",
+        "zh": "现象没有独立、恒常、自足的自性。",
+        "en": "Phenomena lack independent, permanent, self-sufficient essence."
+      },
+      {
+        "id": "c",
+        "zh": "空就是道家的「无」。",
+        "en": "Emptiness is the same as the Daoist wu."
+      },
+      {
+        "id": "d",
+        "zh": "空是一种神秘体验，无法讨论。",
+        "en": "Emptiness is a mystical experience beyond discussion."
+      }
+    ],
+    "answer_id": "b",
+    "explanation_zh": "空是自性的缺席，不是现象的缺席。中观以缘起论证空，并保留世俗谛上的因果与伦理。",
+    "explanation_en": "Emptiness is the absence of essence, not of phenomena. Madhyamaka argues from dependent origination and preserves causation and ethics at the conventional level."
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The path presents a primarily Madhyamaka reading; Theravāda and Yogācāra perspectives are not developed.",
+      "Comprehension questions are unvalidated pilot instruments."
+    ],
+    "limitations_zh": [
+      "本路径主要采中观读法；上座部与唯识视角未展开。",
+      "理解题是未经验证的试点工具。"
+    ]
+  },
+  "version": "0.1"
+}

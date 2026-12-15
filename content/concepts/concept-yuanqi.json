@@ -1,0 +1,322 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-yuanqi",
+  "labels": {
+    "zh": "缘起",
+    "en": "Dependent origination",
+    "original_script": "緣起",
+    "transliteration": "yuánqǐ / paṭiccasamuppāda",
+    "aliases": [
+      "dependent origination",
+      "dependent co-arising",
+      "pratītyasamutpāda",
+      "conditionality"
+    ]
+  },
+  "tradition": {
+    "id": "buddhist",
+    "name": "佛教 / Buddhist",
+    "school_or_lineage": "Early Buddhist texts; developed by Abhidharma schools, Madhyamaka and Yogācāra",
+    "historical_scope": "c. 5th century BCE onward; interpretations differ sharply between early Buddhist, Abhidharma and Mahāyāna traditions",
+    "geographical_scope": "South Asia; later Central Asia, East Asia and Tibet"
+  },
+  "definition": {
+    "short_zh": "缘起是说一切现象依条件而生起、依条件而息灭：不是由第一因创造，也不是毫无因由地出现。",
+    "short_en": "Dependent origination is the teaching that phenomena arise and cease in dependence on conditions: not created by a first cause, and not arising without causes.",
+    "expanded_zh": "缘起的核心表述是：「此有故彼有，此生故彼生；此无故彼无，此灭故彼灭。」它描述的是一种条件性的生起，而非一条单向的因果链。早期经典以十二支说明苦的生起与止息：无明缘行，行缘识……生缘老死；逆转则导向解脱。\n\n对这一公式的解释并不统一。阿毗达磨传统倾向于把十二支理解为跨越多生的因果序列；中观则以缘起论证「空」——正因为依缘而起，诸法没有自性。现代读者常把缘起简化为「万物相连」的浪漫整体论，但那既不是早期文本的论证目标，也容易抹去其解脱论的语境。",
+    "expanded_en": "The core formula is: 'When this exists, that comes to be; with the arising of this, that arises. When this does not exist, that does not come to be; with the cessation of this, that ceases.' It describes conditioned arising rather than a one-way causal chain. Early texts apply it to the twelve links, explaining the arising and cessation of suffering: ignorance conditions formations, formations condition consciousness, and so on to birth and aging-and-death; reversing the sequence leads to liberation.\n\nInterpretations diverge. Abhidharma traditions often read the twelve links as a causal sequence spanning multiple lives; Madhyamaka uses dependent origination to argue for emptiness — precisely because things arise dependently, they lack svabhāva (own-being). Modern readers often reduce the teaching to a romantic holism ('everything is connected'), which is neither the argumentative target of the early texts nor faithful to their soteriological context.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Dependent origination is not a theory of everything; it is advanced to explain the arising and cessation of suffering.",
+    "It is not linear efficient causation: conditions co-arise and mutually support one another.",
+    "The twelve links are interpreted differently across Buddhist schools, including within a single lifetime and across lifetimes."
+  ],
+  "scope_notes_zh": [
+    "缘起不是万有理论；它被提出来解释苦的生起与止息。",
+    "它不是线性的动力因：诸条件共同生起、相互支撑。",
+    "十二支在不同佛教部派中有不同解释，包括一世内与跨世两种读法。"
+  ],
+  "passages": [
+    {
+      "id": "passage-yuanqi-formula",
+      "locator": "《雜阿含經》(T99)，緣起相應",
+      "text_zh": "此有故彼有，此生故彼生；此無故彼無，此滅故彼滅。",
+      "translation_en": "When this exists, that comes to be; with the arising of this, that arises. When this does not exist, that does not come to be; with the cessation of this, that ceases.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The Chinese formula condenses the Pali 'imasmiṃ sati idaṃ hoti' construction. The point is conditionality, not temporal succession alone.",
+      "translation_note_zh": "汉文公式压缩了巴利语「imasmiṃ sati idaṃ hoti」的结构。要点是条件性，而不只是时间先后。",
+      "source_reference_id": "src-yuanqi-agama"
+    },
+    {
+      "id": "passage-yuanqi-heart",
+      "locator": "《般若波羅蜜多心經》(T251)",
+      "text_zh": "無無明，亦無無明盡，乃至無老死，亦無老死盡。",
+      "translation_en": "There is no ignorance, and no extinction of ignorance, up to no aging-and-death and no extinction of aging-and-death.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The Heart Sutra negates the twelve links themselves, a Mahāyāna move that radicalises conditionality into emptiness rather than denying the links' conventional use.",
+      "translation_note_zh": "《心经》否定的正是十二支本身，这是大乘把条件性彻底化为空的举措，而不是否认诸支的世俗用法。",
+      "source_reference_id": "src-yuanqi-heart"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-yuanqi-agama",
+      "source_type": "primary_text",
+      "title": "Saṃyuktāgama (雜阿含經), Chinese translation",
+      "creator_or_translator": "Translated by Guṇabhadra (traditional attribution)",
+      "publication_details": "Taishō Tripiṭaka vol. 2, no. 99; CBETA digital edition",
+      "locator": "緣起相應 (Nidāna-saṃyukta)",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0099",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "Chinese formulation of dependent origination",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "缘起的汉文表述",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-yuanqi-heart",
+      "source_type": "primary_text",
+      "title": "Heart Sutra (般若波羅蜜多心經), Chinese translation",
+      "creator_or_translator": "Xuanzang (translator, traditional attribution)",
+      "publication_details": "Taishō Tripiṭaka vol. 8, no. 251; CBETA digital edition",
+      "locator": "T251",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "Mahāyāna development of conditionality",
+        "passage text"
+      ],
+      "supports_zh": [
+        "大乘对条件性的发展",
+        "段落文本"
+      ]
+    },
+    {
+      "id": "src-yuanqi-sn12",
+      "source_type": "primary_text",
+      "title": "Nidānasaṃyutta, Saṃyutta Nikāya 12",
+      "creator_or_translator": "Early Buddhist textual tradition",
+      "publication_details": "Pali canonical text; SuttaCentral edition",
+      "locator": "SN 12.1–12.2",
+      "url": "https://suttacentral.net/sn12.1",
+      "language": "pi",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (Pali canonical text); SuttaCentral translations have separate licences",
+      "supports": [
+        "Pali formulation of conditionality",
+        "twelve links"
+      ],
+      "supports_zh": [
+        "巴利语的条件性表述",
+        "十二支"
+      ]
+    },
+    {
+      "id": "src-yuanqi-gethin",
+      "source_type": "scholarship",
+      "title": "The Foundations of Buddhism",
+      "creator_or_translator": "Rupert Gethin",
+      "publication_details": "Oxford University Press, 1998",
+      "locator": "Chapters on the Buddha's teaching and dependent arising",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "early Buddhist doctrine of conditionality",
+        "textual context"
+      ],
+      "supports_zh": [
+        "早期佛教的条件性教说",
+        "文本语境"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-yuanqi-garfield",
+      "source_type": "scholarship",
+      "title": "The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā",
+      "creator_or_translator": "Jay L. Garfield (translation and commentary)",
+      "publication_details": "Oxford University Press, 1995",
+      "locator": "Chapter 24, verses 18–19 and commentary",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "Madhyamaka identification of dependent origination with emptiness"
+      ],
+      "supports_zh": [
+        "中观将缘起等同于空"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-yuanqi-1",
+      "claim": "The formula presents conditionality rather than linear causation: it states that phenomena arise in dependence on conditions, not that a first cause produces them.",
+      "claim_zh": "这一公式呈现的是条件性，而非线性因果：它说明现象依条件而起，而非由第一因所造。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-yuanqi-agama",
+        "src-yuanqi-sn12"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-yuanqi-2",
+      "claim": "Gethin presents dependent origination as a central soteriological analysis: it explains how suffering arises and how the cessation of its conditions brings liberation, rather than as a general metaphysics of the universe.",
+      "claim_zh": "盖辛把缘起呈现为一种核心的解脱论分析：它说明苦如何生起、条件的止息如何带来解脱，而非一套关于宇宙的普遍形而上学。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Rupert Gethin",
+      "author_or_school_zh": "鲁伯特·盖辛",
+      "source_reference_ids": [
+        "src-yuanqi-gethin",
+        "src-yuanqi-sn12"
+      ],
+      "status": "well_supported",
+      "alternatives": [
+        "Abhidharma readings that systematise conditionality into a comprehensive causal theory of dharma-events.",
+        "Mahāyāna readings that extend dependent origination to all phenomena, including the path itself."
+      ],
+      "alternatives_zh": [
+        "把条件性系统化为诸法事件的完整因果理论的阿毗达磨读法。",
+        "把缘起扩展至一切现象（包括道本身）的大乘读法。"
+      ]
+    },
+    {
+      "id": "interp-yuanqi-3",
+      "claim": "Nāgārjuna argues that because things arise dependently they lack own-being, so dependent origination and emptiness are not two doctrines but two descriptions of the same situation.",
+      "claim_zh": "龙树论证：正因为诸法依缘而起，所以没有自性；缘起与空因此不是两套教义，而是对同一实况的两种描述。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Nāgārjuna, Mūlamadhyamakakārikā",
+      "author_or_school_zh": "龙树《中论》",
+      "source_reference_ids": [
+        "src-yuanqi-garfield",
+        "src-yuanqi-heart"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Readings that keep emptiness as a soteriological strategy rather than a metaphysical thesis.",
+        "Yogācāra accounts that analyse conditionality through the three natures."
+      ],
+      "alternatives_zh": [
+        "把空保持为救度论策略、而非形上学命题的读法。",
+        "以三性分析条件性的唯识读法。"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-yuanqi-causation",
+      "compared_concept": "Linear efficient causation (cause → effect)",
+      "compared_concept_zh": "线性的动力因（因 → 果）",
+      "comparison_question": "Is dependent origination just another word for causation?",
+      "comparison_question_zh": "缘起只是因果的另一种说法吗？",
+      "similarities": [
+        "Both are concerned with why things happen and with regularities between conditions and outcomes.",
+        "Both can be expressed in conditional form ('if this, then that')."
+      ],
+      "similarities_zh": [
+        "两者都关心事情为何发生，以及条件与结果之间的规律性。",
+        "两者都可用条件句表述（「若此，则彼」）。"
+      ],
+      "differences": [
+        "Dependent origination is a soteriological analysis of suffering and its cessation; modern causation debates concern explanation, laws and mechanisms.",
+        "Conditions are multiple and mutually supporting, not a single efficient cause, and the model resists a first cause.",
+        "Buddhist discussions embed causation in karma, rebirth and liberation, which have no counterpart in Humean or mechanistic causation."
+      ],
+      "differences_zh": [
+        "缘起是对苦及其止息的救度论分析；现代因果争论关心解释、定律与机制。",
+        "诸条件是多重且相互支撑的，不是单一动力因，且该模型排斥第一因。",
+        "佛教讨论把因果嵌在业、轮回与解脱中，这些在休谟式或机械论因果中没有对应物。"
+      ],
+      "limits_of_analogy": [
+        "Reading dependent origination as a species of efficient causation imports a substance-causation framework the texts do not assume.",
+        "The popular slogan 'everything is connected' is too vague to be testable and obscures the specific links.",
+        "Buddhist schools disagree about the interpretation of conditionality; there is no single 'Buddhist causation'."
+      ],
+      "limits_of_analogy_zh": [
+        "把缘起读作动力因的一个种类，会引入文本并不预设的实体因果框架。",
+        "流行口号「一切相连」过于含糊，无法检验，也遮蔽了具体的支分。",
+        "佛教部派对条件性的解释不一；不存在单一的「佛教因果论」。"
+      ],
+      "source_reference_ids": [
+        "src-yuanqi-agama",
+        "src-yuanqi-gethin",
+        "src-yuanqi-garfield"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-kong",
+      "label": "空 emptiness",
+      "note_zh": "中观以缘起论证空：依缘而起，故无自性。",
+      "note_en": "Madhyamaka argues from dependent origination to emptiness: arising dependently, things lack own-being."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-wuwo",
+      "label": "无我 non-self",
+      "note_zh": "五蕴依条件而生，其中没有一个恒常的自我。",
+      "note_en": "The aggregates arise conditionally, and no permanent self is found among them."
+    },
+    {
+      "type": "not_equivalent_to",
+      "label": "vague holism ('everything is connected')",
+      "note_zh": "缘起有具体的支分与论证结构，不等于泛泛的整体论。",
+      "note_en": "Dependent origination has specific links and argumentative structure; it is not generic holism."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "缘起和因果律有什么区别？",
+      "en": "How does dependent origination differ from causation?"
+    },
+    {
+      "zh": "十二因缘一定要按三世来解释吗？",
+      "en": "Must the twelve links be interpreted across three lifetimes?"
+    },
+    {
+      "zh": "缘起是否意味着一切早已注定？",
+      "en": "Does dependent origination imply determinism?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical Chinese passages are public domain. Pali canonical sources are cited without reproducing modern translations. Modern scholarship is summarised, not quoted.",
+    "notes_zh": "汉文古典段落属公共领域。巴利圣典来源仅作引用，不复制现代译本。现代研究仅作概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The Theravāda/Mahāyāna distinction is simplified; specialist review by Buddhist studies scholars is required.",
+      "The Chinese passage is cited at the collection level rather than by sutra number.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "上座部与大乘的区分被简化，需佛教学者专家审校。",
+      "汉文段落按文集层级引用，未精确到经号。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

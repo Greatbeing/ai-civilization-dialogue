@@ -39,6 +39,32 @@ The first release will test one focused experience: **explore a curated concept,
 
 The initial content scope will be deliberately small: selected concepts from the *Analects*, the *Daodejing* and Buddhist thought, alongside carefully sourced comparative materials. Expansion to additional Chinese and non-Chinese traditions will follow research quality and community capacity.
 
+## Research preview: what runs today
+
+The repository now contains a working, bilingual vertical slice of the MVP — not a mockup and not a production service.
+
+- **Civilization Atlas** — twelve sourced concept records (Confucian, Daoist, Buddhist), each with definition, original passages, bilingual translation notes, interpretations, comparisons with explicit *limits of analogy*, a source ledger, editing status, review level and known limitations.
+- **Thought Bridge** — a grounded guide that answers only from the curated corpus. Deterministic retrieval and composition, no external generative model, no API keys. Every answer carries sealed citations, a retrieval trace, and abstains when evidence is thin or the request is an evaluative ranking.
+- **Learning Paths** — three guided routes with an opening judgement question, four reading stops, a closing question and browser-local progress.
+- **Dialogue Commons** — a contribution form plus a reviewer desk with a submit → review → decision-history state machine. The demo store is a local JSON file and is deliberately not production moderation.
+- **Open developer surface** — documented JSON API (`POST /api/guide`), 30 internal grounding checks, bilingual sitemap, robots, locale proxy and static exports.
+
+Explore it in the running app at `/zh` or `/en`: atlas → concept record → bridge → contribution.
+
+### Quickstart
+
+Requires Node.js 20 or newer. No API keys or external services are needed.
+
+```bash
+npm install
+npm run dev      # http://localhost:3000, binds 0.0.0.0
+npm test         # content + guide checks (29 tests)
+npm run build    # production build of all pages
+npm run typecheck
+```
+
+The workspace layout is `apps/web` (Next.js 16 App Router), `packages/ai-core` (retrieval, composition, benchmark), `packages/content-schema` (TypeScript types + JSON Schema) and `content` (versioned records). See [the decision log](docs/DECISION_LOG.md) for the stack and grounding decisions.
+
 ## Workstreams
 
 - Product discovery and user research
@@ -76,10 +102,11 @@ See [the verified project status](docs/PROJECT_STATUS.md) for completed work, op
 
 ## Status
 
-**Stage:** Product definition and foundation.  
-**Not yet launched:** public website, user accounts, AI services, APIs or production infrastructure.
+**Stage:** Working bilingual research preview.  
+**Shipped in code:** public web app, twelve curated records, three learning paths, grounded guide with citations and abstention, contribution review workflow, JSON API, automated checks and a production build.  
+**Not yet:** specialist (L3) review, community testing (L4), accounts, production moderation, a hosted public deployment or a completed accessibility/security audit.
 
-This project will prefer small, verifiable releases over promises of scale. “Billions of people” is the long-term aspiration; trust, usefulness, accessibility and sustained participation are the measures that must earn that scale.
+Every record is currently marked `under_review` at review level L1. Do not treat the preview as scholarly, legal, medical or religious authority. We prefer small, verifiable releases over promises of scale: trust, usefulness and sustained participation are the measures that must earn scale.
 
 ---
 

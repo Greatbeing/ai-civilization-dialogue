@@ -25,3 +25,31 @@ This log records important product, research, architecture and governance decisi
 - Decision: Apply Apache-2.0 to original software and schemas; apply CC BY 4.0 to original project documentation and educational/editorial content; keep third-party materials and brand assets separately identified. Change repository visibility from Private to Public.
 - Rationale: Establish clear reuse terms and enable worldwide developer collaboration while preserving third-party rights and project-brand boundaries.
 - Evidence: Licence files and scope map committed; GitHub repository visibility verified as public.
+
+## D-005 — Adopt Next.js 16 + React 19 + Tailwind 4 for the research-preview web app
+- Status: Accepted — 2026-12-15
+- Decision: Build the pilot as an npm-workspace monorepo. `apps/web` uses the Next.js App Router, React 19 and Tailwind CSS 4 with a CSS-first `@theme` token system. Fonts are installed locally via `@fontsource` packages; no CDN or remote asset is required at runtime. Content stays as versioned JSON behind `@ewc/content-schema`; retrieval and composition live in `@ewc/ai-core`.
+- Rationale: One typed language across content, retrieval and interface; static generation for the reading experience; a design-token system that supports a paper/ink identity and both languages without a remote font dependency; no database or paid service needed to run the pilot.
+- Trade-offs: No database means content changes ship as repository commits. Tailwind 4 is new enough that some plugin patterns differ from v3. The app targets Node hosting rather than a fully static export because the guide and review endpoints are server routes.
+- Revisit when: Contribution volume, accounts or moderation outgrow the file-based demo, or hosting constraints change.
+
+## D-006 — Keep the guide deterministic and extractive for the pilot
+- Status: Accepted — 2026-12-15
+- Decision: The Thought Bridge does not call an external generative model. It normalises bilingual queries, retrieves curated records lexically, composes answers from reviewed fields, seals citations against the source ledger and abstains on insufficient evidence, evaluative ranking or unsupported requests. It exposes its retrieval trace and corpus version in every response.
+- Rationale: The pilot's claim is provenance, not fluency. A deterministic pipeline is reproducible, testable offline, free of model keys and unable to invent a citation or a page number. It also makes the abstention behaviour auditable through 30 benchmark cases.
+- Trade-offs: Recall is limited to the alias, topic and passage vocabulary; genuine paraphrase can abstain. Explanations are assembled rather than generated, so prose variety is bounded. This is preferable to unsourced fluency for the pilot.
+- Revisit when: An evaluation shows that a constrained model can improve comprehension without weakening citation integrity, and a review workflow exists for its outputs.
+
+## D-007 — Keep the contribution review store local and explicitly non-production
+- Status: Accepted — 2026-12-15
+- Decision: Demonstrate the submit → review → decision-history state machine with a local JSON file written by the Next.js server routes. Show a persistent in-product notice that the desk is a demo with no authentication, abuse protection or public hosting. Seed contributions are read-only.
+- Rationale: The workflow is part of the MVP hypothesis and should be testable now, but exposing an unauthenticated moderation surface would be irresponsible. A local store keeps the demonstration honest and disposable.
+- Trade-offs: State is per instance, not durable in a hosted deployment; there is a single desk and no roles. It cannot be used for a real community until replaced.
+- Revisit when: A public pilot is approved; replace with authenticated reviewers, audited storage, rate limiting, spam controls and an appeals path before opening contributions.
+
+## D-008 — Keep English canonical and Chinese translations aligned by index
+- Status: Accepted — 2026-12-15
+- Decision: Research fields remain canonical in English, with optional Chinese working translations stored alongside them (`scope_notes_zh`, `compared_concept_zh`, `comparison_question_zh`, `similarities_zh`, `differences_zh`, `limits_of_analogy_zh`, `claim_zh`, `alternatives_zh`, `author_or_school_zh`, `translation_note_zh`, `limitations_zh`, `rights.notes_zh`, `supports_zh`). Arrays align by index; the interface falls back to English when a Chinese field is absent. No machine translation runs at request time.
+- Rationale: A bilingual product cannot show English analytical prose on Chinese pages. Index-aligned fields keep the two languages reviewable in one diff without duplicating record structure. The fallback avoids silent gaps while tests enforce alignment.
+- Trade-offs: Every English edit must update its Chinese counterpart; review capacity must cover both languages. Working translations are not published scholarly translations and are labelled as such at the record level.
+- Revisit when: The schema moves to a first-class localisation model (e.g. per-locale documents) or external translators join with a formal review workflow.

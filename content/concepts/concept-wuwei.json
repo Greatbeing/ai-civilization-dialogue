@@ -1,0 +1,309 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-wuwei",
+  "labels": {
+    "zh": "无为",
+    "en": "Noncoercive action",
+    "original_script": "無為",
+    "transliteration": "wúwéi",
+    "aliases": [
+      "effortless action",
+      "non-action",
+      "noncoercive action",
+      "wu wei"
+    ]
+  },
+  "tradition": {
+    "id": "daoist",
+    "name": "道家 / Daoist",
+    "school_or_lineage": "Laozi and Zhuangzi traditions; also debated in Confucian and Legalist texts",
+    "historical_scope": "Warring States period onward; political and soteriological readings develop in different directions",
+    "geographical_scope": "China; later East Asia"
+  },
+  "definition": {
+    "short_zh": "无为并非什么都不做，而是不以强制、造作和勉强的方式行事；行动者顺应事物的自发秩序，以最小的干预达成恰当的结果。",
+    "short_en": "Wuwei is not doing nothing; it is acting without coercion, contrivance or forcing. The agent works with the spontaneous order of things, achieving fitting results through minimal interference.",
+    "expanded_zh": "「无为」的字面意思是「不（刻意地）作为」。在《老子》中，它与「自然」相互界定：圣人「处无为之事，行不言之教」，百姓因此「自化」「自正」「自富」「自朴」。这不是消极的无所事事，而是一种高超的行动方式：去除多余的干预与炫耀，让事物按其本性展开。\n\n《庄子》把无为扩展到个体生命：庖丁解牛、轮扁斫轮、痀偻承蜩，都是技艺与专注达到「不以目视，而以神遇」的境界。这里的无为接近一种熟练的自发性，而非神秘的空无。政治上，无为常被读作对苛政与繁文缛节的批判，但也可能被滥用为对不作为的辩护；因此必须区分「不强行」与「不负责」。",
+    "expanded_en": "Wuwei literally means 'not (deliberately) acting'. In the Laozi it is defined in tandem with ziran: the sage 'acts without acting and teaches without words', and the people 'transform themselves', 'are upright of themselves', 'enrich themselves', 'return to simplicity'. This is not passive idleness but a high-order way of acting: removing surplus interference and display so that things unfold according to their own nature.\n\nThe Zhuangzi extends wuwei to individual life: Cook Ding carving an ox, Wheelwright Bian cutting a wheel, the hunchback catching cicadas — each reaches a state where 'the eye no longer sees and the spirit meets'. Here wuwei approaches skilled spontaneity rather than mystical emptiness. Politically, wuwei is often read as a critique of harsh government and bureaucratic excess, but it can also be abused as a justification for neglect; one must therefore distinguish 'not forcing' from 'not being responsible'.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Wuwei is relational: what counts as noncoercive action depends on the situation, the agent's skill and the order being respected.",
+    "Wuwei is not a licence for negligence; classical texts pair it with responsiveness and responsibility.",
+    "Modern 'flow' psychology is a useful analogy but not a translation; it lacks the political and cosmological dimensions."
+  ],
+  "scope_notes_zh": [
+    "无为是关系性的：何谓不强行，取决于情境、行动者的技艺与所尊重的秩序。",
+    "无为不是疏忽的许可证；经典文本把它与回应性和责任并置。",
+    "现代「心流」心理学是有用的类比，但不是翻译；它缺少政治与宇宙论维度。"
+  ],
+  "passages": [
+    {
+      "id": "passage-wuwei-37",
+      "locator": "Daodejing 37",
+      "text_zh": "道常無為而無不為。侯王若能守之，萬物將自化。",
+      "translation_en": "Dao constantly acts without acting, and nothing is left undone. If lords and kings could hold to it, the ten thousand things would transform themselves.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "'Nothing is left undone' is crucial: wuwei is not the absence of effect but the absence of coercive effort.",
+      "translation_note_zh": "「无不为」至关重要：无为不是没有效果，而是没有强制性的努力。",
+      "source_reference_id": "src-wuwei-ddjing"
+    },
+    {
+      "id": "passage-wuwei-2",
+      "locator": "Daodejing 2",
+      "text_zh": "是以聖人處無為之事，行不言之教；萬物作焉而不辭，生而不有，為而不恃，功成而弗居。",
+      "translation_en": "Therefore the sage dwells in the work of noncoercive action and practises the teaching without words. The ten thousand things arise and he does not turn away from them; he gives them life without possessing them, acts without relying on his action, and completes the work without dwelling in it.",
+      "translation_status": "project_working_translation",
+      "source_reference_id": "src-wuwei-ddjing",
+      "translation_note_en": "The chapter explains wuwei through the mutual arising of opposites: order and disorder, difficult and easy, long and short define one another.",
+      "translation_note_zh": "此章以对立相的相成说明无为：治与乱、难与易、长与短彼此界定。"
+    },
+    {
+      "id": "passage-wuwei-48",
+      "locator": "Daodejing 48",
+      "text_zh": "為學日益，為道日損。損之又損，以至於無為。無為而無不為。",
+      "translation_en": "In pursuing learning, one accumulates daily; in pursuing dao, one subtracts daily. Subtract and subtract again, until one reaches noncoercive action. Through noncoercive action, nothing is left undone.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The contrast between learning and dao is not a rejection of knowledge; it targets the accumulation of contrived norms and techniques that obscure responsiveness.",
+      "translation_note_zh": "为学与为道的对比不是否定知识；它针对的是遮蔽回应性的、人为规范的积累。",
+      "source_reference_id": "src-wuwei-ddjing"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-wuwei-ddjing",
+      "source_type": "primary_text",
+      "title": "Daodejing (Laozi), Chinese text",
+      "creator_or_translator": "Traditional attribution to Laozi; received Wang Bi edition",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "chapters 2; 37; 48",
+      "url": "https://ctext.org/dao-de-jing",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-wuwei-zhuangzi",
+      "source_type": "primary_text",
+      "title": "Zhuangzi, 'The Secret of Caring for Life' and related chapters (莊子·養生主)",
+      "creator_or_translator": "Zhuangzi (traditional attribution)",
+      "publication_details": "Warring States text; consulted in the Chinese Text Project edition",
+      "locator": "養生主; 天道; 達生",
+      "url": "https://ctext.org/zhuangzi",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "skilled spontaneity as a model of wuwei",
+        "stories of Cook Ding and Wheelwright Bian"
+      ],
+      "supports_zh": [
+        "以娴熟的自发性为无为模型",
+        "庖丁与轮扁的故事"
+      ]
+    },
+    {
+      "id": "src-wuwei-ivanhoe",
+      "source_type": "scholarship",
+      "title": "The Daodejing of Laozi",
+      "creator_or_translator": "Philip J. Ivanhoe",
+      "publication_details": "Hackett Publishing, 2002",
+      "locator": "Introduction and notes on chapters 37 and 48",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "reading of wuwei as noncoercive action",
+        "political context"
+      ],
+      "supports_zh": [
+        "把无为读作不强行之行动",
+        "政治语境"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-wuwei-slingerland",
+      "source_type": "scholarship",
+      "title": "Trying Not to Try: The Art and Science of Spontaneity",
+      "creator_or_translator": "Edward Slingerland",
+      "publication_details": "Crown Publishers, 2014",
+      "locator": "Chapters on wuwei and effortless action",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "comparison of wuwei with modern psychology of spontaneity",
+        "cognitive-science framing"
+      ],
+      "supports_zh": [
+        "无为与现代自发性心理学的比较",
+        "认知科学的框架"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-wuwei-1",
+      "claim": "The Laozi's wuwei is defined by its effects ('nothing is left undone') and by its contrast with coercive interference, not by inactivity.",
+      "claim_zh": "《老子》的无为由其效果（「无不为」）及其与强制干预的对照来界定，而非由不作为来界定。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-wuwei-ddjing"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-wuwei-2",
+      "claim": "Ivanhoe interprets wuwei as a form of responsiveness grounded in a naturalistic worldview: the agent refrains from imposing human purposes that distort the spontaneous order of things.",
+      "claim_zh": "艾文贺把无为解释为一种植根于自然主义世界观的反应性行动：行动者不把扭曲事物自发秩序的人为目的强加于世界。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Philip J. Ivanhoe",
+      "author_or_school_zh": "艾文贺",
+      "source_reference_ids": [
+        "src-wuwei-ivanhoe",
+        "src-wuwei-ddjing"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Political readings that treat wuwei as a technique of rulership (including 'inaction' as a strategy of control).",
+        "Religious Daoist readings that interpret wuwei as alignment with cosmic processes.",
+        "Readings that emphasise wuwei as the perfection of skill and habit (Zhuangzi)."
+      ],
+      "alternatives_zh": [
+        "把无为视为统治术（包括把「不作为」当作控制策略）的政治读法。",
+        "把无为解释为与宇宙过程相合的道教修行读法。",
+        "强调无为是技艺与习惯之圆熟（《庄子》）的读法。"
+      ]
+    },
+    {
+      "id": "interp-wuwei-3",
+      "claim": "Slingerland's comparison with the psychology of skilled spontaneity illuminates wuwei's phenomenology but risks psychologising away its political and cosmological stakes.",
+      "claim_zh": "斯林格兰德与熟练自发性心理学的比较有助于理解无为的现象学，但有可能把其政治与宇宙论意涵心理学化而抹去。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk, drawing on Slingerland",
+      "author_or_school_zh": "项目编辑台，参考斯林格兰",
+      "source_reference_ids": [
+        "src-wuwei-slingerland",
+        "src-wuwei-zhuangzi"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-wuwei-stoic",
+      "compared_concept": "Stoic acceptance (amor fati) and 'living according to nature'",
+      "compared_concept_zh": "斯多亚式接受（amor fati）与「依自然而生活」",
+      "comparison_question": "Is wuwei a Daoist version of Stoic acceptance?",
+      "comparison_question_zh": "无为是道家版的斯多亚式接受吗？",
+      "similarities": [
+        "Both advise against struggling against a larger order that exceeds individual control.",
+        "Both treat a certain equanimity and responsiveness as a mark of wisdom.",
+        "Both connect ethics with a conception of nature or cosmos."
+      ],
+      "similarities_zh": [
+        "两者都劝人不要与超出个体控制的更大秩序抗争。",
+        "两者都把某种平静与回应性视为智慧的标志。",
+        "两者都把伦理与某种自然或宇宙的观念相连。"
+      ],
+      "differences": [
+        "Stoicism grounds the order in a rational, providential logos and in the exercise of reason; the Daoist order is non-purposive and resists rational capture.",
+        "Wuwei is primarily a mode of action — skilled, noncoercive efficacy — whereas Stoic acceptance is primarily a mode of judgement and emotional discipline.",
+        "The political settings differ: wuwei is often addressed to rulers and government, Stoic ethics to the individual in a cosmopolitan order."
+      ],
+      "differences_zh": [
+        "斯多亚把秩序奠基在理性、天意的 logos 与理性的运用上；道家的秩序则是非目的性的，且抗拒被理性把握。",
+        "无为首要是一种行动方式——娴熟、不强行而有效；斯多亚的接受首要是一种判断与情绪训练。",
+        "政治场景不同：无为常对统治者和治理而言，斯多亚伦理则对宇宙城邦中的个体而言。"
+      ],
+      "limits_of_analogy": [
+        "Equating wuwei with passivity reverses its emphasis on efficacy.",
+        "Stoicism and Daoism are both internally diverse; the comparison must name which texts and periods are at issue.",
+        "Similarity in the rejection of struggle does not entail similarity in metaphysics or ethics."
+      ],
+      "limits_of_analogy_zh": [
+        "把无为等同于被动，颠倒了它对效能的强调。",
+        "斯多亚与道家内部都很多样；比较必须指明所涉及的文本与时期。",
+        "对「抗争」的拒斥相似，并不蕴涵形上学或伦理上的相似。"
+      ],
+      "source_reference_ids": [
+        "src-wuwei-ddjing",
+        "src-wuwei-ivanhoe",
+        "src-wuwei-slingerland"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-dao",
+      "label": "道 the Way",
+      "note_zh": "无为是依道而行的行动方式。",
+      "note_en": "Wuwei is the mode of acting that follows dao."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-ziran",
+      "label": "自然 self-so",
+      "note_zh": "不强行，是为了让事物按其自发性展开。",
+      "note_en": "Not forcing allows things to unfold according to their self-so."
+    },
+    {
+      "type": "not_equivalent_to",
+      "label": "passivity / inaction",
+      "note_zh": "无为以效果界定自身：无不为。它不是不作为的托词。",
+      "note_en": "Wuwei defines itself by its effects ('nothing left undone'); it is not an excuse for inaction."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "无为是不是什么都不做？",
+      "en": "Is wuwei simply doing nothing?"
+    },
+    {
+      "zh": "无为与「自然」是什么关系？",
+      "en": "How does wuwei relate to ziran?"
+    },
+    {
+      "zh": "在现代组织中，无为可以怎样理解？",
+      "en": "What could wuwei mean in a modern organisation?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The Zhuangzi material is summarised rather than quoted; a specialist should check the characterisation of the skill stories.",
+      "The Stoic comparison is provisional and needs classicist review.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "《庄子》材料为概述而非引用，技艺故事的刻画需专家核查。",
+      "与斯多亚派的比较是暂定的，需古典学审校。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

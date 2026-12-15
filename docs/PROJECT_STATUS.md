@@ -3,34 +3,66 @@
 Last updated: 2026-12-15
 
 ## Current stage
-Public repository foundation and product definition. No production application, public website, AI service or production infrastructure has been deployed.
 
-## Completed
-- Established the public-facing brand 东西会客厅 / East-West Commons and updated the bilingual README.
-- Added brand, product vision, MVP scope, content model, research standards, provisional technical architecture, open-source governance, roadmap and decision log.
-- Added contribution guidance, community code of conduct, issue templates and pull-request template.
-- Added concept-record JSON Schema v0.1 and a blank example template.
-- Approved and committed the dual-licence model: Apache-2.0 for original software/schemas/tooling; CC BY 4.0 for original project documentation and educational/editorial content.
-- Added a licence map and explicit exclusions for third-party materials and brand assets.
-- Changed repository visibility from Private to Public and verified the public visibility in GitHub repository settings and repository metadata.
-- Created six initial GitHub issues covering governance, discovery, pilot research, schema validation, MVP prototype and AI evaluation.
+Working bilingual research preview. The web application, content records, grounded guide, learning paths and contribution review demo run from this repository. No public deployment, user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
 
-## Verified repository facts
-- Repository: Greatbeing/ai-civilization-dialogue
-- Owner: Greatbeing
-- Default branch: main
-- Visibility: public
-- Software licence: Apache-2.0
-- Original content licence: CC BY 4.0
-- JSON syntax checks passed for the initial schema and example template.
-- Full JSON Schema validation against a Draft 2020-12 validator and real expert-reviewed content records remain pending.
+## Shipped in code
+
+### Web application (`apps/web`)
+
+- Next.js 16 App Router, React 19 and Tailwind CSS 4 with a paper/ink design-token system.
+- Bilingual routing (`/zh`, `/en`) with cookie- and `Accept-Language`-aware locale proxy, per-page metadata, hreflang alternates, Open Graph, sitemap, robots and a bilingual global 404.
+- Command palette search (`⌘K`), theme toggle with no-flash inline script, responsive header and mobile menu, skip link.
+- Pages: home, atlas index with tradition filters and text search, twelve concept records, three learning paths plus path runner, Thought Bridge console, Dialogue Commons, developer documentation, About.
+- Concept records include definition, original passages with translation notes, interpretations, comparisons with required limits of analogy, source ledger with rights status, relations, editorial limits, sticky contents and previous/next paging.
+
+### Content (`content/`)
+
+- 12 concept records: 仁, 礼, 君子, 恕, 道, 无为, 自然, 有/无, 缘起, 空, 无我, 慈悲.
+- 3 learning paths, each with an opening question, four steps and a closing question.
+- 4 seed contributions demonstrating the review workflow.
+- 30 benchmark cases, including 7 expected abstentions and 7 false-equivalence traps.
+- Corpus version `0.1.0`, updated 2026-12-15.
+
+### Guide and schema (`packages/`)
+
+- `@ewc/content-schema` v0.2.0: TypeScript interfaces plus Draft 2020-12 JSON Schema. Comparisons require at least one limit of analogy.
+- `@ewc/ai-core`: deterministic bilingual text normalisation, lexical retrieval with direct-mention ordering, template composition, citation sealing, abstention reasons (`insufficient_evidence`, `evaluative_ranking`, `unsupported_request`) and a benchmark runner.
+- `POST /api/guide`: validated, rate-limited, stateless JSON endpoint returning `GuideAnswer` with retrieval trace and corpus version. No external model or network call.
+
+### Dialogue demo
+
+- `POST /api/contributions` validates and stores a contribution.
+- `POST /api/contributions/[id]/review` moves it to accepted, changes requested or declined with a required reason.
+- Decisions preserve actor, timestamp and history in a local JSON file at `.data/contributions.json`.
+- **This is not production moderation.** There is no authentication, abuse protection, durable hosted storage, multilingual moderator pool or appeals process.
+
+## Verification evidence
+
+- `npx vitest run` → 2 test files, 29 tests passing.
+- `npm run build` → production build succeeds; static pages prerendered for both locales.
+- `npx tsc -p apps/web --noEmit` → no type errors.
+- Manual HTTP checks: locale redirect, all primary routes, guide POST, contribution create/review/validation, sitemap and security headers.
+- No browser-based visual regression or formal accessibility audit has been performed.
+
+## Known limits
+
+- All concept and path records are L1 sourced drafts; limitations are listed per record.
+- English renderings are project working translations, not published scholarly translations.
+- Editorial limitation strings are stored in English; the Chinese interface uses a presentation-layer working translation.
+- The guide is lexical, not semantic: paraphrases outside its bilingual alias and topic vocabulary may abstain. This is intentional but limits recall.
+- The contribution store is file-based and single-desk; it must not be exposed publicly as-is.
+- The demo has no accounts, no persistence beyond the running instance, no analytics and no privacy policy for real user data.
 
 ## Remaining work
-1. Validate the content schema against at least three real, sourced concept records.
-2. Complete initial user and brand discovery.
-3. Build a working concept-page vertical slice with grounded AI answers and citations.
-4. Complete security, privacy, copyright and moderation checks before any public user pilot.
-5. Recruit and onboard the first external contributors through focused issues and pull requests.
+
+1. Specialist review (L3) of Classical Chinese glosses, Buddhist terminology, translation notes and comparisons.
+2. Recruit reviewers and run the pilot study described in `docs/MVP_SCOPE.md`; measure comprehension gain, citation use and trust.
+3. Replace the local file store with authenticated, audited, durable moderation before any public contribution flow.
+4. Complete accessibility, privacy, security, copyright and abuse-review checks.
+5. Decide hosting, domain, observability and a content release process before public launch.
+6. Expand the corpus only as reviewer capacity allows; do not trade coverage for sourcing quality.
 
 ## Operating rule
-Do not claim a feature is implemented because it appears in a roadmap or architecture document. Record a feature as shipped only after code exists, tests pass and behavior has been verified.
+
+Do not claim a feature is shipped because it appears in a roadmap or architecture document. Record a feature as shipped only after code exists, tests pass and behaviour has been verified.

@@ -1,7 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://eastwestcommons.org/schemas/concept-record-0.2.json",
   "title": "East-West Commons Concept Record",
-  "description": "A source-grounded, versioned concept record. Interpretations and comparisons must remain distinguishable from primary-source claims.",
+  "description": "A source-grounded, versioned concept record. Interpretations and comparisons must remain distinguishable from primary-source claims. Version 0.2 adds optional passages, relations and suggested guide questions.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -20,7 +21,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "0.1"
+      "const": "0.2"
     },
     "record_type": {
       "const": "concept"
@@ -69,8 +70,11 @@
       ],
       "properties": {
         "id": {
-          "type": "string",
-          "minLength": 1
+          "enum": [
+            "confucian",
+            "daoist",
+            "buddhist"
+          ]
         },
         "name": {
           "type": "string",
@@ -126,6 +130,63 @@
       "type": "array",
       "items": {
         "type": "string"
+      }
+    },
+    "scope_notes_zh": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Chinese working translation of scope_notes, aligned by index."
+    },
+    "passages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "locator",
+          "text_zh",
+          "translation_en",
+          "source_reference_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text_zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation_status": {
+            "enum": [
+              "project_working_translation",
+              "public_domain_translation",
+              "licensed_translation",
+              "original_english"
+            ]
+          },
+          "translation_note_zh": {
+            "type": "string"
+          },
+          "translation_note_en": {
+            "type": "string"
+          },
+          "source_reference_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
       }
     },
     "source_references": {
@@ -195,6 +256,13 @@
               "type": "string"
             },
             "minItems": 1
+          },
+          "supports_zh": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Chinese working translation of supports, aligned by index."
           }
         }
       }
@@ -220,6 +288,9 @@
             "type": "string",
             "minLength": 1
           },
+          "claim_zh": {
+            "type": "string"
+          },
           "claim_type": {
             "enum": [
               "textual_observation",
@@ -231,6 +302,10 @@
           },
           "author_or_school": {
             "type": "string"
+          },
+          "author_or_school_zh": {
+            "type": "string",
+            "description": "Chinese rendering of the author or school label."
           },
           "source_reference_ids": {
             "type": "array",
@@ -244,6 +319,13 @@
             "items": {
               "type": "string"
             }
+          },
+          "alternatives_zh": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Chinese working translation of alternatives, aligned by index."
           },
           "status": {
             "enum": [
@@ -280,9 +362,17 @@
             "type": "string",
             "minLength": 1
           },
+          "compared_concept_zh": {
+            "type": "string",
+            "description": "Chinese rendering of the compared concept label."
+          },
           "comparison_question": {
             "type": "string",
             "minLength": 1
+          },
+          "comparison_question_zh": {
+            "type": "string",
+            "description": "Chinese form of the comparison question."
           },
           "similarities": {
             "type": "array",
@@ -290,11 +380,25 @@
               "type": "string"
             }
           },
+          "similarities_zh": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Chinese working translation of similarities, aligned by index."
+          },
           "differences": {
             "type": "array",
             "items": {
               "type": "string"
             }
+          },
+          "differences_zh": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Chinese working translation of differences, aligned by index."
           },
           "limits_of_analogy": {
             "type": "array",
@@ -302,6 +406,13 @@
               "type": "string"
             },
             "minItems": 1
+          },
+          "limits_of_analogy_zh": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Chinese working translation of limits of analogy, aligned by index."
           },
           "source_reference_ids": {
             "type": "array",
@@ -317,6 +428,68 @@
               "reviewed",
               "contested"
             ]
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "label"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "part_of",
+              "influenced_by",
+              "historically_related_to",
+              "contrasts_with",
+              "resembles_in_some_respects",
+              "translated_as",
+              "interpreted_by",
+              "appears_in",
+              "contested_by",
+              "not_equivalent_to",
+              "paired_with"
+            ]
+          },
+          "target_concept_id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note_zh": {
+            "type": "string"
+          },
+          "note_en": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "zh",
+          "en"
+        ],
+        "properties": {
+          "zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
           }
         }
       }
@@ -337,6 +510,10 @@
         },
         "notes": {
           "type": "string"
+        },
+        "notes_zh": {
+          "type": "string",
+          "description": "Chinese working translation of the rights note."
         }
       }
     },
@@ -384,6 +561,13 @@
           "items": {
             "type": "string"
           }
+        },
+        "limitations_zh": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Chinese working translation of limitations, aligned by index."
         }
       }
     },

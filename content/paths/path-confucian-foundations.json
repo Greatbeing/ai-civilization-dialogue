@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.1",
+  "record_type": "learning_path",
+  "id": "path-confucian-foundations",
+  "title_zh": "从他者到君子：儒家伦理的四个入口",
+  "title_en": "From care to character: four entries into Confucian ethics",
+  "subtitle_zh": "以「仁—恕—礼—君子」为线索，理解儒家如何把关系、实践与人格连在一起。",
+  "subtitle_en": "Follow ren, shu, li and junzi to see how Confucian ethics links relationships, practice and character.",
+  "tradition": {
+    "id": "confucian",
+    "name": "儒家 / Confucian",
+    "school_or_lineage": "Classical Ruist tradition",
+    "historical_scope": "Spring and Autumn to Warring States, with later commentary",
+    "geographical_scope": "Zhou China and later East Asia"
+  },
+  "audience_zh": "对中国思想好奇、但没有古典汉语训练的一般读者；也适合课堂导入。",
+  "audience_en": "Curious readers without Classical Chinese, and educators looking for a classroom entry point.",
+  "duration_minutes": 24,
+  "objectives_zh": [
+    "能用自己的话说明仁为何难以用单一定义概括。",
+    "能区分「恕」与一条可机械套用的规则。",
+    "能解释礼为何不只是礼貌。",
+    "能指出君子理想中的性别与阶层预设。"
+  ],
+  "objectives_en": [
+    "Explain why ren resists a single definition.",
+    "Distinguish shu from a mechanically applied rule.",
+    "Explain why li is more than etiquette.",
+    "Identify the gendered and class assumptions in the junzi ideal."
+  ],
+  "steps": [
+    {
+      "id": "step-ren",
+      "concept_id": "concept-ren",
+      "title_zh": "仁：一个拒绝被定义死的核心词",
+      "title_en": "Ren: a core term that resists definition",
+      "prompt_zh": "先读 12.22 与 12.1，注意孔子对同一问题的两种回答。哪一种更接近「仁」？先别急着决定。",
+      "prompt_en": "Read 12.22 and 12.1. Notice that Confucius answers the same question in two ways. Which is closer to ren? Resist deciding too quickly."
+    },
+    {
+      "id": "step-shu",
+      "concept_id": "concept-shu",
+      "title_zh": "恕：把尺子转向自己",
+      "title_en": "Shu: turning the measure toward oneself",
+      "prompt_zh": "「己所不欲，勿施于人」听起来像金律。试着找出它与「己所欲，施于人」的差别。",
+      "prompt_en": "Do not impose what you do not want' sounds like the Golden Rule. Find the difference between it and 'give others what you want'."
+    },
+    {
+      "id": "step-li",
+      "concept_id": "concept-li",
+      "title_zh": "礼：让关系获得形式",
+      "title_en": "Li: giving relationships a form",
+      "prompt_zh": "如果礼只是外在仪式，孔子为什么说没有仁礼就失去意义？反过来，没有礼，仁会变成什么？",
+      "prompt_en": "If ritual were merely external, why does Confucius say it is meaningless without ren? Conversely, what happens to ren without ritual?"
+    },
+    {
+      "id": "step-junzi",
+      "concept_id": "concept-junzi",
+      "title_zh": "君子：理想人格，也是历史产物",
+      "title_en": "Junzi: an ideal, and a historical product",
+      "prompt_zh": "读「君子和而不同」。这个理想预设了什么样的社会角色？谁被期待成为君子？",
+      "prompt_en": "Read 'harmony without sameness'. What social roles does this ideal presuppose? Who was expected to become a junzi?"
+    }
+  ],
+  "before_question": {
+    "id": "q-confucian-before",
+    "prompt_zh": "孔子对「何为仁」给不同弟子不同回答。下列哪种解释最符合本路径的读法？",
+    "prompt_en": "Confucius answers 'what is ren?' differently to different students. Which reading fits this path best?",
+    "options": [
+      {
+        "id": "a",
+        "zh": "孔子其实没有固定主张，只是随机回答。",
+        "en": "Confucius had no settled view and answered at random."
+      },
+      {
+        "id": "b",
+        "zh": "仁是在具体关系与实践中不断校准的取向，回答因对象而异。",
+        "en": "Ren is an orientation calibrated in concrete relationships and practice, so the answers vary with the interlocutor."
+      },
+      {
+        "id": "c",
+        "zh": "仁就是严格遵守礼制。",
+        "en": "Ren means strictly obeying the ritual code."
+      },
+      {
+        "id": "d",
+        "zh": "仁是无差别的普世之爱。",
+        "en": "Ren is an undifferentiated universal love."
+      }
+    ],
+    "answer_id": "b",
+    "explanation_zh": "《论语》以具体处境中的回答呈现仁，而不是给出一个抽象定义。这既非随机，也不等于单纯的守礼或普世之爱。",
+    "explanation_en": "The Analects presents ren through situated answers rather than an abstract definition. That is neither random nor reducible to rule-following or universal love."
+  },
+  "after_question": {
+    "id": "q-confucian-after",
+    "prompt_zh": "「己所不欲，勿施于人」与「己所欲，施于人」的关键差别是？",
+    "prompt_en": "What is the key difference between 'do not impose what you do not want' and 'give others what you want'?",
+    "options": [
+      {
+        "id": "a",
+        "zh": "前者禁止强加，承认我们可能误判他人真正需要什么。",
+        "en": "The former prohibits imposition and acknowledges that we may misjudge what others need."
+      },
+      {
+        "id": "b",
+        "zh": "两者完全相同，只是语气不同。",
+        "en": "They are identical, differing only in tone."
+      },
+      {
+        "id": "c",
+        "zh": "前者是西方金律的中文翻译。",
+        "en": "The former is a Chinese translation of the Western Golden Rule."
+      },
+      {
+        "id": "d",
+        "zh": "后者更谦逊，因为它要求主动给予。",
+        "en": "The latter is more modest because it requires active giving."
+      }
+    ],
+    "answer_id": "a",
+    "explanation_zh": "恕的否定表述不规定「什么对别人好」，而是先约束「不要强加」。它在认识论上更谦逊，也更依赖具体判断。",
+    "explanation_en": "The negative formulation does not prescribe what is good for another; it first constrains imposition. It is epistemically more modest and more dependent on situated judgement."
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "Comprehension questions are pilot instruments, not validated learning assessments.",
+      "The path selects four concepts and does not represent Confucian ethics as a whole."
+    ],
+    "limitations_zh": [
+      "理解题是试点工具，不是经过验证的学习评估。",
+      "本路径只选取四个概念，不代表儒家伦理全貌。"
+    ]
+  },
+  "version": "0.1"
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-cibei",
+  "labels": {
+    "zh": "慈悲",
+    "en": "Compassion",
+    "original_script": "慈悲",
+    "transliteration": "cíbēi / maitrī-karuṇā",
+    "aliases": [
+      "compassion",
+      "loving-kindness",
+      "karuna",
+      "metta",
+      "maitrī"
+    ]
+  },
+  "tradition": {
+    "id": "buddhist",
+    "name": "佛教 / Buddhist",
+    "school_or_lineage": "Early Buddhist brahmavihāra practice; Mahāyāna perfections and buddha-compassion",
+    "historical_scope": "Early canon onward; the pairing of maitrī and karuṇā develops in Mahāyāna scholasticism",
+    "geographical_scope": "South Asia; later Central Asia, East Asia and Tibet"
+  },
+  "definition": {
+    "short_zh": "慈悲是两种相互关联的取向：慈（maitrī）愿众生得乐，悲（karuṇā）愿众生离苦。它是可修习的能力，而非单纯的情绪反应或居高临下的怜悯。",
+    "short_en": "Compassion names two related orientations: maitrī, the wish that beings be happy, and karuṇā, the wish that beings be free from suffering. It is a cultivated capacity, not merely an emotional reaction or condescending pity.",
+    "expanded_zh": "在早期佛教中，慈、悲、喜、舍构成「四无量心」：修行者以无边的心量遍及一切众生。慈不是偏爱，悲也不是与苦同沉；它们与舍（upekkhā）相伴，以免退化为执著或耗竭。\n\n大乘佛教把悲提升为菩萨道的核心：菩萨因见众生苦而发愿，不以自身解脱为终点。《大智度论》以「与一切众生乐」释慈、「拔一切众生苦」释悲，并把悲与般若（智慧）相连：若没有空性的洞见，悲容易变成自我感动；若没有悲，空容易变成冷漠。这一「悲智双运」的结构，是大乘伦理最具特色的主张之一。",
+    "expanded_en": "In early Buddhism, maitrī, karuṇā, muditā and upekkhā form the four immeasurables: the practitioner radiates an unbounded heart toward all beings. Maitrī is not favouritism, and karuṇā is not drowning in another's suffering; they are paired with equanimity (upekkhā) so as not to collapse into attachment or burnout.\n\nMahāyāna Buddhism elevates compassion to the centre of the bodhisattva path: the bodhisattva vows to liberate all beings and does not treat personal liberation as the endpoint. The Mahāprajñāpāramitāśāstra glosses maitrī as giving beings happiness and karuṇā as removing their suffering, and ties compassion to prajñā: without insight into emptiness, compassion can become sentimental self-display; without compassion, emptiness can become indifference. This union of compassion and wisdom is one of the most distinctive claims of Mahāyāna ethics.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Compassion is not pity: it does not require looking down on the sufferer, and it is not merely an emotional state.",
+    "In Buddhist practice, compassion is cultivated through meditation and ethical conduct, and is balanced by equanimity.",
+    "Mahāyāna accounts tie compassion to emptiness; Theravāda accounts emphasise the brahmavihāras and their meditative cultivation."
+  ],
+  "scope_notes_zh": [
+    "慈悲不是怜悯：它不要求俯视受苦者，也不只是一种情绪状态。",
+    "在佛教修行中，慈悲通过禅修与戒行培养，并以舍心平衡。",
+    "大乘把慈悲与空性相连；上座部则强调四无量心及其止观修习。"
+  ],
+  "passages": [
+    {
+      "id": "passage-cibei-dazhidu",
+      "locator": "《大智度論》(T1509)",
+      "text_zh": "大慈與一切眾生樂，大悲拔一切眾生苦。",
+      "translation_en": "Great maitrī gives happiness to all beings; great karuṇā removes the suffering of all beings.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The pair is formulaic rather than a definition; the treatise discusses both as qualities cultivated by bodhisattvas and buddhas.",
+      "translation_note_zh": "这一对词组是程式化的，而非定义；论中把二者都视为菩萨与佛所培养的品质。",
+      "source_reference_id": "src-cibei-dazhidu"
+    },
+    {
+      "id": "passage-cibei-diamond",
+      "locator": "《金剛般若波羅蜜經》(T235)",
+      "text_zh": "所有一切眾生之類，若卵生、若胎生、若濕生、若化生……我皆令入無餘涅槃而滅度之。",
+      "translation_en": "All kinds of beings — born from eggs, from wombs, from moisture, by transformation ... I cause all of them to enter nirvana without residue and be liberated.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The vow is immediately followed by the observation that no being has actually been liberated, because beings and liberation are empty of own-being. Compassion and emptiness are held together.",
+      "translation_note_zh": "誓愿之后紧接着说实无众生得度，因为众生与解脱都自性空。悲与空在此被放在一起。",
+      "source_reference_id": "src-cibei-diamond"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-cibei-dazhidu",
+      "source_type": "primary_text",
+      "title": "Mahāprajñāpāramitāśāstra (大智度論), Chinese translation",
+      "creator_or_translator": "Nāgārjuna (traditional attribution); Kumārajīva (translator)",
+      "publication_details": "Taishō Tripiṭaka vol. 25, no. 1509; CBETA digital edition",
+      "locator": "T1509",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T1509",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "definitions of great maitrī and great karuṇā"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "大慈与大悲的定义"
+      ]
+    },
+    {
+      "id": "src-cibei-diamond",
+      "source_type": "primary_text",
+      "title": "Diamond Sutra (金剛般若波羅蜜經), Chinese translation",
+      "creator_or_translator": "Kumārajīva (translator)",
+      "publication_details": "Taishō Tripiṭaka vol. 8, no. 235; CBETA digital edition",
+      "locator": "T235",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0235",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "bodhisattva vow to liberate all beings",
+        "union of compassion and emptiness"
+      ],
+      "supports_zh": [
+        "菩萨度尽众生的誓愿",
+        "悲与空的合一"
+      ]
+    },
+    {
+      "id": "src-cibei-metta",
+      "source_type": "primary_text",
+      "title": "Karaṇīyamettā Sutta, Sutta Nipāta 1.8",
+      "creator_or_translator": "Early Buddhist textual tradition",
+      "publication_details": "Pali canonical text; SuttaCentral edition",
+      "locator": "Snp 1.8",
+      "url": "https://suttacentral.net/snp1.8",
+      "language": "pi",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (Pali canonical text); SuttaCentral translations have separate licences",
+      "supports": [
+        "cultivation of loving-kindness toward all beings",
+        "early brahmavihāra practice"
+      ],
+      "supports_zh": [
+        "对一切众生修慈",
+        "早期四无量心修习"
+      ]
+    },
+    {
+      "id": "src-cibei-harvey",
+      "source_type": "scholarship",
+      "title": "An Introduction to Buddhism: Teachings, History and Practices",
+      "creator_or_translator": "Peter Harvey",
+      "publication_details": "Cambridge University Press, 2nd edition, 2013",
+      "locator": "Chapters on the brahmavihāras and the bodhisattva path",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "Theravāda and Mahāyāna accounts of compassion"
+      ],
+      "supports_zh": [
+        "上座部与大乘对悲的说明"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-cibei-williams",
+      "source_type": "scholarship",
+      "title": "Mahāyāna Buddhism: The Doctrinal Foundations",
+      "creator_or_translator": "Paul Williams",
+      "publication_details": "Routledge, 2nd edition, 2009",
+      "locator": "Chapters on the bodhisattva and the perfections",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "Mahāyāna account of compassion and emptiness"
+      ],
+      "supports_zh": [
+        "大乘对悲与空的说明"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-cibei-1",
+      "claim": "Buddhist compassion is presented as a cultivated capacity rather than a spontaneous sentiment: the brahmavihāra practices train an unbounded orientation toward all beings.",
+      "claim_zh": "佛教的慈悲被呈现为一种可修习的能力，而非自发的情感：四无量心的修习训练一种遍及一切众生的无边取向。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary texts",
+      "author_or_school_zh": "项目编辑台，据诸原典",
+      "source_reference_ids": [
+        "src-cibei-metta",
+        "src-cibei-harvey"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-cibei-2",
+      "claim": "The Mahāprajñāpāramitāśāstra pairs great compassion with insight into emptiness: compassion without wisdom becomes attachment, and wisdom without compassion becomes indifference.",
+      "claim_zh": "《大智度论》把大悲与空性智慧相配：无智慧的悲会变成执著，无悲的智慧会变成冷漠。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Mahāyāna scholastic tradition (attributed to Nāgārjuna)",
+      "author_or_school_zh": "大乘论书传统（归于龙树）",
+      "source_reference_ids": [
+        "src-cibei-dazhidu",
+        "src-cibei-williams"
+      ],
+      "alternatives": [
+        "Readings that keep compassion and wisdom as distinct perfections that are merely practised together.",
+        "Theravāda emphases on the brahmavihāras as a path to tranquillity and rebirth in the brahmā realms."
+      ],
+      "alternatives_zh": [
+        "把悲与智保持为两种仅被共同修习的别异波罗蜜的读法。",
+        "上座部对四无量心作为止息与生梵天之道的重要强调。"
+      ],
+      "status": "debated"
+    },
+    {
+      "id": "interp-cibei-3",
+      "claim": "The bodhisattva vow in the Diamond Sutra is immediately qualified by the claim that no being is liberated, showing that compassion is not grounded in a substantial view of sufferers.",
+      "claim_zh": "《金刚经》中菩萨的度生誓愿随即被「实无众生得灭度者」所限定，显示慈悲不以众生的实体化为根据。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-cibei-diamond",
+        "src-cibei-williams"
+      ],
+      "status": "well_supported"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-cibei-caritas",
+      "compared_concept": "Christian caritas / agapē",
+      "compared_concept_zh": "基督教圣爱（caritas / agapē）",
+      "comparison_question": "Is Buddhist compassion the same as Christian love?",
+      "comparison_question_zh": "佛教的慈悲与基督教的圣爱是一回事吗？",
+      "similarities": [
+        "Both are central ethical ideals that direct concern beyond the self.",
+        "Both are understood as demanding, cultivated and transformative, not merely as passing feelings.",
+        "Both have been associated with universal scope: concern for all beings or all neighbours."
+      ],
+      "similarities_zh": [
+        "两者都是核心伦理理想，把关切指向自我之外。",
+        "两者都被理解为有要求、需培养且能转化人的，而不只是短暂情绪。",
+        "两者都曾与普遍范围相连：关切一切众生或一切邻人。"
+      ],
+      "differences": [
+        "Caritas is a theological virtue, defined in relation to God and often described as infused by grace; compassion is cultivated through meditative practice within a non-theistic soteriology.",
+        "Buddhist compassion is conceptually tied to emptiness and to the bodhisattva's vow; caritas is tied to the love of God and neighbour.",
+        "The scope differs: Buddhist compassion extends to all sentient beings across rebirth, while Christian love is usually framed through creation, sin and redemption."
+      ],
+      "differences_zh": [
+        "caritas 是神学德性，在与上帝的关系中被定义，常被描述为由恩典注入；悲则在非有神论救度论中通过禅修培养。",
+        "佛教的悲在概念上与空性及菩萨誓愿相连；caritas 则与爱上帝和爱邻人相连。",
+        "范围不同：佛教的悲延及轮回中的一切有情，基督教的爱通常通过创造、罪与救赎来框定。"
+      ],
+      "limits_of_analogy": [
+        "Comparing 'compassion' and 'love' without specifying which texts and traditions produces false equivalences.",
+        "Both traditions contain internal debates: caritas has scholastic and mystical variants; compassion has Theravāda and Mahāyāna variants.",
+        "Similarity in ethical warmth does not entail similarity in metaphysics or practice."
+      ],
+      "limits_of_analogy_zh": [
+        "不说明具体文本与传统就比较「悲」与「爱」，会产生错误等同。",
+        "两个传统内部都有争论：caritas 有经院与神秘主义变体；悲有上座部与大乘变体。",
+        "伦理温度上的相似，并不蕴涵形上学或实践上的相似。"
+      ],
+      "source_reference_ids": [
+        "src-cibei-dazhidu",
+        "src-cibei-williams",
+        "src-cibei-harvey"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-kong",
+      "label": "空 emptiness",
+      "note_zh": "大乘的慈悲与空性智慧相互构成，避免执著与冷漠。",
+      "note_en": "Mahāyāna compassion and the insight into emptiness are mutually constitutive, avoiding attachment and indifference."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-wuwo",
+      "label": "无我 non-self",
+      "note_zh": "无我使慈悲不必以自我为中心的占有为基础。",
+      "note_en": "Non-self undercuts the self-centred possessiveness that can distort care."
+    },
+    {
+      "type": "part_of",
+      "label": "四无量心 brahmavihāras",
+      "note_zh": "慈、悲、喜、舍是一组共同修习的品质。",
+      "note_en": "Maitrī, karuṇā, muditā and upekkhā are cultivated together."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "慈悲和同情、怜悯有什么区别？",
+      "en": "How does compassion differ from pity or sympathy?"
+    },
+    {
+      "zh": "为什么大乘要把慈悲与空性连在一起？",
+      "en": "Why does Mahāyāna tie compassion to emptiness?"
+    },
+    {
+      "zh": "慈悲会不会导致情感耗竭？",
+      "en": "Can compassion lead to emotional exhaustion?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical Chinese passages are public domain. Pali canonical sources are cited without reproducing modern translations. Modern scholarship is summarised, not quoted.",
+    "notes_zh": "汉文古典段落属公共领域。巴利圣典来源仅作引用，不复制现代译本。现代研究仅作概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The attribution of the Mahāprajñāpāramitāśāstra to Nāgārjuna is traditional and contested; the text is cited as a tradition.",
+      "The Theravāda/Mahāyāna contrast is schematic.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "《大智度论》归于龙树是传统说法且有争议；本文按传统归属引用。",
+      "上座部与大乘的对比是提纲式的。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

@@ -1,0 +1,300 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-ziran",
+  "labels": {
+    "zh": "自然",
+    "en": "Self-so",
+    "original_script": "自然",
+    "transliteration": "zìrán",
+    "aliases": [
+      "self-so",
+      "spontaneity",
+      "so-of-itself",
+      "naturalness"
+    ]
+  },
+  "tradition": {
+    "id": "daoist",
+    "name": "道家 / Daoist",
+    "school_or_lineage": "Laozi and Zhuangzi traditions; later Chinese Buddhist and neo-Confucian uses",
+    "historical_scope": "Warring States period onward; the modern Chinese sense of 'nature' is a later development",
+    "geographical_scope": "China; later East Asia"
+  },
+  "definition": {
+    "short_zh": "自然字面意为「自己如此」：事物不待外力强制而自行展开的状态。它不是现代意义上的「大自然」，而是描述事物自发、本然的存在方式。",
+    "short_en": "Ziran literally means 'self-so': the condition in which things unfold of themselves without external coercion. It is not the modern concept of 'nature' as an environment, but a description of spontaneous, intrinsic arising.",
+    "expanded_zh": "「自然」由「自」与「然」构成：「自」是自己，「然」是如此。它最早并非指山川草木的总和，而是指一种存在方式——不经人为造作而如此。在《老子》中，「道法自然」并不是说「道」之上还有一个「自然」需要效法，而是说道的运行方式就是让万物自其自身而然。\n\n这一概念在现代汉语中被用来翻译 nature，因而容易产生误解：读《老子》时把「自然」当作环境保护意义上的自然，会把一个关于行动与秩序的哲学概念，误置为关于外部世界的范畴。同时，「自然」也并非纯粹描述：它带有规范力量——什么算是「自然」的，往往被用来评判什么算是好的、正当的。这种描述与规范的纠缠，是理解道家政治思想的关键。",
+    "expanded_en": "Ziran is composed of zi ('self') and ran ('so'): 'so of itself'. It did not originally name the sum of mountains, rivers, plants and animals; it named a mode of being — arising thus without human contrivance. In the Laozi, 'dao models itself on ziran' does not place a further entity above dao; it says that dao's way of operating is to let things be so of themselves.\n\nModern Chinese uses ziran to translate 'nature', which invites misreading: taking ziran in the Laozi as environmental nature turns a philosophical concept about action and order into a category about an external world. At the same time, ziran is not purely descriptive: it carries normative force — what counts as 'natural' is often used to judge what counts as good or legitimate. This entanglement of description and norm is central to Daoist political thought.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Ziran is not the modern concept of 'nature'; translating it as 'nature' without qualification is a false equivalence.",
+    "The term has both descriptive and normative uses; appeals to what is 'natural' can authorise or criticise political arrangements.",
+    "Later Chinese Buddhism and neo-Confucianism adopted the term in different metaphysical frameworks."
+  ],
+  "scope_notes_zh": [
+    "自然不是现代意义上的「nature」；不加限定地译为「nature」是一种错误等同。",
+    "该词既有描述性也有规范性用法；诉诸「自然」可以授权也可以批判政治安排。",
+    "后世中国佛教与理学在不同形上学框架中采纳了此词。"
+  ],
+  "passages": [
+    {
+      "id": "passage-ziran-25",
+      "locator": "Daodejing 25",
+      "text_zh": "人法地，地法天，天法道，道法自然。",
+      "translation_en": "Humans model themselves on earth, earth on heaven, heaven on dao, and dao on self-so.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The line is often rendered 'dao follows nature'. Ziran is 'self-so', not the natural world; the phrase describes the spontaneity of dao's operation.",
+      "translation_note_zh": "此句常被译为「道遵循自然」。但「自然」是「自己如此」，不是自然界；此语描述的是道运行的自发性。",
+      "source_reference_id": "src-ziran-ddjing"
+    },
+    {
+      "id": "passage-ziran-17",
+      "locator": "Daodejing 17",
+      "text_zh": "功成事遂，百姓皆謂我自然。",
+      "translation_en": "When the work is accomplished and affairs are settled, the common people all say: 'We are so of ourselves.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The best ruler is barely noticed; the people experience the outcome as their own, not as the ruler's imposition.",
+      "translation_note_zh": "最好的统治者几乎不被注意；百姓把结果体验为自己的，而不是统治者的强加。",
+      "source_reference_id": "src-ziran-ddjing"
+    },
+    {
+      "id": "passage-ziran-64",
+      "locator": "Daodejing 64",
+      "text_zh": "是以聖人欲不欲，不貴難得之貨；學不學，復眾人之所過；以輔萬物之自然，而不敢為。",
+      "translation_en": "Therefore the sage desires what is not desired and prizes no rare goods; learns what is not learned and returns to what the multitude has passed by. He assists the self-so of the ten thousand things and does not dare to act coercively.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "'Assists' is important: the sage does not leave things alone absolutely, but supports their spontaneous development without forcing it.",
+      "translation_note_zh": "「辅」字很重要：圣人并非绝对放任，而是辅助事物的自发发展而不强行。",
+      "source_reference_id": "src-ziran-ddjing"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-ziran-ddjing",
+      "source_type": "primary_text",
+      "title": "Daodejing (Laozi), Chinese text",
+      "creator_or_translator": "Traditional attribution to Laozi; received Wang Bi edition",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "chapters 17; 25; 64",
+      "url": "https://ctext.org/dao-de-jing",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-ziran-hall-ames",
+      "source_type": "scholarship",
+      "title": "The Daodejing: A Philosophical Translation",
+      "creator_or_translator": "Roger T. Ames and David L. Hall",
+      "publication_details": "Ballantine Books, 2003",
+      "locator": "Introduction; glossary entry for ziran",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "processual reading of ziran",
+        "critique of translating ziran as 'nature'"
+      ],
+      "supports_zh": [
+        "把自然读作过程",
+        "对把自然译为 nature 的批评"
+      ]
+    },
+    {
+      "id": "src-ziran-graham",
+      "source_type": "scholarship",
+      "title": "Disputers of the Tao: Philosophical Argument in Ancient China",
+      "creator_or_translator": "A. C. Graham",
+      "publication_details": "Open Court, 1989",
+      "locator": "Chapters on Daoist thought",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "historical semantics of ziran",
+        "distinction between spontaneity and the natural world"
+      ],
+      "supports_zh": [
+        "自然的历时语义",
+        "自发性与自然世界的区分"
+      ]
+    },
+    {
+      "id": "src-ziran-ivanhoe",
+      "source_type": "scholarship",
+      "title": "The Daodejing of Laozi",
+      "creator_or_translator": "Philip J. Ivanhoe",
+      "publication_details": "Hackett Publishing, 2002",
+      "locator": "Introduction",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "naturalistic reading of the text's ethics"
+      ],
+      "supports_zh": [
+        "对文本伦理的自然主义读法"
+      ]
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-ziran-1",
+      "claim": "In the Laozi, ziran describes a mode of arising (self-so) rather than a domain of objects (nature); the modern environmental sense of the term is a later development.",
+      "claim_zh": "在《老子》中，自然描述的是「自己如此」的发生方式，而非一个对象领域（自然界）；现代的生态义是后来的发展。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text and lexical scholarship",
+      "author_or_school_zh": "项目编辑台，据原典与词汇学研究",
+      "source_reference_ids": [
+        "src-ziran-ddjing",
+        "src-ziran-graham"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-ziran-2",
+      "claim": "Ames and Hall argue that ziran is best understood as a process of spontaneous emergence, and that translating it as 'nature' imports a substance ontology alien to the text.",
+      "claim_zh": "安乐哲与郝大维主张把自然理解为自发涌现的过程；译为 nature 会引入与文本异质的实体本体论。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Roger T. Ames and David L. Hall",
+      "author_or_school_zh": "安乐哲、郝大维",
+      "source_reference_ids": [
+        "src-ziran-hall-ames",
+        "src-ziran-graham"
+      ],
+      "alternatives": [
+        "Readings that treat ziran as an early precursor of naturalism about the world.",
+        "Readings that emphasise the political function of ziran claims over their metaphysical content."
+      ],
+      "alternatives_zh": [
+        "把自然视为关于世界的自然主义之早期先声的读法。",
+        "强调自然主张的政治功能、而非其形上学内容的读法。"
+      ],
+      "status": "debated"
+    },
+    {
+      "id": "interp-ziran-3",
+      "claim": "Appeals to ziran are not neutral descriptions: they can legitimise a ruler's withdrawal or authorise resistance to coercive order.",
+      "claim_zh": "对自然的援引不是中性的描述：它既可以为统治者的「无为」提供正当性，也可以授权对强制秩序的抵抗。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk",
+      "author_or_school_zh": "项目编辑台",
+      "source_reference_ids": [
+        "src-ziran-ddjing",
+        "src-ziran-ivanhoe"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-ziran-nature",
+      "compared_concept": "The modern concept of 'nature' (environment, wilderness, the non-human)",
+      "compared_concept_zh": "现代「自然」概念（环境、荒野、非人）",
+      "comparison_question": "Is ziran the Chinese word for nature?",
+      "comparison_question_zh": "自然是英语 nature 的中文词吗？",
+      "similarities": [
+        "Modern Chinese uses ziran for 'nature', and the term can be invoked in environmental discourse.",
+        "Both can be used to criticise artificiality, excess and human interference."
+      ],
+      "similarities_zh": [
+        "现代汉语用「自然」对译 nature，该词也可在环境话语中被援引。",
+        "两者都可用来批评人为、过度与人的干预。"
+      ],
+      "differences": [
+        "Ziran describes how something arises (of itself), not a domain of non-human entities.",
+        "The modern concept of nature is historically layered (Greek physis, Christian creation, Enlightenment science) and is not a single thing.",
+        "Ziran carries a normative dimension tied to noncoercive action and political order, which the modern descriptive concept of nature often lacks."
+      ],
+      "differences_zh": [
+        "自然描述某物如何自行发生，而不是一个非人实体的领域。",
+        "现代 nature 概念在历史中层层累积（希腊 physis、基督教创造、启蒙科学），并不是单一事物。",
+        "自然带有与不强行及政治秩序相连的规范维度，而现代描述性的 nature 概念常缺少这一维度。"
+      ],
+      "limits_of_analogy": [
+        "Reading the Laozi as an environmentalist text may generate insights but also anachronism.",
+        "The claim 'what is natural is good' is a normative inference, not a definition of ziran.",
+        "Modern nature and ziran belong to different conceptual schemes; comparison must be explicit about the lens."
+      ],
+      "limits_of_analogy_zh": [
+        "把《老子》读成环保文本可能带来洞见，也可能造成时代错置。",
+        "「合乎自然的就是好的」是一种规范推论，不是对自然的定义。",
+        "现代 nature 与自然属于不同的概念图式；比较必须明确所用透镜。"
+      ],
+      "source_reference_ids": [
+        "src-ziran-ddjing",
+        "src-ziran-hall-ames",
+        "src-ziran-graham"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-dao",
+      "label": "道 the Way",
+      "note_zh": "道以自然为法：其运行方式即让万物自其自身而然。",
+      "note_en": "Dao models itself on self-so: its operation lets things be so of themselves."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-wuwei",
+      "label": "无为 noncoercive action",
+      "note_zh": "无为是维护自然的方式：不强行，而辅助万物之自发。",
+      "note_en": "Wuwei is how ziran is protected: not forcing, but assisting spontaneous arising."
+    },
+    {
+      "type": "not_equivalent_to",
+      "label": "nature (environment)",
+      "note_zh": "现代「自然」是一个对象领域；「自然」在先秦指存在方式。",
+      "note_en": "Modern 'nature' names a domain of objects; ziran names a mode of being."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "「道法自然」是不是说道要效法大自然？",
+      "en": "Does 'dao models itself on ziran' mean that dao imitates the natural world?"
+    },
+    {
+      "zh": "自然是一个描述性概念，还是规范性概念？",
+      "en": "Is ziran descriptive or normative?"
+    },
+    {
+      "zh": "道家思想可以怎样参与现代生态讨论？",
+      "en": "How might Daoist thought contribute to modern ecological debates?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The lexical history of ziran is summarised from secondary literature and needs specialist verification.",
+      "The environmental comparison is illustrative, not a settled interpretation.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "「自然」的词汇史据二手文献概述，需专家核实。",
+      "生态比较是示例性的，不是定论。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

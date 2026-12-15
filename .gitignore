@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# builds and caches
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# local runtime data (demo contribution store)
+.data/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+
+# tests and tooling
+coverage/
+.vitest/
+playwright-report/
+test-results/
+
+# editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
