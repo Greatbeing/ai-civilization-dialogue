@@ -1,10 +1,11 @@
-name: Deploy static preview to GitHub Pages
+name: Deploy static site to GitHub Pages
 
+# Only main deploys the public Pages site. Pull requests and other branches are
+# verified by .github/workflows/ci.yml and must never publish.
 on:
   push:
     branches:
       - main
-      - arena/7cd2f371-ai-civilization-dialogue
   workflow_dispatch:
 
 permissions:
@@ -18,7 +19,11 @@ concurrency:
 
 jobs:
   build:
+    # A manual dispatch from a feature branch must not build or upload a Pages
+    # artifact. This is the same main-only rule as the trigger and the deploy job.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -28,6 +33,11 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      - name: Verify before deploy
+        run: |
+          npm run typecheck
+          npm test
 
       # The GitHub Pages edition is a static export. Server-only surfaces are
       # removed from the build workspace (never from the repository): API routes
@@ -64,7 +74,11 @@ jobs:
 
   deploy:
     needs: build
+    # Defense in depth: the trigger is already main-only, and a manual dispatch
+    # from another branch must not publish the public site.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
