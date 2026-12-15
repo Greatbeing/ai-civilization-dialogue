@@ -62,7 +62,7 @@ This log records important product, research, architecture and governance decisi
 - Revisit when: Comparisons become co-authored across two records, need their own review history, or a CMS replaces record-level edits. At that point promote them to first-class entities with explicit owner and comparandum references.
 
 ## D-010 — Publish a static GitHub Pages edition alongside the server app
-- Status: Accepted — 2026-12-15
+- Status: Accepted and deployed — 2026-12-15
 - Decision: Deploy a static export to GitHub Pages with `STATIC_EXPORT=1`. The build removes server-only route handlers and the locale proxy from the CI workspace, sets the `/ai-civilization-dialogue` base path, prerenders all reading routes and ships a branded `404.html`. The Thought Bridge detects the static build and runs the deterministic composition in the browser; the Dialogue Commons shows seed decisions read-only and states why.
 - Rationale: Pages is the only hosting available to the repository without a separate account or server credential. A static edition makes the reading experience, comparisons, search, citations and learning paths publicly accessible while keeping the source of truth single. Running the guide in the browser preserves the no-model, no-invented-citation guarantee without a server.
 - Trade-offs: The Pages edition cannot accept contributions or run the JSON API. It duplicates no content, but it does alter two behaviours at build time (`api`/`proxy` removal, `force-dynamic` removal) through a CI script, so the static build must be tested whenever server routes change. Base-path routing means the site is served under a repository subpath rather than a domain root.
