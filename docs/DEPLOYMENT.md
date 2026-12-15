@@ -57,7 +57,7 @@ npm ci
 npm run typecheck
 npm test
 npm run build
-npm run audit:content
+npm run audit:content   # exits non-zero on structural content errors
 
 # Static export, with the same server-only removals as CI:
 rm -rf apps/web/src/app/api apps/web/src/proxy.ts

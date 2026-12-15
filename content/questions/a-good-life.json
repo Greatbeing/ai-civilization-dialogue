@@ -1,0 +1,136 @@
+{
+  "schema_version": "0.1",
+  "record_type": "human_question",
+  "id": "question-good-life",
+  "number": 3,
+  "slug": "a-good-life",
+  "question_zh": "怎样才算好好生活？",
+  "question_en": "What would it mean to live well?",
+  "standfirst_zh": "「好好生活」像一句人人都懂的话，却很难说清。它可能不是一张待办清单，而是你如何对待时间、关系和自己的方式。",
+  "standfirst_en": "'Living well' sounds obvious until we try to say what it means. Perhaps it is less a checklist than a way of holding time, relationships and oneself.",
+  "reading_minutes": 6,
+  "scene_zh": [
+    "周末下午，你刷到别人的生活：旅行、房子、孩子、作品、身材。你关掉手机，突然不知道自己在忙什么。",
+    "「好好生活」像一句人人都懂的话，却很难说清。它可能不是一张待办清单，而是你如何对待时间、关系和自己的方式。"
+  ],
+  "scene_en": [
+    "A weekend afternoon. You scroll past other people's lives: travel, houses, children, work, bodies. You put the phone down and suddenly cannot say what you are busy for.",
+    "'Living well' sounds obvious until we try to say what it means. Perhaps it is less a checklist than a way of holding time, relationships and oneself."
+  ],
+  "sections": [
+    {
+      "id": "ren",
+      "concept_id": "concept-ren",
+      "passage_id": "passage-ren-6-30",
+      "label_zh": "儒家 · 仁",
+      "label_en": "Confucian · Ren",
+      "heading_zh": "好生活不是一个人完成的作品",
+      "heading_en": "A good life is not a solo project",
+      "body_zh": [
+        "孔子说：「夫仁者，己欲立而立人，己欲达而达人。」仁不是把自己修成一个完美的个体，而是在关系里成为人。你想站稳，也让别人站稳；你想抵达，也帮别人抵达。",
+        "这不意味着永远把别人放在前面。它更像一个检验：我的「好生活」，是否建立在别人的被困之上？"
+      ],
+      "body_en": [
+        "Confucius says: 'As for one who is ren: wishing to establish oneself, one establishes others; wishing to reach far, one helps others reach far.' Ren is not the self sculpted into a perfect individual. It is becoming a person through relationships. You want to stand, and you help others stand; you want to arrive, and you help others arrive.",
+        "This does not mean always putting others first. It is closer to a test: is my 'good life' built on someone else being stuck?"
+      ],
+      "takeaway_zh": "问：我正在追求的生活，是否也让身边的人更有空间成为他们自己？",
+      "takeaway_en": "Ask: does the life I am pursuing leave others more room to become themselves?",
+      "not_zh": "仁不是讨好，不是无限付出，也不是用「为你好」替别人决定。",
+      "not_en": "Ren is not people-pleasing, endless self-sacrifice, or deciding for others in the name of 'for your own good'."
+    },
+    {
+      "id": "dao",
+      "concept_id": "concept-dao",
+      "passage_id": "passage-dao-1",
+      "label_zh": "道家 · 道",
+      "label_en": "Daoist · Dao",
+      "heading_zh": "没有一份可以照抄的说明书",
+      "heading_en": "There is no manual to copy",
+      "body_zh": [
+        "老子开篇就说：「道可道，非常道。」可以被完整说出的道，就不是那个恒常的道。好生活没有一份适用于所有人的说明书。",
+        "这不是说一切都没有标准。它提醒：你必须在自己的处境里，辨认什么才是恰当的。别人的答案可以参考，但不能直接搬过来。"
+      ],
+      "body_en": [
+        "Laozi opens with: 'The way that can be told is not the constant way.' A dao that can be fully stated is not the constant dao. There is no manual for a good life that applies to everyone.",
+        "This does not mean there are no standards. It means you have to discern what is fitting in your own situation. Other people's answers can be consulted, but they cannot simply be transplanted."
+      ],
+      "takeaway_zh": "把「我应该怎样」换成「在我此刻的处境里，什么才是恰当的？」",
+      "takeaway_en": "Replace 'how should I live?' with 'what is fitting in the situation I am actually in?'",
+      "not_zh": "道不是神秘主义，也不是「随便怎样都行」；它不取消判断，而是要求更细致的判断。",
+      "not_en": "Dao is not mysticism, nor 'anything goes'. It does not remove judgement; it asks for a more careful kind."
+    },
+    {
+      "id": "ziran",
+      "concept_id": "concept-ziran",
+      "passage_id": "passage-ziran-64",
+      "label_zh": "道家 · 自然",
+      "label_en": "Daoist · Ziran",
+      "heading_zh": "不是把自己逼成一个样子",
+      "heading_en": "Do not force yourself into a shape",
+      "body_zh": [
+        "「自然」不是「大自然」，字面是「自己如此」。老子说，圣人「辅万物之自然，而不敢为」：帮助事物按自身的方式展开，而不是强行塑形。",
+        "好好生活，可能不是把自己逼成一个更理想的版本，而是辨认：哪些生长是真的，哪些只是外力塑形。"
+      ],
+      "body_en": [
+        "'Ziran' is not 'nature' in the modern sense. Literally it means 'self-so'. Laozi says the sage 'assists the self-so of the ten thousand things and does not dare to act coercively': helping things unfold in their own way rather than forcing them into a shape.",
+        "Living well may not be about forcing yourself into a better version. It may be about discerning which growth is yours and which is only external moulding."
+      ],
+      "takeaway_zh": "问：我现在的努力，是在辅助自己的生长，还是在把自己塞进一个不属于我的模子？",
+      "takeaway_en": "Ask: is my current effort assisting my growth, or forcing me into a mould that is not mine?",
+      "not_zh": "自然不是放任，也不是「做自己」就一定对；它需要分辨，也需要承担后果。",
+      "not_en": "Ziran is not permissiveness, and 'being yourself' is not automatically right. It requires discernment and accepting consequences."
+    }
+  ],
+  "distinction": {
+    "title_zh": "方向、模板、表演",
+    "title_en": "Direction, template, performance",
+    "lead_zh": "三种生活都可能很忙，但它们忙向不同的地方。",
+    "lead_en": "Three lives can all look busy, but they are busy toward different places.",
+    "items": [
+      {
+        "label_zh": "方向",
+        "label_en": "Direction",
+        "text_zh": "知道自己看重什么，愿意为它承担代价。",
+        "text_en": "Knowing what you value and accepting the cost."
+      },
+      {
+        "label_zh": "模板",
+        "label_en": "Template",
+        "text_zh": "照搬别人的答案，用外部的尺子衡量自己。",
+        "text_en": "Copying someone else's answer and measuring yourself by an external ruler."
+      },
+      {
+        "label_zh": "表演",
+        "label_en": "Performance",
+        "text_zh": "让生活看起来正确，而不是真的适合自己。",
+        "text_en": "Making life look correct rather than fit."
+      }
+    ]
+  },
+  "practice": {
+    "title_zh": "补完那句「等我……」",
+    "title_en": "Finish the sentence that begins 'Once I...'",
+    "body_zh": "写下：「等我______，我就可以好好生活。」把空格填满，然后问：这是方向，还是模板？如果没有人看见，我还想要它吗？",
+    "body_en": "Write down: 'Once I ______, I will be able to live well.' Fill in the blank, then ask: is this a direction or a template? If no one could see it, would I still want it?",
+    "note_zh": "这些传统对「好生活」并没有一致答案；这篇读本不提供唯一结论。",
+    "note_en": "These traditions do not agree on what a good life is. This reading does not provide a single conclusion."
+  },
+  "closing_zh": "好好生活也许不是找到唯一答案，而是逐渐学会辨认：哪些目标值得承担，哪些标准只是借来的，哪些关系让你更像自己。",
+  "closing_en": "Living well may not be about finding the one answer. It may be about learning to discern which goals are worth carrying, which standards are borrowed, and which relationships let you become more yourself.",
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "limitations_zh": [
+      "这是一篇编辑性导读，不是关于「美好生活」的规范性定论。",
+      "三个传统之间以及各自内部都存在分歧；这里的并置是一个入口，不是共识。",
+      "所有概念记录仍为 L1 有来源草稿；引文、解释与限制见文末来源。"
+    ],
+    "limitations_en": [
+      "This is an editorial reading, not a normative verdict on the good life.",
+      "The traditions, and each tradition internally, disagree. Their juxtaposition is an entry point, not a consensus.",
+      "The concept records remain L1 sourced drafts; quotations, interpretations and limits are in the source list."
+    ]
+  },
+  "version": "0.1.0"
+}

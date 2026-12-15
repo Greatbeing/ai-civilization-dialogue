@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
-import { concepts, learningPaths } from "@ewc/content";
+import { concepts, humanQuestions, learningPaths } from "@ewc/content";
 import { comparisonEntries } from "@/lib/comparisons";
 import { LOCALES } from "@/lib/site";
 
@@ -10,6 +10,7 @@ const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://eastwestcommons.org";
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
+    "/questions",
     "/atlas",
     "/compare",
     "/bridge",
@@ -17,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/dialogue",
     "/developers",
     "/about",
+    ...humanQuestions.map((question) => `/questions/${question.slug}`),
     ...concepts.map((concept) => `/atlas/${concept.id}`),
     ...learningPaths.map((path) => `/paths/${path.id}`),
     ...comparisonEntries.map((entry) => `/compare/${entry.id}`),

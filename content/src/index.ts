@@ -8,6 +8,7 @@ import type {
   BenchmarkCase,
   ConceptRecord,
   Contribution,
+  HumanQuestion,
   LearningPath,
 } from "@ewc/content-schema";
 
@@ -27,6 +28,10 @@ import cibei from "../concepts/concept-cibei.json";
 import pathConfucian from "../paths/path-confucian-foundations.json";
 import pathDaoist from "../paths/path-daoist-noncoercion.json";
 import pathBuddhist from "../paths/path-buddhist-empty.json";
+
+import questionNotEnough from "../questions/not-enough.json";
+import questionRetaliation from "../questions/when-someone-hurts-me.json";
+import questionGoodLife from "../questions/a-good-life.json";
 
 import dialogueSeedData from "../dialogue/seeds.json";
 import benchmarkData from "../benchmark/cases.json";
@@ -52,11 +57,17 @@ export const learningPaths = [
   pathBuddhist,
 ] as unknown as LearningPath[];
 
+export const humanQuestions = [
+  questionNotEnough,
+  questionRetaliation,
+  questionGoodLife,
+] as unknown as HumanQuestion[];
+
 export const dialogueSeeds = dialogueSeedData as unknown as Contribution[];
 
 export const benchmark = benchmarkData as unknown as BenchmarkCase[];
 
-export const CORPUS_VERSION = "0.1.0";
+export const CORPUS_VERSION = "0.2.0";
 export const CORPUS_UPDATED = "2026-12-15";
 
 export function getConcept(id: string): ConceptRecord | undefined {
@@ -65,6 +76,10 @@ export function getConcept(id: string): ConceptRecord | undefined {
 
 export function getPath(id: string): LearningPath | undefined {
   return learningPaths.find((path) => path.id === id);
+}
+
+export function getHumanQuestion(slug: string): HumanQuestion | undefined {
+  return humanQuestions.find((question) => question.slug === slug);
 }
 
 export function getConceptsByTradition(tradition: string): ConceptRecord[] {

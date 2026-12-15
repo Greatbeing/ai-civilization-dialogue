@@ -87,11 +87,13 @@ export function SearchPalette({
   const kindLabel = (kind: SearchItem["kind"]) =>
     kind === "concept"
       ? ui.concepts
-      : kind === "path"
-        ? ui.paths
-        : kind === "comparison"
-          ? ui.comparisons
-          : ui.pages;
+      : kind === "question"
+        ? ui.questions
+        : kind === "path"
+          ? ui.paths
+          : kind === "comparison"
+            ? ui.comparisons
+            : ui.pages;
 
   return (
     <div

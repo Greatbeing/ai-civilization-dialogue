@@ -1,0 +1,136 @@
+{
+  "schema_version": "0.1",
+  "record_type": "human_question",
+  "id": "question-not-enough",
+  "number": 1,
+  "slug": "not-enough",
+  "question_zh": "我为什么总觉得自己不够？",
+  "question_en": "Why do I never feel like enough?",
+  "standfirst_zh": "也许问题不在于你做得不够，而在于你正用一把不断移动的尺子量自己。三个传统，三种不同的松动。",
+  "standfirst_en": "Perhaps the problem is not that you have done too little, but that you are measuring yourself with a ruler that keeps moving. Three traditions offer three different ways to loosen its hold.",
+  "reading_minutes": 5,
+  "scene_zh": [
+    "晚上十一点，你合上电脑。今天并没有虚度：事情做完了，消息回了，甚至还读了几页书。可脑子里先浮出来的，还是那句：还不够。",
+    "也许是同龄人的进展，也许是朋友圈里一张照片，也许只是你自己设定的那条线。奇怪的是，线总在往前移。你追上了昨天的标准，今天又出现一个新的。"
+  ],
+  "scene_en": [
+    "Eleven at night. You close the laptop. The day was not wasted: tasks finished, messages answered, even a few pages read. Yet the first sentence in your head is still: not enough.",
+    "Maybe it is a peer's progress, a photograph in your feed, or a line you drew yourself. The strange thing is that the line keeps moving. You meet yesterday's standard, and today produces a new one."
+  ],
+  "sections": [
+    {
+      "id": "junzi",
+      "concept_id": "concept-junzi",
+      "passage_id": "passage-junzi-15-21",
+      "label_zh": "儒家 · 君子",
+      "label_en": "Confucian · Junzi",
+      "heading_zh": "把尺子放回自己手里",
+      "heading_en": "Put the measure back in your own hands",
+      "body_zh": [
+        "《论语》里，孔子把君子描述为「求诸己」的人：不是不问别人，而是不把自我价值完全交给别人的眼光。原文只有六个字：「君子求诸己，小人求诸人。」「求」的对象没有明说，可能是失败的原因，也可能是判断的标准。",
+        "这带来一个很小的转向：当「不够」变成「我比别人差」，尺子已经悄悄从「我是否忠于自己真正看重的事」换成了「我是否被看见」。前者可以行动，后者永远没有尽头。"
+      ],
+      "body_en": [
+        "In the Analects, Confucius describes the junzi as someone who 'seeks it in himself': not someone indifferent to others, but someone who does not hand his entire worth to their gaze. The line is only six characters long: 'The junzi seeks it in himself; the petty person seeks it in others.' What is sought is left unstated: it may be the cause of failure, or the standard by which to judge.",
+        "That small shift matters. When 'not enough' turns into 'I am worse than them', the measure has quietly moved from 'am I faithful to what I actually value?' to 'am I being seen?' The first can guide action. The second never finishes."
+      ],
+      "takeaway_zh": "把「我不够好」改写成「我还没有做到我真正看重的事」。前者是判决，后者是一个可以开始的方向。",
+      "takeaway_en": "Rewrite 'I am not good enough' as 'I have not yet done what I actually value.' The first is a verdict; the second is a direction you can begin from.",
+      "not_zh": "这不是把所有责任都揽到自己身上，也不是拒绝帮助或忍受不公。「求诸己」不是自责；它只是把判断的起点收回一点。",
+      "not_en": "This does not mean taking all blame onto yourself, refusing help, or enduring injustice. 'Seeking it in himself' is not self-blame; it only moves the starting point of judgement a little closer to home."
+    },
+    {
+      "id": "wuwei",
+      "concept_id": "concept-wuwei",
+      "passage_id": "passage-wuwei-48",
+      "label_zh": "道家 · 无为",
+      "label_en": "Daoist · Wuwei",
+      "heading_zh": "不是做得更多，而是少一点勉强",
+      "heading_en": "Not more effort, but less forcing",
+      "body_zh": [
+        "老子说：「为学日益，为道日损。损之又损，以至于无为。无为而无不为。」无为不是什么都不做。它更接近：不以强制、造作、勉强的方式行事。",
+        "现代人的「不够」常常伴随着无休止的自我优化：再努力一点，再自律一点，再高效一点。可有些努力像逆着水流划船：动作越多，越证明自己被水推着走。减损，不是减少你的价值，而是减少那些并不属于你的标准。"
+      ],
+      "body_en": [
+        "Laozi writes: 'In pursuing learning, one accumulates daily; in pursuing dao, one subtracts daily. Subtract and subtract again, until one reaches noncoercive action. Through noncoercive action, nothing is left undone.' Wuwei is not doing nothing. It is closer to acting without coercion, contrivance or forcing.",
+        "The modern feeling of 'not enough' often arrives with endless self-optimisation: try harder, be more disciplined, become more efficient. But some effort is like rowing against the current: the more you move, the more you prove the water is carrying you. Subtraction is not a subtraction of your worth. It is a subtraction of standards that were never yours."
+      ],
+      "takeaway_zh": "问一句：哪些努力是在回应我真正关心的事，哪些只是在证明我值得？",
+      "takeaway_en": "Ask: which efforts respond to what I actually care about, and which are only trying to prove that I deserve to exist?",
+      "not_zh": "无为不是躺平、不负责或放弃追求；它也不意味着把结构性的困境说成「你太用力」。",
+      "not_en": "Wuwei is not laziness, irresponsibility or giving up on ambition. Nor does it mean recasting structural hardship as 'you are trying too hard'."
+    },
+    {
+      "id": "kong",
+      "concept_id": "concept-kong",
+      "passage_id": "passage-kong-mmk",
+      "label_zh": "佛教 · 空",
+      "label_en": "Buddhist · Emptiness",
+      "heading_zh": "那个「不够」，也是因缘而成",
+      "heading_en": "The 'not enough' is also made of conditions",
+      "body_zh": [
+        "「空」不是「什么都没有」。龙树说：「众因缘生法，我说即是空，亦为是假名，亦是中道义。」一切现象依缘而起，没有固定不变的自性。",
+        "那个「我不够」的声音，也依赖许多条件：比较的对象、成长中的评价、平台的算法、此刻的疲惫。看清条件，不会让痛苦立刻消失，但会让「我不够」从一个事实，变成一个正在被条件维持的判断。判断可以松开一点。"
+      ],
+      "body_en": [
+        "'Emptiness' does not mean 'nothing exists'. Nāgārjuna writes: 'Whatever arises dependently, I call empty; that is also a conventional designation, and that is the meaning of the middle way.' Phenomena arise through conditions and lack a fixed, independent essence.",
+        "The voice saying 'I am not enough' also depends on conditions: the person you compare yourself with, the evaluations you grew up with, the platform's algorithm, tonight's exhaustion. Seeing the conditions does not make the pain vanish. But it can turn 'I am not enough' from a fact into a judgement that is being held in place by conditions. A judgement can loosen."
+      ],
+      "takeaway_zh": "不急着反驳「我不够」，先问：这个判断此刻依赖哪些条件？哪些条件可以被改变？",
+      "takeaway_en": "Do not rush to argue with 'not enough'. First ask: which conditions is this judgement depending on right now, and which of them can change?",
+      "not_zh": "空不是否定你的感受，也不是说努力没有意义。它不提供心理治疗，也不要求你独自承受。",
+      "not_en": "Emptiness does not deny your experience or say that effort is meaningless. It is not therapy, and it does not ask you to carry this alone."
+    }
+  ],
+  "distinction": {
+    "title_zh": "改善、证明、执取",
+    "title_en": "Improvement, proof, fixation",
+    "lead_zh": "三种看起来相似的「努力」，其实走向不同的地方。",
+    "lead_en": "Three kinds of effort can look alike, but they lead somewhere different.",
+    "items": [
+      {
+        "label_zh": "改善",
+        "label_en": "Improvement",
+        "text_zh": "朝向自己真正看重的事。它会让你更接近行动，而不是更讨厌自己。",
+        "text_en": "Oriented toward what you actually value. It moves you toward action, not toward self-contempt."
+      },
+      {
+        "label_zh": "证明",
+        "label_en": "Proof",
+        "text_zh": "朝向观众。它需要别人的看见才能暂时成立，所以永远无法完成。",
+        "text_en": "Oriented toward an audience. It needs to be seen in order to count, so it can never be completed."
+      },
+      {
+        "label_zh": "执取",
+        "label_en": "Fixation",
+        "text_zh": "反复确认「我不够」这个结论。它看起来像反省，其实是在把判决钉得更深。",
+        "text_en": "Repeating the verdict. It looks like reflection, but it drives the judgement deeper."
+      }
+    ]
+  },
+  "practice": {
+    "title_zh": "今晚，把一句话补完",
+    "title_en": "Tonight, finish one sentence",
+    "body_zh": "写下：「我不够______。」不要急着反驳，先把空格填满。然后在旁边再写三行：这句话对谁说的？它要求我成为什么？如果没有人看见，我还想做什么？",
+    "body_en": "Write down: 'I am not ______ enough.' Do not rush to argue with it; fill in the blank first. Then write three lines beside it: Who is this sentence addressed to? What is it asking me to become? If no one were watching, what would I still want to do?",
+    "note_zh": "如果这些问题让你持续感到痛苦，或者你发现自己无法独自承受，请找信任的人或专业人士谈谈。这些文本不能替代照护。",
+    "note_en": "If these questions bring up persistent distress, or you find that you cannot carry them alone, speak with someone you trust or a qualified professional. These texts are not a substitute for care."
+  },
+  "closing_zh": "你不需要先变得足够，才允许自己坐下来。传统没有替你回答；它们只是把「不够」从一句判决，还原成一个可以观看、可以追问、也可以放下的经验。",
+  "closing_en": "You do not have to become enough before you are allowed to sit down. The traditions do not answer for you; they return 'not enough' from a verdict to an experience that can be seen, questioned, and perhaps set down.",
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "limitations_zh": [
+      "这是一篇编辑性导读，不是心理治疗、医疗或危机干预建议。",
+      "三位思想家的文本跨越不同时代与流派；这里的并置是阅读入口，不是「东方智慧」的统一答案。",
+      "所有概念记录仍为 L1 有来源草稿；引文与解释可在文末来源中找到。"
+    ],
+    "limitations_en": [
+      "This is an editorial reading, not psychotherapy, medical advice or crisis support.",
+      "The texts come from different periods and schools. Their juxtaposition is an entry point, not a single 'Eastern wisdom' answer.",
+      "The underlying concept records remain L1 sourced drafts. Quotations and interpretations can be checked in the source list."
+    ]
+  },
+  "version": "0.1.0"
+}
