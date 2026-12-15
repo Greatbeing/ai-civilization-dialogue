@@ -20,8 +20,8 @@ This log records important product, research, architecture and governance decisi
 - Rationale: Supports traceability, correction, evaluation and human accountability.
 - Revisit when: Data model implementation exposes specific limitations.
 
-## D-004 — Defer public repository launch until licence and contribution rights are decided
-- Status: Blocking decision
-- Decision: Do not change repository visibility until project leadership approves software/content licences, contributor rights and moderation arrangements.
-- Rationale: Global participation requires clear reuse and contribution terms; a public repository without a licence is not a well-defined open-source project.
-- Revisit when: Licence options and contributor terms are reviewed and explicitly approved.
+## D-004 — Approve dual licensing and public repository launch
+- Status: Completed — 2026-12-15
+- Decision: Apply Apache-2.0 to original software and schemas; apply CC BY 4.0 to original project documentation and educational/editorial content; keep third-party materials and brand assets separately identified. Change repository visibility from Private to Public.
+- Rationale: Establish clear reuse terms and enable worldwide developer collaboration while preserving third-party rights and project-brand boundaries.
+- Evidence: Licence files and scope map committed; GitHub repository visibility verified as public.
