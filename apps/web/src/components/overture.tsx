@@ -64,11 +64,6 @@ const COPY = {
     cue: "按门 · 进入",
     cueEn: "PUSH THE GATE · ENTER",
     line: "一条线，回到源头。",
-    figure: "FIG. 00",
-    gate: "门 / THE GATE",
-    meta: "纸、墨、朱砂 · 2026",
-    identity: "回廊 / THE CLOISTER WALK",
-    dim: "96 × 96",
   },
   en: {
     label: "Overture: The Cloister Walk",
@@ -77,11 +72,6 @@ const COPY = {
     cue: "PUSH · ENTER",
     cueEn: "THE GATE IS THE DOOR",
     line: "One line, returning to the source.",
-    figure: "FIG. 00",
-    gate: "THE GATE",
-    meta: "PAPER, INK, VERMILION · 2026",
-    identity: "THE CLOISTER WALK",
-    dim: "96 × 96",
   },
 } as const;
 
@@ -239,12 +229,6 @@ export function Overture({ locale }: { locale: Locale }) {
         </div>
       </div>
 
-      <div className="overture__fig" aria-hidden="true">
-        <span>{copy.figure}</span>
-        <span className="overture__fig-rule" />
-        <span>{copy.gate}</span>
-      </div>
-
       <button
         ref={gateRef}
         type="button"
@@ -261,18 +245,9 @@ export function Overture({ locale }: { locale: Locale }) {
         <span className="overture__cue-en">{copy.cueEn}</span>
       </p>
 
-      <p className="overture__edge overture__edge--left" aria-hidden="true">
-        {copy.identity}
-      </p>
-
-      <p className="overture__edge" aria-hidden="true">
-        {copy.meta}
-      </p>
-
       <div className="overture__foot">
         <div className="wrap overture__foot-inner">
           <p className="overture__line">{copy.line}</p>
-          <p className="overture__dim">{copy.dim}</p>
         </div>
       </div>
     </div>
