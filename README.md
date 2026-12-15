@@ -1,11 +1,31 @@
-# 东西会客厅 | East-West Commons
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg">
+    <img src="brand/logo-primary.svg" alt="东西会客厅 · East-West Commons" width="420">
+  </picture>
+</p>
 
-> **A global, AI-enabled commons for cross-civilizational understanding and dialogue.**  
-> 一个让不同文明彼此理解、让世界共同参与建设的开放平台。
+<p align="center">
+  <strong>A global, AI-enabled commons for cross-civilizational understanding and dialogue.</strong><br>
+  <sub>一个让不同文明彼此理解、让世界共同参与建设的开放平台。</sub>
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="#中文版">中文</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Greatbeing/ai-civilization-dialogue/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/ai-civilization-dialogue/ci.yml?branch=main&label=verify&style=flat-square&labelColor=191712&color=4A6757" alt="CI"></a>
+  <a href="https://github.com/Greatbeing/ai-civilization-dialogue/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/ai-civilization-dialogue/pages.yml?branch=main&label=pages&style=flat-square&labelColor=191712&color=A3342B" alt="Pages"></a>
+  <img src="https://img.shields.io/badge/stage-research%20preview%20%C2%B7%20L1-A3342B?style=flat-square&labelColor=191712" alt="Stage: research preview, L1">
+  <a href="LICENSES.md"><img src="https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-4A6757?style=flat-square&labelColor=191712" alt="Licence"></a>
+</p>
+
+---
 
 This repository is the whole project: the bilingual web app, the source-grounded content it renders, and the editorial rules that keep both honest. It runs today as a research preview. Nothing here has been specialist-reviewed or reader-tested, and this page says so wherever it matters.
 
-A short route for a first visit: [why this exists](#why-this-project) → [what a record actually contains](#what-is-actually-inside-a-record) → [what runs today](#what-runs-today). 中文读者请直接跳到 [中文版](#中文版)，那是同一份文档的完整中文半页。
+A short route for a first visit: [why this exists](#why-this-project) → [what a record actually contains](#what-is-actually-inside-a-record) → [what runs today](#what-runs-today).
 
 ## Why this project
 
@@ -240,6 +260,12 @@ We would rather be small and checkable than large and unverifiable. Trust, usefu
 - **人的责任：** AI 是助手；学术判断、主持与有后果的编辑决定仍由人负责。
 - **开放设计，谨慎实践：** 欢迎贡献，同时尊重隐私、版权、安全与社区规范。
 
+### 初始 MVP
+
+第一个版本只检验一件事：**打开一条有出处的概念记录、读懂它的原文语境、谨慎地对照几种视角、向 AI 向导问一句、并提交一处更正或贡献。**
+
+内容范围刻意做小：先做《论语》《道德经》与佛家思想里的若干概念，以及有独立来源的对照材料。扩展到更多传统，取决于研究质量与社区容量，而不是路线图上的进度。
+
 ### 三篇读本
 
 每篇大约六分钟，从一个具体处境开始，借两三个传统的眼睛，最后留下一个区分。每一节都指向一条已有的概念记录和它的一段原文。
@@ -264,6 +290,12 @@ We would rather be small and checkable than large and unverifiable. Trust, usefu
 | 05 | [对话公地](https://greatbeing.github.io/ai-civilization-dialogue/zh/dialogue) | 投稿与审校台；审校写入默认关闭，不是生产级审核 |
 | 06 | 开发者 | 有文档的 JSON API、双语站点地图、静态导出、59 个测试、结构错误会失败的内容审计 |
 
+### 静态版与服务器版
+
+线上静态版在 [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/)，由 `.github/workflows/pages.yml` 生成，**只有 `main` 会部署**。阅读、图鉴、对照、搜索、引用、学习路径全部静态；思想桥在浏览器里跑同一套确定性逻辑（仍然没有外部模型）；对话公地只读，因为 Pages 没有服务端存储。
+
+服务端版在本机用 `npm run dev` 运行；审校写入在配置操作员凭据前保持关闭。静态构建与服务端是同一份源码，导出时只移除 `src/app/api` 与 `src/proxy.ts`。
+
 ### 跑起来
 
 需要 Node.js 20.9 或更新版本，不需要 API key 或任何付费服务。
@@ -276,7 +308,7 @@ npm run build          # 生产构建，87 条预渲染路由
 npm run audit:content  # 12 / 14 / 3 清单，发现结构错误时退出码非零
 ```
 
-工作站结构、环境变量、静态导出与部署细节见[部署边界](docs/DEPLOYMENT.md)与[安全边界](docs/SECURITY_BOUNDARIES.md)；技术选型与接地决策逐条记在[决策记录](docs/DECISION_LOG.md)。
+工作站结构、环境变量、静态导出与部署细节见[部署边界](docs/DEPLOYMENT.md)与[安全边界](docs/SECURITY_BOUNDARIES.md)；技术选型与事实依据的处理，逐条记在[决策记录](docs/DECISION_LOG.md)里。
 
 ### 状态
 
@@ -297,6 +329,12 @@ npm run audit:content  # 12 / 14 / 3 清单，发现结构错误时退出码非�
 ### 一起做
 
 最需要的贡献现在不是代码：读完三篇中的任意一篇，告诉我们你是在哪一句掉队的。贡献流程见 [CONTRIBUTING.md](CONTRIBUTING.md)，治理见[开源治理](docs/OPEN_SOURCE_GOVERNANCE.md)，许可边界见 [LICENSES.md](LICENSES.md)。第三方材料，请先确认其权利允许所提议的使用与再分发。
+
+项目文档（愿景、编辑标准、内容审计、决策记录、路线图等）目前以英文撰写，完整索引在英文半页的 [Project documents](#project-documents) 一节。
+
+### 工作方向
+
+产品发现与用户研究 · 文明研究与比较哲学 · 古典文本、翻译与解释 · 跨文化沟通与学习设计 · AI 溯源、检索、评测与安全 · 开源工程、文档与社区治理
 
 ### 许可
 
