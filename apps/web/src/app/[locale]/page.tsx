@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import { assetPath } from "@/lib/site";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -15,15 +13,17 @@ import {
 } from "lucide-react";
 
 import { ConceptCard } from "@/components/concept-card";
+import { EntryStage } from "@/components/entry-stage";
 import { JourneyStepper } from "@/components/journey-stepper";
 import { Reveal } from "@/components/reveal";
-import { Eyebrow, ReviewMeter, SectionHeading, TraditionChip } from "@/components/ui";
+import { Eyebrow, SectionHeading, TraditionChip } from "@/components/ui";
 import { answerQuestion } from "@ewc/ai-core";
 import {
   benchmark,
   concepts,
   learningPaths,
 } from "@ewc/content";
+import { assetPath } from "@/lib/site";
 import type { Locale } from "@/lib/site";
 import {
   BRAND,
@@ -163,150 +163,45 @@ export default async function HomePage({
 
   return (
     <>
-      {/* ------------------------------------------------------------ hero */}
-      <section className="relative overflow-hidden border-b border-line">
-        <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[58%] lg:block">
-          <Image
-            src={assetPath("/art/hero-ink.jpg")}
-            alt=""
-            fill
-            priority
-            sizes="60vw"
-            className="object-cover object-center dark:opacity-[0.35] dark:contrast-[.9] dark:invert dark:hue-rotate-180 dark:mix-blend-screen"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-paper via-paper/35 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-paper to-transparent" />
-          <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-paper to-transparent" />
-        </div>
-
-        <div className="wrap relative z-10 grid gap-10 py-14 md:py-20 lg:min-h-[720px] lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-          <div className="max-w-3xl">
-            <div className="animate-rise flex items-center gap-3">
-              <span className="relative flex h-2 w-2">
-                <span className="pulse-dot absolute inset-0 rounded-full bg-vermilion" />
-                <span className="relative h-2 w-2 rounded-full bg-vermilion" />
-              </span>
-              <p className="eyebrow">{strings.preview}</p>
-            </div>
-
-            <h1
-              className={`animate-rise display mt-7 [animation-delay:60ms] ${
-                isZh
-                  ? "text-[clamp(2.7rem,5.4vw,4.6rem)]"
-                  : "text-[clamp(2.4rem,4.6vw,4rem)]"
-              }`}
-            >
-              <span className="block">{strings.h1a}</span>
-              <span className="mt-1 block text-vermilion">{strings.h1b}</span>
-            </h1>
-
-            <p className="animate-rise mt-7 max-w-lg font-serif text-[17px] leading-[1.8] text-ink-2 text-pretty [animation-delay:120ms] md:text-lg">
-              {strings.sub}
-            </p>
-
-            <div className="animate-rise mt-9 flex flex-wrap items-center gap-3 [animation-delay:200ms]">
-              <Link href={localePath(locale, "/atlas")} className="btn btn-accent">
-                {strings.ctaAtlas}
-                <ArrowRight size={15} strokeWidth={1.6} />
-              </Link>
-              <Link href={localePath(locale, "/bridge")} className="btn btn-ghost">
-                {strings.ctaBridge}
-                <Sparkles size={14} strokeWidth={1.5} />
-              </Link>
-            </div>
-
-            <dl className="animate-rise mt-12 grid max-w-xl grid-cols-2 gap-x-6 gap-y-6 border-t border-line pt-6 [animation-delay:280ms] sm:grid-cols-4">
-              {strings.stats.map(([value, label]) => (
-                <div key={label}>
-                  <dt className="font-serif text-[1.7rem] leading-none text-ink">
-                    {value}
-                  </dt>
-                  <dd className="mt-2 font-mono text-[9px] uppercase leading-[1.5] tracking-[0.08em] text-ink-3">
-                    {label}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-
-          <div className="animate-rise relative hidden [animation-delay:340ms] lg:block" aria-hidden="true">
-            <div className="absolute bottom-4 right-4 w-[310px] border border-line bg-paper/95 p-5 shadow-[0_30px_80px_-40px_rgba(30,24,12,0.55)] backdrop-blur">
-              <div className="flex items-center justify-between">
-                <p className="eyebrow">{isZh ? "试点记录 · C—01" : "Pilot record · C—01"}</p>
-                <TraditionChip tradition="confucian" locale={locale} />
-              </div>
-              <div className="mt-4 flex items-end justify-between">
-                <div>
-                  <p className="font-serif text-[2.6rem] leading-none">
-                    {previewConcept.labels.zh}
-                  </p>
-                  <p className="mt-2 font-mono text-[9.5px] uppercase tracking-[0.1em] text-ink-3">
-                    {previewConcept.labels.transliteration} ·{" "}
-                    {previewConcept.labels.en}
-                  </p>
-                </div>
-                <span className="glyph-watermark pb-1 font-serif text-[4.5rem]">
-                  {previewConcept.labels.original_script}
-                </span>
-              </div>
-              <p className="mt-4 line-clamp-3 text-[12px] leading-[1.7] text-ink-2">
-                {previewConcept.definition[isZh ? "short_zh" : "short_en"]}
-              </p>
-              <div className="mt-4 flex items-center justify-between border-t border-line pt-3">
-                <ReviewMeter
-                  level={previewConcept.editorial.review_level}
-                  locale={locale}
-                  compact
-                />
-                <span className="font-mono text-[9px] text-ink-3">
-                  {previewConcept.source_references.length} {ui.sources}
-                </span>
-              </div>
-            </div>
-
-            <span
-              className="absolute right-[-1.5rem] top-6 font-serif text-[11px] tracking-[0.5em] text-ink-3"
-              style={{ writingMode: "vertical-rl" }}
-            >
-              {BRAND.zhTagline}
-            </span>
-          </div>
-
-          <div className="animate-rise relative mt-4 aspect-[16/9] overflow-hidden border border-line [animation-delay:200ms] lg:hidden">
-            <Image
-              src={assetPath("/art/hero-ink.jpg")}
-              alt=""
-              fill
-              priority
-              sizes="(min-width: 768px) 640px, 100vw"
-              className="object-cover dark:opacity-[0.35] dark:contrast-[.9] dark:invert dark:hue-rotate-180 dark:mix-blend-screen"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-paper/70 via-transparent to-transparent" />
-          </div>
-        </div>
-
-        <div className="relative z-10 border-t border-line bg-paper/70 backdrop-blur-sm">
-          <div className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-3.5">
-            <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-ink-3">
-              {strings.corpusLabel}
-            </p>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3">
-              <span className="text-ink-2">儒家 · Analects</span>
-              <span className="text-line-strong">/</span>
-              <span className="text-ink-2">道家 · Daodejing</span>
-              <span className="text-line-strong">/</span>
-              <span className="text-ink-2">佛教 · Nikāya</span>
-              <span className="hidden text-line-strong sm:inline">/</span>
-              <span className="hidden sm:inline">
-                {passageCount} {isZh ? "段原文" : "passages"} · 2 {isZh ? "种语言" : "languages"}
-              </span>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* ----------------------------------------------------------- entry */}
+      <EntryStage
+        locale={locale}
+        stats={strings.stats}
+        corpora={[
+          "儒家 · Analects",
+          "道家 · Daodejing",
+          "佛教 · Nikāya",
+        ]}
+        corpusMeta={`${passageCount} ${
+          isZh ? "段原文" : "passages"
+        } · 2 ${isZh ? "种语言" : "languages"}`}
+        inkSrc={assetPath("/art/hero-ink.jpg")}
+        preview={{
+          glyph: previewConcept.labels.original_script ?? previewConcept.labels.zh,
+          zh: previewConcept.labels.zh,
+          en: previewConcept.labels.en,
+          transliteration: previewConcept.labels.transliteration ?? "",
+          sources: previewConcept.source_references.length,
+          level: `L${previewConcept.editorial.review_level}`,
+        }}
+        copy={{
+          eyebrow: strings.preview,
+          h1a: strings.h1a,
+          h1b: strings.h1b,
+          sub: strings.sub,
+          atlas: strings.ctaAtlas,
+          bridge: strings.ctaBridge,
+          scroll: isZh ? "向下 · 进入会客厅" : "Scroll · enter the commons",
+          figure: "FIG. 01",
+          caption: isZh
+            ? "一条线，回到源头。"
+            : "One line, returning to the source.",
+          corpusLabel: strings.corpusLabel,
+        }}
+      />
 
       {/* --------------------------------------------------------- problem */}
-      <section className="border-b border-line">
+      <section id="after-entry" className="scroll-mt-[72px] border-b border-line">
         <div className="wrap py-16 md:py-24">
           <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
             <div className="lg:sticky lg:top-28 lg:self-start">
