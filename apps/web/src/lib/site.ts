@@ -28,6 +28,12 @@ export function formatNumber(locale: Locale, value: number): string {
 }
 
 export const STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+const PUBLIC_BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+/** Prefix a file in /public for hosts that serve the app from a subpath. */
+export function assetPath(path: string): string {
+  return `${PUBLIC_BASE_PATH}${path}`;
+}
 
 export const BRAND = {
   zh: "东西会客厅",
