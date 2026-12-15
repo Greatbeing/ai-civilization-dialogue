@@ -3,12 +3,20 @@
 Thank you for helping build 东西会客厅. Contributions from developers, researchers, translators, educators, designers and learners are welcome.
 
 ## Before you start
-- Read the product vision and MVP scope.
-- Read research standards before contributing cultural, historical or philosophical content.
-- Read the open-source governance model.
-- Follow the Code of Conduct.
+- Read the [product vision](docs/PRODUCT_VISION.md) and [MVP scope](docs/MVP_SCOPE.md).
+- Read [research standards](docs/RESEARCH_STANDARDS.md) before contributing cultural, historical or philosophical content.
+- Read the [open-source governance model](docs/OPEN_SOURCE_GOVERNANCE.md).
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+- Review the [licence map](LICENSES.md).
 
-The repository is currently private and licensing decisions are pending. Do not redistribute repository contents or assume third-party texts may be reused. Public onboarding will begin after visibility and licence decisions are approved.
+## Contribution licences
+
+By submitting a contribution for inclusion, you confirm that you have the right and authority to submit it under the applicable project licence:
+
+- Original software, schemas and software tooling: Apache-2.0.
+- Original documentation, research notes, educational materials and editorial content: CC BY 4.0.
+
+You retain copyright in your own work; no copyright assignment is requested. The applicable public licence grants the permissions described in its terms. If you cannot or do not wish to submit a contribution under these terms, clearly state that before submitting it and contact maintainers to discuss whether an alternative arrangement is possible. Do not submit third-party material unless its rights permit the proposed use and redistribution.
 
 ## Ways to contribute
 - Report confusing explanations or unsupported claims.
@@ -33,12 +41,12 @@ For substantial work, open an issue before starting. Describe the problem and af
 - Be respectful in review discussions.
 
 ## Content contribution checklist
-- Original source and edition identified.
-- Translator/author and publication details included where relevant.
-- Rights and licence status checked.
-- Source claims distinguished from interpretation and analogy.
-- Disagreements and limitations noted.
-- Citations checked against the claims they support.
-- Language and editorial status recorded.
+- [ ] Original source and edition identified.
+- [ ] Translator/author and publication details included where relevant.
+- [ ] Rights and licence status checked.
+- [ ] Source claims distinguished from interpretation and analogy.
+- [ ] Disagreements and limitations noted.
+- [ ] Citations checked against the claims they support.
+- [ ] Language and editorial status recorded.
 
 Maintainers may request more sources, specialist review or rights clarification. Fluency or AI generation alone is not evidence of quality.
