@@ -1,0 +1,41 @@
+name: Feature request
+description: Propose a user-centered improvement to East-West Commons
+title: "[Feature]: "
+labels: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and audience
+      description: Who experiences this problem, and in what situation?
+      placeholder: As a learner...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or examples
+      description: User feedback, examples, references or comparable workflows.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will we know the change works?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and non-goals
+      description: Include accessibility, privacy, cultural, safety and rights considerations where relevant.
+    validations:
+      required: false
