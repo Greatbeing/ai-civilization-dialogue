@@ -1757,36 +1757,6 @@ html:not([lang="en"]) .locale-en {
   border-color: var(--vermilion);
 }
 
-.overture__fig {
-  position: absolute;
-  z-index: 3;
-  top: calc(50% - var(--overture-mark) / 2 - 2.05rem);
-  left: 50%;
-  display: flex;
-  width: var(--overture-mark);
-  align-items: center;
-  gap: 0.8rem;
-  transform: translateX(-50%);
-  font-family: var(--font-mono-stack);
-  font-size: 0.55rem;
-  line-height: 1;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  opacity: 0;
-  animation: overture-fade-in 900ms ease 0.5s forwards;
-}
-
-.overture__fig > span:first-child {
-  color: var(--vermilion);
-}
-
-.overture__fig-rule {
-  flex: 1;
-  height: 1px;
-  background: var(--line);
-}
-
 .overture__gate {
   position: absolute;
   z-index: 4;
@@ -1887,29 +1857,6 @@ html:not([lang="en"]) .locale-en {
   color: var(--ink-3);
 }
 
-.overture__edge {
-  position: absolute;
-  z-index: 3;
-  top: 50%;
-  left: calc(50% + var(--overture-mark) / 2 + 1.55rem);
-  transform: translateY(-50%);
-  writing-mode: vertical-rl;
-  font-family: var(--font-mono-stack);
-  font-size: 0.5rem;
-  line-height: 1;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  opacity: 0;
-  animation: overture-fade-in 1s ease 1.1s forwards;
-}
-
-.overture__edge--left {
-  left: calc(50% - var(--overture-mark) / 2 - 1.55rem);
-  color: var(--ink-2);
-  opacity: 0.82;
-}
-
 .overture__foot {
   position: absolute;
   z-index: 5;
@@ -1923,8 +1870,6 @@ html:not([lang="en"]) .locale-en {
 .overture__foot-inner {
   display: flex;
   align-items: flex-end;
-  justify-content: space-between;
-  gap: 1rem;
 }
 
 .overture__line {
@@ -1936,22 +1881,10 @@ html:not([lang="en"]) .locale-en {
   text-wrap: pretty;
 }
 
-.overture__dim {
-  flex: none;
-  font-family: var(--font-mono-stack);
-  font-size: 0.5rem;
-  line-height: 1;
-  letter-spacing: 0.16em;
-  color: var(--ink-3);
-  white-space: nowrap;
-}
-
 /* the gate opens: labels go first, then the two paper panels part */
 
 .overture[data-opening="true"] .overture__bar,
-.overture[data-opening="true"] .overture__fig,
 .overture[data-opening="true"] .overture__foot,
-.overture[data-opening="true"] .overture__edge,
 .overture[data-opening="true"] .overture__cue,
 .overture[data-opening="true"] .overture__seam {
   animation: none;
@@ -2003,15 +1936,6 @@ html:not([lang="en"]) .locale-en {
     font-size: 0.4rem;
   }
 
-  .overture__fig {
-    top: calc(50% - var(--overture-mark) / 2 - 1.7rem);
-    font-size: 0.48rem;
-  }
-
-  .overture__edge {
-    display: none;
-  }
-
   .overture__cue {
     font-size: 0.56rem;
   }
@@ -2021,19 +1945,9 @@ html:not([lang="en"]) .locale-en {
   }
 
   .overture__line {
-    max-width: 74%;
     font-size: 0.85rem;
   }
 
-  .overture__dim {
-    font-size: 0.44rem;
-  }
-}
-
-@media (max-width: 720px) {
-  .overture__edge {
-    display: none;
-  }
 }
 
 @media (max-height: 820px) and (min-width: 640px) {
@@ -2049,15 +1963,6 @@ html:not([lang="en"]) .locale-en {
 
   .overture__bar-inner {
     height: 56px;
-  }
-
-  .overture__fig {
-    top: calc(50% - var(--overture-mark) / 2 - 1.35rem);
-    font-size: 0.46rem;
-  }
-
-  .overture__edge {
-    display: none;
   }
 
   .overture__cue {
@@ -2087,10 +1992,8 @@ html:not([lang="en"]) .locale-en {
 
   .overture__plan-node,
   .overture__bar,
-  .overture__fig,
   .overture__gate,
   .overture__cue,
-  .overture__edge,
   .overture__foot {
     opacity: 1;
   }
