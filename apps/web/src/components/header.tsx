@@ -82,7 +82,7 @@ export function Header({
             className="group flex items-center gap-3"
             aria-label={`${BRAND.zh} / ${BRAND.en}`}
           >
-            <BrandMark size={38} />
+            <BrandMark size={40} />
             <span className="hidden flex-col leading-none sm:flex">
               <span className="font-serif text-[17px] tracking-[0.04em] text-ink">
                 {BRAND.zh}
@@ -93,7 +93,7 @@ export function Header({
             </span>
           </Link>
 
-          <nav aria-label={ui.menu} className="hidden items-center gap-5 lg:flex">
+          <nav aria-label={ui.menu} className="hidden items-center gap-5 xl:flex">
             {NAV.map((item) => {
               const active = isActive(item.path);
               return (
@@ -127,12 +127,20 @@ export function Header({
               <span className="font-sans text-[11px]">{ui.search}</span>
               <span className="font-mono text-[9px] text-ink-3">⌘K</span>
             </button>
+            <button
+              type="button"
+              onClick={() => setSearchOpen(true)}
+              className="flex h-9 w-9 items-center justify-center text-ink-2 transition hover:text-ink md:hidden"
+              aria-label={ui.search}
+            >
+              <Search size={16} strokeWidth={1.5} />
+            </button>
             <LocaleSwitch locale={locale} pathname={pathname} />
             <ThemeToggle locale={locale} />
             <button
               type="button"
               onClick={() => setMenuOpen(true)}
-              className="ml-1 flex h-9 w-9 items-center justify-center text-ink-2 transition hover:text-ink lg:hidden"
+              className="ml-1 flex h-9 w-9 items-center justify-center text-ink-2 transition hover:text-ink xl:hidden"
               aria-label={ui.menu}
               aria-expanded={menuOpen}
             >
@@ -143,14 +151,14 @@ export function Header({
       </header>
 
       {menuOpen ? (
-        <div className="fixed inset-0 z-[80] flex flex-col bg-paper lg:hidden animate-fade">
+        <div className="fixed inset-0 z-[80] flex flex-col bg-paper xl:hidden animate-fade">
           <div className="wrap flex h-[72px] items-center justify-between">
             <Link
               href={localePath(locale)}
               onClick={() => setMenuOpen(false)}
               className="flex items-center gap-3"
             >
-              <BrandMark size={38} />
+              <BrandMark size={40} />
               <span className="font-serif text-[17px]">{BRAND.zh}</span>
             </Link>
             <button

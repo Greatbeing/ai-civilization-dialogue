@@ -257,7 +257,7 @@ export default async function ConceptPage({
               <div className="flex shrink-0 items-start gap-4">
                 <span
                   aria-hidden="true"
-                  className="font-serif text-[5.5rem] leading-[0.78] text-ink sm:text-[7rem]"
+                  className="hidden select-none font-serif text-[7rem] leading-[0.78] text-ink sm:block"
                 >
                   {glyph}
                 </span>

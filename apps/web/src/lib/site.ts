@@ -38,7 +38,7 @@ export function assetPath(path: string): string {
 export const BRAND = {
   zh: "东西会客厅",
   en: "East-West Commons",
-  seal: "東西",
+  watermark: "回",
   zhTagline: "让世界彼此理解。",
   enTagline: "A place for the world to understand one another.",
   missionZh:

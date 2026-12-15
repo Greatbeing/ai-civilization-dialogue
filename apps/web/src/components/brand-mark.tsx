@@ -1,26 +1,40 @@
-import { BRAND } from "@/lib/site";
-
+/**
+ * 回廊 / The Cloister Walk.
+ *
+ * One continuous line enters at the open corner, circles the courtyard and
+ * returns to the vermilion source at the centre. The path is drawn on a
+ * 96 × 96 grid with a 6.5 stroke; the source is 16 × 16, the same width as the
+ * entrance. Never close the entrance or fill the path.
+ */
 export function BrandMark({ size = 40 }: { size?: number }) {
   return (
     <span
       aria-hidden="true"
-      className="relative inline-flex shrink-0 items-center justify-center bg-vermilion text-[#f8f2e6] transition-transform duration-500 group-hover:-rotate-2"
+      className="relative inline-flex shrink-0 items-center justify-center"
       style={{ width: size, height: size }}
     >
-      <span
-        className="font-serif leading-none tracking-[0.08em]"
-        style={{
-          fontSize: size * 0.3,
-          writingMode: "vertical-rl",
-          textOrientation: "upright",
-        }}
+      <svg
+        viewBox="4 4 88 88"
+        width={size}
+        height={size}
+        className="block text-ink"
+        focusable="false"
       >
-        {BRAND.seal}
-      </span>
-      <span
-        className="pointer-events-none absolute inset-[3px] border border-[#f8f2e6]/35"
-        aria-hidden="true"
-      />
+        <path
+          d="M84 12 H12 V84 H84 V28 H28 V68 H68 V48 H48"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth={6.5}
+          strokeLinecap="square"
+        />
+        <rect
+          x="40"
+          y="40"
+          width="16"
+          height="16"
+          className="fill-[#A3342B] dark:fill-[#D37162]"
+        />
+      </svg>
     </span>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, Search } from "lucide-react";
+import { ArrowUpRight, Search, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Locale } from "@/lib/site";
@@ -19,6 +19,7 @@ export function SearchPalette({
   items: SearchItem[];
 }) {
   const ui = UI[locale];
+  const isZh = locale === "zh";
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
@@ -94,7 +95,7 @@ export function SearchPalette({
 
   return (
     <div
-      className="fixed inset-0 z-[90] flex items-start justify-center bg-ink/30 px-4 pt-[10vh] backdrop-blur-[3px] animate-fade"
+      className="fixed inset-0 z-[90] flex items-start justify-center bg-ink/40 px-4 pt-[9vh] backdrop-blur-[4px] animate-fade"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
@@ -105,7 +106,7 @@ export function SearchPalette({
         aria-label={ui.search}
         className="w-full max-w-[640px] border border-line-strong bg-surface shadow-[0_40px_120px_-30px_rgba(20,16,8,0.5)]"
       >
-        <div className="flex items-center gap-3 border-b border-line px-4 py-3">
+        <div className="flex items-center gap-3 border-b border-line px-4 py-3 transition focus-within:border-vermilion/60">
           <Search size={16} className="shrink-0 text-ink-3" strokeWidth={1.5} />
           <input
             ref={inputRef}
@@ -122,9 +123,11 @@ export function SearchPalette({
           <button
             type="button"
             onClick={onClose}
-            className="shrink-0 border border-line px-1.5 py-0.5 font-mono text-[10px] text-ink-3 transition hover:border-line-strong hover:text-ink"
+            aria-label={ui.close}
+            className="flex h-7 w-7 shrink-0 items-center justify-center border border-line text-ink-3 transition hover:border-line-strong hover:text-ink"
           >
-            ESC
+            <X size={13} strokeWidth={1.6} className="sm:hidden" />
+            <span className="hidden font-mono text-[10px] sm:inline">ESC</span>
           </button>
         </div>
 
@@ -175,10 +178,13 @@ export function SearchPalette({
         </div>
 
         <div className="flex items-center justify-between border-t border-line px-4 py-2">
-          <span className="font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3">
+          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3 sm:inline">
             ↑ ↓ · ENTER · ESC
           </span>
-          <span className="font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3">
+          <span className="font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3 sm:hidden">
+            {isZh ? "点按结果打开" : "Tap a result"}
+          </span>
+          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3 sm:inline">
             {ui.searchHint}
           </span>
         </div>

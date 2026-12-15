@@ -58,14 +58,14 @@ export function Footer({ locale }: { locale: Locale }) {
         aria-hidden="true"
         className="pointer-events-none absolute -right-6 -top-16 select-none font-serif text-[13rem] leading-none text-ink/[0.035] md:text-[20rem]"
       >
-        {BRAND.seal}
+        {BRAND.watermark}
       </div>
 
       <div className="wrap relative py-16 md:py-20">
         <div className="grid gap-12 lg:grid-cols-[1.5fr_repeat(3,minmax(0,0.8fr))]">
           <div>
             <div className="flex items-center gap-3">
-              <BrandMark size={42} />
+              <BrandMark size={36} />
               <div>
                 <p className="font-serif text-lg tracking-[0.04em]">{BRAND.zh}</p>
                 <p className="mt-1 font-mono text-[8.5px] uppercase tracking-[0.2em] text-ink-3">

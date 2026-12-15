@@ -84,7 +84,7 @@ export function AtlasExplorer({
           </div>
 
           <div className="flex items-center gap-3">
-            <label className="flex flex-1 items-center gap-2 border border-line bg-surface px-3 py-2 md:w-[250px]">
+            <label className="flex flex-1 items-center gap-2 border border-line bg-surface px-3 py-2 transition focus-within:border-vermilion/70 md:w-[250px]">
               <Search size={13} className="shrink-0 text-ink-3" strokeWidth={1.5} />
               <input
                 type="search"

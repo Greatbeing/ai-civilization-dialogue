@@ -73,7 +73,7 @@ export function ComparisonExplorer({
           ))}
         </div>
 
-        <div className="flex items-center gap-2 border border-line bg-surface px-3 py-2 transition focus-within:border-line-strong md:w-72">
+        <div className="flex items-center gap-2 border border-line bg-surface px-3 py-2 transition focus-within:border-vermilion/70 md:w-72">
           <Search size={13} className="shrink-0 text-ink-3" strokeWidth={1.6} />
           <input
             value={query}
