@@ -1,7 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
 import type { Locale } from "@/lib/site";
+import { localePath } from "@/lib/site";
 
 const STEPS = [
   {
@@ -12,6 +15,9 @@ const STEPS = [
     enBody: "Enter through a concept, a text, a person or a question. You do not need prior knowledge — only a willingness to come closer.",
     zhList: ["12 条经编校的概念记录", "三条分传统的学习路径", "可按传统与状态筛选的图鉴"],
     enList: ["12 editorially staged concept records", "Three tradition-specific learning paths", "An atlas filterable by tradition and status"],
+    href: "/atlas",
+    zhCta: "浏览图鉴",
+    enCta: "Browse the atlas",
   },
   {
     num: "02",
@@ -39,6 +45,9 @@ const STEPS = [
     enBody: "A comparison must present similarities, differences and the limits of analogy together. Looking alike is not enough.",
     zhList: ["经审校的比较记录", "「不等同于」的关系标注", "反面案例与历史脉络"],
     enList: ["Curated comparison records", "Explicit 'not equivalent to' relations", "Counterexamples and historical context"],
+    href: "/compare",
+    zhCta: "进入对照室",
+    enCta: "Enter the Comparison Room",
   },
   {
     num: "05",
@@ -48,6 +57,9 @@ const STEPS = [
     enBody: "The guide answers only from curated records, showing its retrieval trace, citation keys and explanation level. When evidence is insufficient, it abstains.",
     zhList: ["入门与深入两种层级", "逐句可回溯的引文", "证据不足即拒答"],
     enList: ["Introductory and advanced levels", "Sentence-level citation tracing", "Abstention when evidence is missing"],
+    href: "/bridge",
+    zhCta: "向向导提问",
+    enCta: "Ask the guide",
   },
   {
     num: "06",
@@ -66,6 +78,9 @@ const STEPS = [
     enBody: "Corrections, translation notes, alternative readings and questions enter a review queue with a preserved decision history. AI does not make publication decisions.",
     zhList: ["带证据的结构化提交", "人工审校与理由记录", "可申诉、可修订的状态机"],
     enList: ["Structured, evidence-bearing submissions", "Human review with recorded reasons", "A contestable, revisable state machine"],
+    href: "/dialogue",
+    zhCta: "进入对话公地",
+    enCta: "Enter the Dialogue Commons",
   },
 ];
 
@@ -135,14 +150,25 @@ export function JourneyStepper({ locale }: { locale: Locale }) {
             {isZh ? step.zhBody : step.enBody}
           </p>
         </div>
-        <ul className="relative z-10 mt-8 space-y-2 border-t border-line pt-5">
-          {(isZh ? step.zhList : step.enList).map((item) => (
-            <li key={item} className="flex items-start gap-2.5 text-[12.5px] text-ink-2">
-              <span className="mt-[0.55em] h-1 w-1 shrink-0 rounded-full bg-vermilion" />
-              {item}
-            </li>
-          ))}
-        </ul>
+        <div className="relative z-10 mt-8 border-t border-line pt-5">
+          <ul className="space-y-2">
+            {(isZh ? step.zhList : step.enList).map((item) => (
+              <li key={item} className="flex items-start gap-2.5 text-[12.5px] text-ink-2">
+                <span className="mt-[0.55em] h-1 w-1 shrink-0 rounded-full bg-vermilion" />
+                {item}
+              </li>
+            ))}
+          </ul>
+          {step.href ? (
+            <Link
+              href={localePath(locale, step.href)}
+              className="mt-5 inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-vermilion underline-offset-4 hover:underline"
+            >
+              {isZh ? step.zhCta : step.enCta}
+              <ArrowUpRight size={10} strokeWidth={1.7} />
+            </Link>
+          ) : null}
+        </div>
       </div>
     </div>
   );

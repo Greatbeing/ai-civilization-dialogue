@@ -21,6 +21,12 @@ export default function GlobalNotFound() {
   return (
     <html lang="zh-Hans">
       <body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'try{if(location.pathname.indexOf("/en")===0){document.documentElement.lang="en"}}catch(e){}',
+          }}
+        />
         <main className="wrap flex min-h-screen flex-col justify-center py-16">
           <div className="flex items-center gap-3">
             <span className="flex h-10 w-10 items-center justify-center bg-vermilion font-serif text-[15px] text-paper">
