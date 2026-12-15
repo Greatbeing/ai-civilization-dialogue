@@ -15,6 +15,7 @@ import {
 import { ConceptCard } from "@/components/concept-card";
 import { EntryStage } from "@/components/entry-stage";
 import { JourneyStepper } from "@/components/journey-stepper";
+import { Overture } from "@/components/overture";
 import { Reveal } from "@/components/reveal";
 import { Eyebrow, SectionHeading, TraditionChip } from "@/components/ui";
 import { answerQuestion } from "@ewc/ai-core";
@@ -163,6 +164,8 @@ export default async function HomePage({
 
   return (
     <>
+      <Overture locale={locale} />
+
       {/* ----------------------------------------------------------- entry */}
       <EntryStage
         locale={locale}

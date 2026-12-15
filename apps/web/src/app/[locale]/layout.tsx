@@ -88,6 +88,11 @@ export default async function LocaleLayout({
             __html: `try{var t=localStorage.getItem('ewc-theme');if(t==='dark'){document.documentElement.classList.add('dark');}}catch(e){}`,
           }}
         />
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html: `<style>.overture{display:none!important}</style>`,
+          }}
+        />
       </head>
       <body className="min-h-screen antialiased">
         <div
