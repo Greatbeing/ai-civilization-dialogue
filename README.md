@@ -54,11 +54,10 @@ Explore it in the running app at `/zh` or `/en`: atlas → concept record → co
 
 ### Static GitHub Pages edition
 
-The repository includes a **static GitHub Pages build** for `https://greatbeing.github.io/ai-civilization-dialogue/`. Reading, atlas records, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only because GitHub Pages has no server storage. The complete server edition, including `/api/guide` and the contribution review endpoints, runs locally with `npm run dev`.
+A **static GitHub Pages edition is live** at [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/). Reading, atlas records, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only because GitHub Pages has no server storage. The complete server edition, including `/api/guide` and the contribution review endpoints, runs locally with `npm run dev`.
 
 The Pages build is produced by `.github/workflows/pages.yml` with `STATIC_EXPORT=1`. It is the same source and content as the server app; only `src/app/api` and `src/proxy.ts` are removed for the static build, and the guide selects its in-browser path at build time.
 
-> **One-time repository setting:** GitHub Pages must be enabled under **Settings → Pages → Build and deployment → Source: GitHub Actions**. The sandbox's GitHub integration has repository write access but is not allowed to create the Pages site itself; until Pages is enabled, the workflow stops at `actions/configure-pages`.
 
 ### Quickstart
 
