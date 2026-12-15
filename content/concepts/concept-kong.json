@@ -1,0 +1,352 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-kong",
+  "labels": {
+    "zh": "空",
+    "en": "Emptiness",
+    "original_script": "空",
+    "transliteration": "kōng / śūnyatā",
+    "aliases": [
+      "emptiness",
+      "śūnyatā",
+      "shunyata",
+      "voidness"
+    ]
+  },
+  "tradition": {
+    "id": "buddhist",
+    "name": "佛教 / Buddhist",
+    "school_or_lineage": "Mahāyāna; especially Madhyamaka, with different interpretations in Yogācāra and East Asian traditions",
+    "historical_scope": "Developed from early Buddhist conditionality; articulated by Nāgārjuna (c. 2nd century CE) and later commentators",
+    "geographical_scope": "India; later China, Tibet, Japan and Southeast Asia"
+  },
+  "definition": {
+    "short_zh": "空不是「什么都没有」，而是说一切现象没有独立、恒常、自足的自性（svabhāva）：它们依缘而起，因而可变、相依、无固定本质。",
+    "short_en": "Emptiness is not nothingness. It means that phenomena lack independent, permanent, self-sufficient essence (svabhāva): arising dependently, they are changeable, relational and without fixed nature.",
+    "expanded_zh": "「空」在佛教哲学中是一个批判性的概念，而不是一个关于宇宙空洞的断言。早期佛教以无常、无我分析经验；龙树在《中论》中把这一分析推向一切法：若法有自性，则不待缘而有；既然诸法皆待缘而起，便没有自性，故说为空。空本身也不应被执取为一种自性——「空亦复空」。\n\n《心经》以「色即是空，空即是色」表达色与空的不二，防止把空理解为与现象分离的另一领域。中观进一步提出二谛：世俗谛上，因果、修行与解脱皆成立；胜义谛上，诸法无自性。二谛的关系本身是佛教哲学中最具争议的问题之一，不同宗派给出了不同答案。",
+    "expanded_en": "Emptiness is a critical concept in Buddhist philosophy, not an assertion about a void in the universe. Early Buddhism analysed experience through impermanence and non-self; Nāgārjuna's Mūlamadhyamakakārikā extends the analysis to all phenomena: if something had own-being, it would not depend on conditions; since things arise dependently, they lack own-being and are said to be empty. Emptiness itself must not be grasped as a kind of essence — 'emptiness is also empty'.\n\nThe Heart Sutra's 'form is emptiness, emptiness is form' blocks the reading of emptiness as a separate realm beyond phenomena. Madhyamaka develops the two truths: conventionally, causation, practice and liberation hold; ultimately, phenomena lack own-being. The relation between the two truths is among the most contested questions in Buddhist philosophy, with different schools giving different answers.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Emptiness is not nihilism or non-existence; it is the absence of svabhāva, not the absence of phenomena.",
+    "Emptiness is not a substance or a cosmic void, and it is not the same as the Daoist wu (無).",
+    "Madhyamaka, Yogācāra and East Asian traditions interpret emptiness differently; 'Buddhism' does not speak with one voice."
+  ],
+  "scope_notes_zh": [
+    "空不是虚无主义或不存在；它是自性的缺席，而非现象的缺席。",
+    "空不是一种实体或宇宙虚空，也不等同于道家的「无」。",
+    "中观、唯识与东亚传统对空的解释不同；「佛教」并非只有一个声音。"
+  ],
+  "passages": [
+    {
+      "id": "passage-kong-heart",
+      "locator": "《般若波羅蜜多心經》(T251)",
+      "text_zh": "色不異空，空不異色；色即是空，空即是色。受想行識，亦復如是。",
+      "translation_en": "Form is not other than emptiness; emptiness is not other than form. Form is emptiness; emptiness is form. Feeling, perception, formations and consciousness are likewise so.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The passage denies both that form exists apart from emptiness and that emptiness is a separate realm. It does not say that form does not exist.",
+      "translation_note_zh": "此段既否认色离空而存在，也否认空是另一个领域。它并没有说色不存在。",
+      "source_reference_id": "src-kong-heart"
+    },
+    {
+      "id": "passage-kong-mmk",
+      "locator": "《中論》24.18 (T1564)",
+      "text_zh": "眾因緣生法，我說即是空，亦為是假名，亦是中道義。",
+      "translation_en": "Whatever arises dependently, I call empty; that is also a conventional designation, and that is the meaning of the middle way.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The verse links three terms: dependent origination, emptiness and conventional designation. 'Middle way' here means avoiding both eternalism and annihilationism.",
+      "translation_note_zh": "此颂连接三个术语：缘起、空与假名。「中道」在此意为避免常见与断见两边。",
+      "source_reference_id": "src-kong-mmk"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-kong-heart",
+      "source_type": "primary_text",
+      "title": "Heart Sutra (般若波羅蜜多心經), Chinese translation",
+      "creator_or_translator": "Xuanzang (translator, traditional attribution)",
+      "publication_details": "Taishō Tripiṭaka vol. 8, no. 251; CBETA digital edition",
+      "locator": "T251",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "identity of form and emptiness"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "色与空的同一"
+      ]
+    },
+    {
+      "id": "src-kong-mmk",
+      "source_type": "primary_text",
+      "title": "Mūlamadhyamakakārikā (中論), Chinese translation",
+      "creator_or_translator": "Nāgārjuna; Kumārajīva (translator)",
+      "publication_details": "Taishō Tripiṭaka vol. 30, no. 1564; CBETA digital edition",
+      "locator": "Chapter 24, verse 18",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T1564",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "identification of dependent origination, emptiness and conventional designation"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "缘起、空与假名的等同"
+      ]
+    },
+    {
+      "id": "src-kong-garfield",
+      "source_type": "scholarship",
+      "title": "The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā",
+      "creator_or_translator": "Jay L. Garfield (translation and commentary)",
+      "publication_details": "Oxford University Press, 1995",
+      "locator": "Chapter 24 commentary; introduction",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "Madhyamaka account of emptiness and the two truths"
+      ],
+      "supports_zh": [
+        "中观对空与二谛的说明"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-kong-williams",
+      "source_type": "scholarship",
+      "title": "Mahāyāna Buddhism: The Doctrinal Foundations",
+      "creator_or_translator": "Paul Williams",
+      "publication_details": "Routledge, 2nd edition, 2009",
+      "locator": "Chapters on the perfection of wisdom and Madhyamaka",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "historical development of emptiness",
+        "school distinctions"
+      ],
+      "supports_zh": [
+        "空的历史发展",
+        "部派区分"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-kong-siderits",
+      "source_type": "scholarship",
+      "title": "Buddhism as Philosophy: An Introduction",
+      "creator_or_translator": "Mark Siderits",
+      "publication_details": "Ashgate, 2007",
+      "locator": "Chapters on emptiness and the two truths",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "philosophical reconstruction of Madhyamaka arguments"
+      ],
+      "supports_zh": [
+        "中观论证的哲学重构"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-kong-1",
+      "claim": "In Madhyamaka, emptiness is the absence of svabhāva, not the absence of phenomena: dependently arisen things are conventionally real while lacking independent essence.",
+      "claim_zh": "在中观中，空是自性的缺席，而非现象的缺席：依缘而起的事物在世俗谛上成立，却没有独立本质。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-kong-mmk",
+        "src-kong-heart"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-kong-2",
+      "claim": "Garfield reconstructs Nāgārjuna's argument as showing that emptiness and dependent origination are coextensive, and that the two truths are not two separate worlds but two ways of understanding the same dependently arisen reality.",
+      "claim_zh": "加菲尔德把龙树的论证重构为：空与缘起同延，二谛并非两个分离的世界，而是理解同一缘起实况的两种方式。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Jay L. Garfield, on Nāgārjuna",
+      "author_or_school_zh": "杰伊·加菲尔德，释龙树",
+      "source_reference_ids": [
+        "src-kong-garfield",
+        "src-kong-mmk"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Readings that treat the two truths as distinct ontological levels.",
+        "Soteriological readings that treat emptiness as a therapeutic upāya rather than a doctrine."
+      ],
+      "alternatives_zh": [
+        "把二谛视为不同本体论层次的读法。",
+        "把空视为治疗性方便（upāya）、而非教义的救度论读法。"
+      ]
+    },
+    {
+      "id": "interp-kong-3",
+      "claim": "Williams and Siderits stress that 'emptiness' has been interpreted through competing Madhyamaka, Yogācāra and East Asian frameworks, so any single English gloss conceals substantial doctrinal disagreement.",
+      "claim_zh": "威廉斯与西德里茨强调，空在中观、唯识与东亚佛教中有互相竞争的解释；任何单一的英文译名都会掩盖实质性的教义分歧。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Paul Williams; Mark Siderits",
+      "author_or_school_zh": "保罗·威廉姆斯；马克·西德里茨",
+      "source_reference_ids": [
+        "src-kong-williams",
+        "src-kong-siderits"
+      ],
+      "status": "well_supported"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-kong-nihilism",
+      "compared_concept": "Western nihilism (the denial of meaning, value or existence)",
+      "compared_concept_zh": "西方虚无主义（否认意义、价值或存在）",
+      "comparison_question": "Is emptiness a form of nihilism?",
+      "comparison_question_zh": "空是一种虚无主义吗？",
+      "similarities": [
+        "Both reject the idea of a permanent, independent ground for things.",
+        "Both have been accused of destroying morality and meaning."
+      ],
+      "similarities_zh": [
+        "两者都拒斥事物具有恒常、独立根基的观念。",
+        "两者都曾被指控摧毁道德与意义。"
+      ],
+      "differences": [
+        "Emptiness is advanced within a soteriological project: recognising it is meant to free beings from suffering, not to deny value.",
+        "Madhyamaka affirms conventional truth, including causation, ethics and the path; nihilism typically denies or destabilises precisely these.",
+        "The doctrine is articulated through arguments about svabhāva, not through a thesis that 'nothing exists'."
+      ],
+      "differences_zh": [
+        "空是在救度论方案中提出的：认识空是为了让众生离苦，而不是否认价值。",
+        "中观肯定世俗谛，包括因果、伦理与修道；虚无主义通常恰恰否认或动摇这些。",
+        "该教说通过关于自性的论证展开，而不是通过「一切不存在」的命题。"
+      ],
+      "limits_of_analogy": [
+        "Equating emptiness with nihilism is a classic misreading that Buddhist texts explicitly reject.",
+        "Western nihilism is not one position; comparison must specify Nietzschean, existentialist or metaphysical nihilism.",
+        "Emptiness is not a doctrine of 'everything is illusion'; conventional reality is not abolished."
+      ],
+      "limits_of_analogy_zh": [
+        "把空等同于虚无主义是佛教文本明确拒斥的经典误读。",
+        "西方虚无主义并非单一立场；比较必须说明是尼采式、存在主义式还是形上学式虚无主义。",
+        "空不是「一切皆幻」的教说；世俗实在并未被取消。"
+      ],
+      "source_reference_ids": [
+        "src-kong-heart",
+        "src-kong-garfield",
+        "src-kong-williams"
+      ],
+      "status": "under_review"
+    },
+    {
+      "id": "comp-kong-wu",
+      "compared_concept": "Daoist wu (無, non-being/absence)",
+      "compared_concept_zh": "道家的无（無，非存在/缺席）",
+      "comparison_question": "Are Buddhist emptiness and Daoist non-being the same idea?",
+      "comparison_question_zh": "佛教的空与道家的无是同一观念吗？",
+      "similarities": [
+        "Both resist reifying being and use absence as a philosophical operator.",
+        "Chinese Buddhists sometimes used Daoist vocabulary to render Indian ideas (geyi)."
+      ],
+      "similarities_zh": [
+        "两者都抗拒把存在实体化，并把「无/缺席」用作哲学操作词。",
+        "中国佛教徒有时借道家词汇转译印度观念（格义）。"
+      ],
+      "differences": [
+        "Buddhist emptiness is the absence of svabhāva in dependently arisen phenomena; Daoist wu is often discussed as a generative absence or a phase in the interplay of you and wu.",
+        "Madhyamaka has a developed logic of the two truths and a soteriological framework of liberation; the Laozi's wu is embedded in a cosmology of generation and governance.",
+        "The similarity in vocabulary is partly an artefact of translation history, not evidence of doctrinal identity."
+      ],
+      "differences_zh": [
+        "佛教的空是缘起现象中自性的缺席；道家的无常被讨论为生成性的缺席，或有与无互动中的一个环节。",
+        "中观有二谛的成熟逻辑与解脱论框架；《老子》的无嵌在生成与治国的宇宙论中。",
+        "词汇上的相似部分是中译史的产物，而不是教义同一的证据。"
+      ],
+      "limits_of_analogy": [
+        "Geyi ('matching concepts') was a translation strategy, not proof that the doctrines coincide.",
+        "Treating emptiness as a Chinese version of Daoist non-being erases the Indian Buddhist argumentative context."
+      ],
+      "limits_of_analogy_zh": [
+        "格义（「匹配概念」）是一种翻译策略，不能证明教义重合。",
+        "把空视为道家之无的中国版本，会抹去印度佛教的论证语境。"
+      ],
+      "source_reference_ids": [
+        "src-kong-mmk",
+        "src-kong-williams",
+        "src-kong-siderits"
+      ],
+      "status": "under_review",
+      "target_concept_id": "concept-you-wu"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-yuanqi",
+      "label": "缘起 dependent origination",
+      "note_zh": "缘起与空在龙树那里是同一实况的两种描述。",
+      "note_en": "For Nāgārjuna, dependent origination and emptiness describe the same situation."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-wuwo",
+      "label": "无我 non-self",
+      "note_zh": "空是更普遍的分析；无我把它应用于人格与五蕴。",
+      "note_en": "Emptiness is the more general analysis; non-self applies it to persons and the aggregates."
+    },
+    {
+      "type": "not_equivalent_to",
+      "target_concept_id": "concept-you-wu",
+      "label": "有无 you/wu (Daoist)",
+      "note_zh": "佛教的空与道家的无共享部分词汇，但论证脉络与解脱论框架不同。",
+      "note_en": "Buddhist emptiness and Daoist wu share vocabulary but differ in argumentative and soteriological context."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "空是不是什么都没有？",
+      "en": "Does emptiness mean that nothing exists?"
+    },
+    {
+      "zh": "如果一切皆空，道德还成立吗？",
+      "en": "If everything is empty, can ethics still hold?"
+    },
+    {
+      "zh": "佛教的空和道家的无有什么区别？",
+      "en": "How does Buddhist emptiness differ from Daoist non-being?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical Chinese passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "汉文古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The two-truths debate is condensed and needs specialist review.",
+      "Diacritics and Sanskrit reconstructions should be verified by a Buddhist studies scholar.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "二谛之争被压缩处理，需专家审校。",
+      "变音符号与梵语构拟应由佛教学者核实。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

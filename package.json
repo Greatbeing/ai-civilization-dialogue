@@ -1,0 +1,32 @@
+{
+  "name": "east-west-commons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "东西会客厅 — an open, source-grounded commons for cross-civilizational understanding.",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "content"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @ewc/web",
+    "build": "npm run build --workspace @ewc/web",
+    "start": "npm run start --workspace @ewc/web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate": "vitest run tests/content",
+    "typecheck": "tsc -p apps/web/tsconfig.json --noEmit",
+    "fonts:check": "node scripts/check-fonts.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

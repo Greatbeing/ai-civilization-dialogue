@@ -1,0 +1,318 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-dao",
+  "labels": {
+    "zh": "道",
+    "en": "The Way",
+    "original_script": "道",
+    "transliteration": "dào",
+    "aliases": [
+      "the Way",
+      "dao",
+      "way-making",
+      "path"
+    ]
+  },
+  "tradition": {
+    "id": "daoist",
+    "name": "道家 / Daoist",
+    "school_or_lineage": "Laozi/DDJ textual tradition; also central to Confucian and later Chinese thought with different meanings",
+    "historical_scope": "Warring States period (c. 4th century BCE) onward; the received Wang Bi text and the earlier Guodian bamboo slips differ",
+    "geographical_scope": "China; later East Asia"
+  },
+  "definition": {
+    "short_zh": "「道」本义为道路，引申为方法、言说与万物的运行方式。在《老子》中，它既指不可被固定言说的根源与过程，也指人应当依循的生活方式。",
+    "short_en": "Dao begins as 'road' and extends to method, discourse and the way things run. In the Laozi it names both the source and process that cannot be fixed in words, and the manner of living that follows it.",
+    "expanded_zh": "「道」在先秦是一个高度多义的词：道路、引导、言说、方法、政治原则。儒家以「道」指先王之道与人伦的正路；《老子》则把道推到一个更根本的位置：「道可道，非常道」——可以被言说、被固定的道，就不是恒常之道。道「生」万物却不居功，先于天地而存在，又遍在于万物之中。\n\n这种表述带来一个解释难题：道究竟是宇宙论意义上的根源、一种自然过程，还是修身的隐喻？汉代的宇宙论化读法、王弼的「以无为本」、以及现代学者强调的「过程」与「生成」读法，给出了不同答案。可以确定的是，《老子》并不把道当作一个人格神；它也不提供一套可从定义出发推导的形而上学体系。道的意义在文本中通过悖论、隐喻与实践指示逐步显现。",
+    "expanded_en": "Dao is a heavily overdetermined term in early China: road, guide, discourse, method, political principle. Confucians use it for the way of the former kings and the right path of human relations; the Laozi pushes it toward something more fundamental: 'the dao that can be dao-ed is not the constant dao'. The dao generates the ten thousand things without claiming credit, precedes heaven and earth, and is present throughout them.\n\nThis formulation creates an interpretive problem: is dao a cosmological source, a natural process, or a metaphor for cultivation? Han-dynasty cosmologies, Wang Bi's 'non-being as root', and modern process-oriented readings give different answers. What is clear is that the Laozi does not treat dao as a personal god, and does not offer a metaphysical system deducible from a definition. Its meaning emerges through paradox, metaphor and practical instruction.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Dao is not a proper name for a deity; the Laozi explicitly resists fixing it by naming.",
+    "The term is shared with Confucianism and later Chinese thought, where it carries different senses; context is essential.",
+    "The received text (Wang Bi) and the Guodian bamboo slips differ in chapter division and wording; textual history matters for interpretation."
+  ],
+  "scope_notes_zh": [
+    "道不是神祇的专名；《老子》明确抗拒以命名固定它。",
+    "该词也为儒家与后世中国思想共用，含义随语境而变；语境至关重要。",
+    "通行本（王弼本）与郭店楚简在分章与文字上不同；文本流传史影响解释。"
+  ],
+  "passages": [
+    {
+      "id": "passage-dao-1",
+      "locator": "Daodejing 1",
+      "text_zh": "道可道，非常道。名可名，非常名。",
+      "translation_en": "The way that can be told is not the constant way; the name that can be named is not the constant name.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The first dao is a noun ('way'), the second is a verb ('to tell/guide'). The line is a warning about fixing reality in language, not a claim that nothing can be said.",
+      "translation_note_zh": "第一个「道」是名词（道路、方式），第二个「道」是动词（言说、引导）。此句警示以语言固定实在的危险，并非主张一切都不可言说。",
+      "source_reference_id": "src-dao-ddjing"
+    },
+    {
+      "id": "passage-dao-25",
+      "locator": "Daodejing 25",
+      "text_zh": "有物混成，先天地生。寂兮寥兮，獨立而不改，周行而不殆，可以為天下母。吾不知其名，字之曰道，強為之名曰大。……人法地，地法天，天法道，道法自然。",
+      "translation_en": "There is something formed in chaos, born before heaven and earth. Silent and vast, it stands alone and does not change, moves everywhere without peril, and may be the mother of the world. I do not know its name; I style it 'dao', and forcibly name it 'great'. ... Humans model themselves on earth, earth on heaven, heaven on dao, and dao on self-so.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The final phrase, dao fa ziran, is often mistranslated as 'dao follows nature'. Ziran means 'self-so', the spontaneous arising of things, not the natural world as an object.",
+      "translation_note_zh": "末句「道法自然」常被误译为「道遵循大自然」。自然意为「自如此」，即事物自发地如此，而不是作为对象的自然界。",
+      "source_reference_id": "src-dao-ddjing"
+    },
+    {
+      "id": "passage-dao-42",
+      "locator": "Daodejing 42",
+      "text_zh": "道生一，一生二，二生三，三生萬物。萬物負陰而抱陽，沖氣以為和。",
+      "translation_en": "Dao generates one; one generates two; two generates three; three generates the ten thousand things. The ten thousand things carry yin on their backs and embrace yang, and through the blending of qi they attain harmony.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The numerical sequence has been read cosmologically, genealogically and metaphorically. The text does not specify what the one, two and three are.",
+      "translation_note_zh": "这一数字序列曾被作宇宙论、谱系式与隐喻式解读。文本并未说明一、二、三各指什么。",
+      "source_reference_id": "src-dao-ddjing"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-dao-ddjing",
+      "source_type": "primary_text",
+      "title": "Daodejing (Laozi), Chinese text",
+      "creator_or_translator": "Traditional attribution to Laozi; received Wang Bi edition",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "chapters 1; 25; 42",
+      "url": "https://ctext.org/dao-de-jing",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-dao-ivanhoe",
+      "source_type": "scholarship",
+      "title": "The Daodejing of Laozi",
+      "creator_or_translator": "Philip J. Ivanhoe (translator and commentator)",
+      "publication_details": "Hackett Publishing, 2002",
+      "locator": "Introduction and notes on chapters 1 and 25",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "reading of dao as a way of life and a generative source",
+        "philosophical introduction"
+      ],
+      "supports_zh": [
+        "把道读作生活方式与生成之源",
+        "哲学导论"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-dao-graham",
+      "source_type": "scholarship",
+      "title": "Disputers of the Tao: Philosophical Argument in Ancient China",
+      "creator_or_translator": "A. C. Graham",
+      "publication_details": "Open Court, 1989",
+      "locator": "Chapters on Laozi and the Daoist critique of Confucianism",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "historical context of the term dao",
+        "relation between Confucian and Daoist uses"
+      ],
+      "supports_zh": [
+        "道一词的历史语境",
+        "儒家与道家用法之间的关系"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-dao-hall-ames",
+      "source_type": "scholarship",
+      "title": "The Daodejing: A Philosophical Translation",
+      "creator_or_translator": "Roger T. Ames and David L. Hall",
+      "publication_details": "Ballantine Books, 2003",
+      "locator": "Introduction; commentary on chapter 25",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "processual reading of dao",
+        "interpretation of ziran"
+      ],
+      "supports_zh": [
+        "把道读作过程",
+        "自然的解释"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-dao-1",
+      "claim": "The Laozi uses dao in at least two irreducible registers: a cosmological/genetic source of things, and a normative way of acting and living that follows that source.",
+      "claim_zh": "《老子》至少在两个不可相互还原的层次上使用「道」：作为万物生成论意义上的根源，以及作为依循此根源的行动与生活方式。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-dao-ddjing"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-dao-2",
+      "claim": "Ivanhoe reads the Laozi's dao primarily as a way of life grounded in a naturalistic cosmology, emphasising how the text's claims about the origin of things inform its ethical and political recommendations.",
+      "claim_zh": "艾文贺把《老子》的道主要读作一种植根于自然主义宇宙论的生活方式，强调文本关于万物起源的主张如何支撑其伦理与政治建议。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Philip J. Ivanhoe",
+      "author_or_school_zh": "艾文贺",
+      "source_reference_ids": [
+        "src-dao-ivanhoe",
+        "src-dao-ddjing"
+      ],
+      "alternatives": [
+        "Mystical readings that treat dao as an ineffable unity beyond conceptual description.",
+        "Political readings that take the text as primarily advice about rulership.",
+        "Process readings that identify dao with the ongoing generation of the world rather than a source behind it."
+      ],
+      "alternatives_zh": [
+        "把道视为不可言说的统一、超出概念描述的神秘主义读法。",
+        "把文本主要读作治国建议的政治读法。",
+        "把道等同于世界持续生成、而非生成背后之源的过程读法。"
+      ],
+      "status": "debated"
+    },
+    {
+      "id": "interp-dao-3",
+      "claim": "Ames and Hall translate dao as 'way-making', stressing that dao is a process or activity rather than a static principle or entity.",
+      "claim_zh": "安乐哲与郝大维把道译为 way-making，强调道是过程与活动，而非静态原则或实体。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Roger T. Ames and David L. Hall",
+      "author_or_school_zh": "安乐哲、郝大维",
+      "source_reference_ids": [
+        "src-dao-hall-ames",
+        "src-dao-graham"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Readings that treat dao as a metaphysical principle (e.g., Wang Bi's 'non-being').",
+        "Readings that keep dao as a noun while acknowledging its verbal roots."
+      ],
+      "alternatives_zh": [
+        "把道视为形上学原则（如王弼的「无」）的读法。",
+        "保留道为名词、同时承认其动词词根的读法。"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-dao-logos",
+      "compared_concept": "Greek logos",
+      "compared_concept_zh": "希腊 logos",
+      "comparison_question": "Is dao the Chinese logos?",
+      "comparison_question_zh": "道是中国的 logos 吗？",
+      "similarities": [
+        "Both can mean 'word', 'account' and 'reason', and both are used to name an ordering principle.",
+        "Both have been used to articulate the relation between language, reality and human conduct."
+      ],
+      "similarities_zh": [
+        "两者都可指「词」「说明」与「理」，也都用来命名某种秩序原则。",
+        "两者都被用来表述语言、实在与人的行为之间的关系。"
+      ],
+      "differences": [
+        "Logos in Greek philosophy is strongly associated with rationality, argument and intelligible structure; dao's primary sense is a path or course, and its relation to reason is contested.",
+        "Dao is not typically identified with a cosmic reason or a divine ordering mind; the Laozi resists naming it.",
+        "The historical traditions are unrelated; no influence runs from one to the other."
+      ],
+      "differences_zh": [
+        "希腊哲学中的 logos 与理性、论证及可理解结构紧密相关；道的本义是道路或行程，其与理性的关系仍有争议。",
+        "道通常不被等同于宇宙理性或神圣的秩序心智；《老子》抗拒为它命名。",
+        "两个历史传统并无关联；不存在从一个影响到另一个的传播。"
+      ],
+      "limits_of_analogy": [
+        "Equating dao with logos turns a comparative heuristic into a metaphysical claim.",
+        "The English word 'way' also carries senses (method, manner) that obscure the term's normative and cosmological dimensions."
+      ],
+      "limits_of_analogy_zh": [
+        "把道等同于 logos，会把比较性的启发变成形上学断言。",
+        "英文 way 也带有方法、方式等含义，会遮蔽该词的规范性与宇宙论维度。"
+      ],
+      "source_reference_ids": [
+        "src-dao-ddjing",
+        "src-dao-graham",
+        "src-dao-hall-ames"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-wuwei",
+      "label": "无为 noncoercive action",
+      "note_zh": "依道而行，表现为不强行造作（无为）。",
+      "note_en": "To follow dao is to act without forcing (wuwei)."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-ziran",
+      "label": "自然 self-so",
+      "note_zh": "「道法自然」：道以万物之自发性为法。",
+      "note_en": "Dao models itself on self-so: the spontaneous arising of things."
+    },
+    {
+      "type": "translated_as",
+      "label": "the Way / way-making / course",
+      "note_zh": "不同译法侧重点不同：the Way 偏规范，way-making 偏过程，course 兼顾路径与运行。",
+      "note_en": "Translations differ in emphasis: 'the Way' is normative, 'way-making' processual, 'course' paths and runs."
+    },
+    {
+      "type": "contrasts_with",
+      "label": "Confucian dao (the way of the former kings)",
+      "note_zh": "儒家之道以人伦与礼为核心，道家之道更强调整体生成与不强行。",
+      "note_en": "The Confucian dao centres on human relations and ritual; the Daoist dao emphasises generative process and non-coercion."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "道到底是一个东西，还是一种过程？",
+      "en": "Is dao a thing, or a process?"
+    },
+    {
+      "zh": "为什么说「道可道，非常道」？",
+      "en": "Why does the text say that the dao that can be told is not the constant dao?"
+    },
+    {
+      "zh": "道家的道和儒家的道有什么不同？",
+      "en": "How does the Daoist dao differ from the Confucian dao?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "Textual history (Guodian vs Wang Bi) is mentioned but not fully treated.",
+      "The comparative reading of logos is provisional and needs classicist review.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "文本流传史（郭店本与王弼本）仅被提及，未充分处理。",
+      "与 logos 的比较阅读是暂定的，需古典学审校。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

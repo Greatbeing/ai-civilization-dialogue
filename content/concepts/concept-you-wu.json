@@ -1,0 +1,301 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-you-wu",
+  "labels": {
+    "zh": "有 / 无",
+    "en": "Being and non-being",
+    "original_script": "有無",
+    "transliteration": "yǒu / wú",
+    "aliases": [
+      "you and wu",
+      "wu",
+      "有无",
+      "presence and absence",
+      "being and nothing"
+    ]
+  },
+  "tradition": {
+    "id": "daoist",
+    "name": "道家 / Daoist",
+    "school_or_lineage": "Laozi tradition; later Wang Bi and neo-Daoist metaphysics",
+    "historical_scope": "Warring States period onward; the pair becomes a technical topic in Wei-Jin xuanxue (c. 3rd century CE)",
+    "geographical_scope": "China; later East Asia"
+  },
+  "definition": {
+    "short_zh": "「有」与「无」在《老子》中不是两个互相排斥的宇宙实体，而是相互生成、相互成就的环节：器物因有形的部分而成形，因空出的部分而有用。",
+    "short_en": "You (being, presence) and wu (non-being, absence) are not two mutually exclusive cosmic substances in the Laozi; they generate and complete one another. A vessel takes shape through its material, but its use depends on the emptiness it holds.",
+    "expanded_zh": "《老子》第十一章以车轮、陶器与房屋说明「无」之用：三十根辐条汇集于一个毂，正因为毂中有空，车才有用；陶器正因为中空，才能盛物；房屋正因为门窗与内部的空间，才可居住。这里的「无」不是虚无，而是功能性、结构性的空。\n\n第二章说「有无相生」，第四十章说「天下万物生于有，有生于无」，把这一对照提升到生成论的层次。王弼以「以无为本」解释万物之根据，使「无」成为魏晋玄学的核心范畴。但《老子》本身是否主张一个超越的「无」作为本体，仍有争议。重要的是不要把「有／无」直接等同于巴门尼德的「存在／非存在」，也不要把它等同于佛教的「空」。",
+    "expanded_en": "Chapter 11 of the Laozi illustrates the use of wu through a wheel, a pot and a house: thirty spokes meet at a hub, and it is precisely the hollow that makes the cart useful; the pot is useful because it is hollow; the house is habitable because of its doors, windows and interior space. Wu here is not nothingness but functional, structural absence.\n\nChapter 2 says that you and wu generate one another; chapter 40 says that the ten thousand things are born from you, and you is born from wu, raising the contrast to a cosmological level. Wang Bi explains the ground of things as wu ('taking non-being as root'), making wu a central category of Wei-Jin xuanxue. Whether the Laozi itself posits a transcendent wu as substance remains disputed. It is important not to equate you/wu with the Parmenidean being/non-being pair, nor with Buddhist emptiness.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Wu is not nothingness in the sense of sheer absence of reality; it is often functional or generative absence.",
+    "You and wu are relational categories, not two separate worlds.",
+    "Daoist you/wu and Buddhist emptiness share vocabulary but belong to different argumentative traditions; do not conflate them."
+  ],
+  "scope_notes_zh": [
+    "「无」不是实在全然缺席意义上的虚无；它常是功能性的或生成性的缺席。",
+    "有与无是关系性的范畴，不是两个彼此隔绝的世界。",
+    "道家的有/无与佛教的空共享词汇，却属于不同的论证传统；不可混同。"
+  ],
+  "passages": [
+    {
+      "id": "passage-youwu-11",
+      "locator": "Daodejing 11",
+      "text_zh": "三十輻共一轂，當其無，有車之用。埏埴以為器，當其無，有器之用。鑿戶牖以為室，當其無，有室之用。故有之以為利，無之以為用。",
+      "translation_en": "Thirty spokes share one hub; it is because of the empty space that the cart has its use. Clay is shaped into a vessel; it is because of the empty space that the vessel has its use. Doors and windows are cut to make a room; it is because of the empty space that the room has its use. Thus being provides the benefit, and non-being provides the use.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The final pair is often paraphrased as 'the material gives advantage, the empty gives function'. Wu is not opposed to you but works through it.",
+      "translation_note_zh": "末对常被意译为「有之以为利，无之以为用」。无并非与有对立，而是通过有起作用。",
+      "source_reference_id": "src-youwu-ddjing"
+    },
+    {
+      "id": "passage-youwu-2",
+      "locator": "Daodejing 2",
+      "text_zh": "有無相生，難易相成，長短相形，高下相傾，音聲相和，前後相隨。",
+      "translation_en": "Being and non-being generate each other; difficult and easy complete each other; long and short take shape from each other; high and low lean toward each other; sounds harmonise with one another; before and after follow each other.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The passage describes reciprocal determination, not a logical contradiction. Values and categories arise together.",
+      "translation_note_zh": "此段描述相互决定，而不是逻辑矛盾。价值与范畴一同生起。",
+      "source_reference_id": "src-youwu-ddjing"
+    },
+    {
+      "id": "passage-youwu-40",
+      "locator": "Daodejing 40",
+      "text_zh": "反者道之動；弱者道之用。天下萬物生於有，有生於無。",
+      "translation_en": "Reversal is the movement of dao; weakness is the function of dao. The ten thousand things under heaven are born from being; being is born from non-being.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "This is the most metaphysically suggestive of the you/wu passages. It has been read cosmogonically, logically and as practical advice about reversal and humility.",
+      "translation_note_zh": "这是有/无诸章中最具形上学意味的一段。它曾被作宇宙生成论、逻辑学与实践性的「反转与谦卑」建议来读。",
+      "source_reference_id": "src-youwu-ddjing"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-youwu-ddjing",
+      "source_type": "primary_text",
+      "title": "Daodejing (Laozi), Chinese text",
+      "creator_or_translator": "Traditional attribution to Laozi; received Wang Bi edition",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "chapters 2; 11; 40",
+      "url": "https://ctext.org/dao-de-jing",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-youwu-graham",
+      "source_type": "scholarship",
+      "title": "Disputers of the Tao: Philosophical Argument in Ancient China",
+      "creator_or_translator": "A. C. Graham",
+      "publication_details": "Open Court, 1989",
+      "locator": "Chapters on Daoist thought",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "interpretation of you/wu in the Laozi",
+        "historical context"
+      ],
+      "supports_zh": [
+        "《老子》中有/无的解释",
+        "历史语境"
+      ]
+    },
+    {
+      "id": "src-youwu-hall-ames",
+      "source_type": "scholarship",
+      "title": "The Daodejing: A Philosophical Translation",
+      "creator_or_translator": "Roger T. Ames and David L. Hall",
+      "publication_details": "Ballantine Books, 2003",
+      "locator": "Introduction; commentary on chapters 2, 11 and 40",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "relational and processual reading of you/wu"
+      ],
+      "supports_zh": [
+        "对有/无的关系性与过程性读法"
+      ]
+    },
+    {
+      "id": "src-youwu-zurcher",
+      "source_type": "scholarship",
+      "title": "The Buddhist Conquest of China: The Spread and Adaptation of Buddhism in Early Medieval China",
+      "creator_or_translator": "Erik Zürcher",
+      "publication_details": "Brill, 1959; later reprints",
+      "locator": "Chapters on geyi ('matching concepts')",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "use of Daoist vocabulary (including wu) to translate Buddhist ideas",
+        "translation history cautions"
+      ],
+      "supports_zh": [
+        "借道家词汇（包括无）转译佛教观念",
+        "翻译史警示"
+      ]
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-youwu-1",
+      "claim": "Chapter 11 treats wu functionally: emptiness is what makes a thing useful, so you and wu are complementary aspects of a single artefact or situation.",
+      "claim_zh": "第十一章从功能角度处理「无」：空处使器物可用，因此「有」与「无」是同一器物或情境的互补面向。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-youwu-ddjing"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-youwu-2",
+      "claim": "Ames and Hall argue that you and wu should be read as phases in a process of emergence rather than as substances or logical contradictories.",
+      "claim_zh": "安乐哲与郝大维主张把「有」「无」读作生成过程中的相位，而非实体或逻辑矛盾项。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Roger T. Ames and David L. Hall",
+      "author_or_school_zh": "安乐哲、郝大维",
+      "source_reference_ids": [
+        "src-youwu-hall-ames",
+        "src-youwu-graham"
+      ],
+      "alternatives": [
+        "Wang Bi's reading of wu as the ontological root of all things.",
+        "Readings that treat the pair as a cosmological genealogy of the world."
+      ],
+      "alternatives_zh": [
+        "王弼以无为万物本体之根的读法。",
+        "把该对子视为世界宇宙生成谱系的读法。"
+      ],
+      "status": "debated"
+    },
+    {
+      "id": "interp-youwu-3",
+      "claim": "Confusing Daoist wu with Buddhist emptiness (or with Parmenidean non-being) is a translation error with doctrinal consequences; early Chinese Buddhists used Daoist terms as provisional equivalents (geyi), not because the doctrines were identical.",
+      "claim_zh": "把道家的「无」与佛教的「空」（或巴门尼德的非存在）混为一谈，是带有教义后果的翻译错误；早期中国佛教以道家语汇作格义，并不意味着两套教义相同。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk, drawing on Zürcher",
+      "author_or_school_zh": "项目编辑台，参考许理和",
+      "source_reference_ids": [
+        "src-youwu-zurcher",
+        "src-youwu-graham"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-youwu-parmenides",
+      "compared_concept": "Parmenidean being and non-being",
+      "compared_concept_zh": "巴门尼德的存在与非存在",
+      "comparison_question": "Are you and wu the same as being and nothingness?",
+      "comparison_question_zh": "有/无与 being/nothingness 是一回事吗？",
+      "similarities": [
+        "Both pairs structure thinking about what is and what is not.",
+        "Both have been used to articulate the ground or limits of reality."
+      ],
+      "similarities_zh": [
+        "两组对子都组织着关于「何者在」与「何者不在」的思考。",
+        "两者都被用来表述实在的根据或限度。"
+      ],
+      "differences": [
+        "Parmenides argues that non-being cannot be thought or spoken and that being is one, unchanging and intelligible; the Laozi treats wu as functionally and generatively intertwined with you.",
+        "The Daoist pair is embedded in a practical and political discourse about usefulness, reversal and noncoercive action; the Eleatic pair is embedded in an argument about the possibility of change and knowledge.",
+        "There is no historical connection between the two traditions."
+      ],
+      "differences_zh": [
+        "巴门尼德论证非存在不可思想、不可言说，存在则是一、不变且可理解的；《老子》把无视为与有在功能上、生成上交织的东西。",
+        "道家的对子嵌在关于有用性、反向运动与不强行的实践与政治话语中；埃利亚学派的对子则嵌在关于变化与知识可能性的论证中。",
+        "两个传统之间没有历史联系。"
+      ],
+      "limits_of_analogy": [
+        "Structuring a comparison around 'being and nothingness' can import a substance metaphysics alien to the Laozi.",
+        "Different Greek thinkers (Parmenides, Plato, Aristotle) treat non-being differently; the comparison must specify its terms.",
+        "The apparent similarity of vocabulary is an artefact of translation into English."
+      ],
+      "limits_of_analogy_zh": [
+        "以 being and nothingness 为框架组织比较，可能引入《老子》并不预设的实体形上学。",
+        "不同的希腊思想家（巴门尼德、柏拉图、亚里士多德）对非存在处理不同；比较必须明确其术语。",
+        "词汇上的表面相似，是译入英文的产物。"
+      ],
+      "source_reference_ids": [
+        "src-youwu-ddjing",
+        "src-youwu-graham",
+        "src-youwu-hall-ames"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-dao",
+      "label": "道 the Way",
+      "note_zh": "有无的相互生成，是道之运行的形态。",
+      "note_en": "The mutual generation of you and wu is a pattern of dao's operation."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-wuwei",
+      "label": "无为 noncoercive action",
+      "note_zh": "「无之以为用」为不强行、留出空间的政治智慧提供类比。",
+      "note_en": "The use of absence informs the political wisdom of not forcing and leaving space."
+    },
+    {
+      "type": "not_equivalent_to",
+      "target_concept_id": "concept-kong",
+      "label": "空 emptiness",
+      "note_zh": "词汇相近，但道家的无与佛教的空属于不同的论证与解脱论框架。",
+      "note_en": "Similar vocabulary, but Daoist wu and Buddhist emptiness belong to different argumentative and soteriological frameworks."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "「无」是不是虚无？",
+      "en": "Is wu the same as nothingness?"
+    },
+    {
+      "zh": "为什么空处反而使器物有用？",
+      "en": "Why does emptiness make a thing useful?"
+    },
+    {
+      "zh": "道家的无和佛教的空可以互换吗？",
+      "en": "Can Daoist wu and Buddhist emptiness be used interchangeably?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The Wang Bi and xuanxue material is summarised briefly and needs specialist review.",
+      "The Parmenides comparison is illustrative and requires classicist review.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "王弼与玄学材料仅作简要概述，需专家审校。",
+      "与巴门尼德的比较是示例性的，需古典学审校。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

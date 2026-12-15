@@ -1,0 +1,285 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-shu",
+  "labels": {
+    "zh": "恕",
+    "en": "Reciprocity",
+    "original_script": "恕",
+    "transliteration": "shù",
+    "aliases": [
+      "reciprocity",
+      "putting oneself in another's place",
+      "empathy as method"
+    ]
+  },
+  "tradition": {
+    "id": "confucian",
+    "name": "儒家 / Confucian",
+    "school_or_lineage": "Classical Ruist tradition",
+    "historical_scope": "Warring States period and later commentary; often paired with zhong 忠 as the 'one thread' of Confucius's way",
+    "geographical_scope": "Zhou China and later East Asia"
+  },
+  "definition": {
+    "short_zh": "恕是一种推己及人的实践方法：以自己的所愿与所恶为参照，理解并对待他人；其最著名的表述是「己所不欲，勿施于人」。",
+    "short_en": "Shu is the practice of extending oneself to others: using one's own wishes and aversions as a reference for understanding and treating others. Its most famous formulation is 'do not impose on others what you do not want for yourself'.",
+    "expanded_zh": "「恕」字从「如」从「心」，传统上解为「己所不欲，勿施於人」的推己之心。它不是一条孤立的道德规则，而是一种持续的想象与校准：我如何在不假定他人与我完全相同的前提下，理解他人在其处境中的感受？\n\n《论语》里，曾子把夫子之道概括为「忠恕而已矣」。「忠」指向尽己，「恕」指向推己；二者合起来构成一种关系性的伦理方法。恕的否定表述（勿施）比肯定表述（施予）更为谨慎，因为它承认我们可能误判他人真正需要什么。后世注家与比较哲学家常把它与「金律」相提并论，但恕的运作依赖于礼所规定的角色与分寸，也依赖于持续的自我修养，而不是一条可以机械套用的普遍公式。",
+    "expanded_en": "The graph for shu joins 'as/like' (如) with 'heart-mind' (心); tradition glosses it as the heart that measures others by itself, crystallised in 'do not impose on others what you do not want for yourself'. It is less a standalone rule than a continuous act of imagination and calibration: how do I understand another's experience in their situation without assuming they are exactly like me?\n\nIn the Analects, Zengzi summarises the Master's way as 'zhong and shu, nothing more'. Zhong is doing one's utmost for others; shu is extending oneself toward them. Together they form a relational ethical method. The negative formulation (do not impose) is more cautious than a positive one (give what you would want), because it acknowledges that we may misjudge what another actually needs. Later commentators and comparative philosophers often align shu with the Golden Rule, but shu operates through ritual-determined roles and proportion, and through sustained self-cultivation, rather than as a mechanically applied universal formula.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Shu is not a standalone universal principle in the Analects; it is paired with zhong and situated within ritual practice.",
+    "The negative formulation is not merely a weaker version of a positive Golden Rule; it expresses epistemic caution about knowing another's good.",
+    "Comparisons with the Golden Rule must specify which formulation (Leviticus, Matthew, Hillel, Kant, etc.) is at issue."
+  ],
+  "scope_notes_zh": [
+    "《论语》中恕不是独立的普遍原则；它与忠相配，并置于礼的实践之中。",
+    "否定式表述并非肯定式金规则的较弱版本；它表达的是对「是否知道他人之善」的认知审慎。",
+    "与金规则的比较必须说明究竟指哪一种表述（《利未记》、马太、希勒尔、康德等）。"
+  ],
+  "passages": [
+    {
+      "id": "passage-shu-15-24",
+      "locator": "Analects 15.24 (衛靈公)",
+      "text_zh": "子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」",
+      "translation_en": "Zigong asked: 'Is there a single saying that one could practise for a lifetime?' The Master said: 'It is perhaps shu: do not impose on others what you yourself do not want.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The Chinese does not say 'do to others as you would have them do to you'. It is a prohibition on imposition, and its scope is left to judgement.",
+      "translation_note_zh": "中文并未说「你希望别人怎样待你，就怎样待人」。它是对强加的禁止，其范围留待判断。",
+      "source_reference_id": "src-shu-analects"
+    },
+    {
+      "id": "passage-shu-12-2",
+      "locator": "Analects 12.2 (顏淵)",
+      "text_zh": "仲弓問仁。子曰：「出門如見大賓，使民如承大祭。己所不欲，勿施於人。在邦無怨，在家無怨。」",
+      "translation_en": "Zhonggong asked about ren. The Master said: 'Going out, behave as if receiving a great guest; employing the people, as if officiating at a great sacrifice. Do not impose on others what you yourself do not want. Then in the state you will have no resentment, and in the family you will have no resentment.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "Here shu is embedded in the conduct of office and family life, not presented as a freestanding axiom.",
+      "translation_note_zh": "此处恕嵌在政务与家庭生活的践行中，并未被呈现为独立公理。",
+      "source_reference_id": "src-shu-analects"
+    },
+    {
+      "id": "passage-shu-4-15",
+      "locator": "Analects 4.15 (里仁)",
+      "text_zh": "子曰：「參乎！吾道一以貫之。」曾子曰：「唯。」子出，門人問曰：「何謂也？」曾子曰：「夫子之道，忠恕而已矣。」",
+      "translation_en": "The Master said: 'Shen! My way is threaded on a single principle.' Zengzi said: 'Yes.' When the Master had left, the disciples asked: 'What did he mean?' Zengzi said: 'The Master's way is zhong and shu, nothing more.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "Zengzi's summary is an interpretation, not a quotation of Confucius. Whether it captures the whole 'way' is itself a commentarial question.",
+      "translation_note_zh": "曾子的概括是一种解释，不是孔子语录。它是否把握了全部「道」，本身就是一个注疏问题。",
+      "source_reference_id": "src-shu-analects"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-shu-analects",
+      "source_type": "primary_text",
+      "title": "Analects (Lunyu), Chinese text",
+      "creator_or_translator": "Confucius (traditional attribution); compiled by later disciples",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "4.15; 12.2; 15.24",
+      "url": "https://ctext.org/analects",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-shu-slingerland",
+      "source_type": "scholarship",
+      "title": "Confucius: Analects, with Selections from Traditional Commentaries",
+      "creator_or_translator": "Edward Slingerland",
+      "publication_details": "Hackett Publishing, 2003",
+      "locator": "Commentary on 4.15 and 15.24",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "commentarial treatment of zhong and shu",
+        "translation of the negative formulation"
+      ],
+      "supports_zh": [
+        "对忠与恕的注疏处理",
+        "否定式的翻译"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-shu-yearley",
+      "source_type": "scholarship",
+      "title": "Mencius and Aquinas: Theories of Virtue and Conceptions of Courage",
+      "creator_or_translator": "Lee H. Yearley",
+      "publication_details": "State University of New York Press, 1990",
+      "locator": "Comparative discussion of Confucian and Thomistic virtue",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "methodological cautions for comparing virtue traditions",
+        "analysis of extension and analogy"
+      ],
+      "supports_zh": [
+        "比较德性传统的方法论警示",
+        "对推恩与类比的分析"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-shu-1",
+      "claim": "Shu is presented as a method of extending concern rather than a single rule: it requires judgement about the other's situation, and it is paired with zhong (doing one's utmost).",
+      "claim_zh": "恕被呈现为一种推展关怀的方法，而非单条规则：它需要对他人处境的判断，并与「忠」（尽己）相配。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-shu-analects"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-shu-2",
+      "claim": "The negative formulation of shu is epistemically modest: because one cannot assume that one's own goods are another's goods, it prohibits imposition rather than prescribing a universal content.",
+      "claim_zh": "恕的否定表述具有认识论上的谦逊：人不能假定自己所好即他人所好，因此它禁止强加，而不规定普遍内容。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Project editorial desk, drawing on comparative virtue ethics",
+      "author_or_school_zh": "项目编辑台，参考比较德性伦理学",
+      "source_reference_ids": [
+        "src-shu-slingerland",
+        "src-shu-yearley"
+      ],
+      "alternatives": [
+        "Readings that treat the negative formulation as an incomplete version of a positive Golden Rule.",
+        "Readings that ground shu in a shared human nature, so that what one wants for oneself reliably indicates what others want."
+      ],
+      "alternatives_zh": [
+        "把否定式视为肯定式金规则之不完整版本的读法。",
+        "把恕奠基于共同人性、从而认为自己所欲可靠指示他人所愿的读法。"
+      ],
+      "status": "debated"
+    },
+    {
+      "id": "interp-shu-3",
+      "claim": "Comparing shu with the Golden Rule is illuminating only when the specific formulation is named; 'the Golden Rule' is an umbrella covering materially different principles.",
+      "claim_zh": "只有指明具体表述时，把恕与「金律」相比才有意义；「金律」是一个涵盖多种不同原则的伞状概念。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk",
+      "author_or_school_zh": "项目编辑台",
+      "source_reference_ids": [
+        "src-shu-yearley",
+        "src-shu-analects"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-shu-golden-rule",
+      "compared_concept": "The Golden Rule (Leviticus 19:18; Matthew 7:12; Hillel, Talmud Shabbat 31a)",
+      "compared_concept_zh": "金规则（《利未记》19:18；《马太福音》7:12；希勒尔，《沙巴特》31a）",
+      "comparison_question": "Is shu the Chinese Golden Rule?",
+      "comparison_question_zh": "恕是中国的金规则吗？",
+      "similarities": [
+        "Both use the agent's own experience as a reference point for how others should be treated.",
+        "Both have negative and positive formulations in their histories.",
+        "Both function as cross-cutting summaries of an ethic rather than as isolated commandments."
+      ],
+      "similarities_zh": [
+        "两者都以行动者自身的经验为参照，来决定如何对待他人。",
+        "两者在历史上都有否定式与肯定式表述。",
+        "两者都作为某种伦理的贯通性概括发挥作用，而不是孤立诫命。"
+      ],
+      "differences": [
+        "Shu is paired with zhong and embedded in ritual roles and graded relationships; Golden Rule formulations appear in legal, prophetic and rabbinic contexts with different authority structures.",
+        "Confucian extension starts from oneself and one's relations and moves outward; some Golden Rule formulations presuppose a more symmetrical, universal relation between speaker and other.",
+        "The negative Confucian formulation prohibits imposition; the Matthean positive formulation commands action. They are not logically equivalent."
+      ],
+      "differences_zh": [
+        "恕与忠相配，嵌在礼的角色与差等关系中；金规则的表述出现在律法、先知与拉比语境中，权威结构不同。",
+        "儒家的推恩从自身与关系出发向外推进；某些金规则表述预设说话者与他人之间更对称、普遍的关系。",
+        "儒家的否定式禁止强加；马太的肯定式命令行动。两者在逻辑上并不等价。"
+      ],
+      "limits_of_analogy": [
+        "There is no single 'Golden Rule'; comparing shu to an unspecified version produces a false equivalence.",
+        "The Confucian term's dependence on ritual and role makes a direct translation into a universal principle unsafe.",
+        "Similarity in formulation does not settle whether the underlying ethical theories agree."
+      ],
+      "limits_of_analogy_zh": [
+        "并不存在单一的「金规则」；把恕与未指明的版本比较，会产生错误等同。",
+        "儒家一词对礼与角色的依赖，使其不能被安全地直接译成普遍原则。",
+        "表述上的相似，不能解决底层伦理理论是否一致的问题。"
+      ],
+      "source_reference_ids": [
+        "src-shu-analects",
+        "src-shu-slingerland",
+        "src-shu-yearley"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target_concept_id": "concept-ren",
+      "label": "仁 humaneness",
+      "note_zh": "恕被视为通向仁的修养方法。",
+      "note_en": "Shu is presented as a cultivation method that leads toward ren."
+    },
+    {
+      "type": "paired_with",
+      "label": "忠 zhong (doing one's utmost)",
+      "note_zh": "曾子以「忠恕」概括夫子之道：忠是尽己，恕是推己。",
+      "note_en": "Zengzi summarises the way as zhong and shu: doing one's utmost, and extending oneself."
+    },
+    {
+      "type": "resembles_in_some_respects",
+      "label": "the Golden Rule",
+      "note_zh": "在「以己度人」的结构上相似，但恕的实践依赖礼与角色，且其否定表述更为谨慎。",
+      "note_en": "Structurally similar in using oneself as a measure, but shu depends on ritual and role, and its negative form is more cautious."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "「己所不欲，勿施于人」和「己所欲，施于人」有什么区别？",
+      "en": "How does 'do not impose what you do not want' differ from 'give others what you want'?"
+    },
+    {
+      "zh": "恕与金律是同一个原则吗？",
+      "en": "Is shu the same principle as the Golden Rule?"
+    },
+    {
+      "zh": "如果我不知道对方真正需要什么，恕还能指导行动吗？",
+      "en": "If I do not know what another truly needs, can shu still guide action?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Biblical and rabbinic formulations are named for comparison only and are not reproduced. Modern scholarship is summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。圣经与拉比表述仅为比较而提及，不予复制。现代研究仅作概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The comparison with the Golden Rule requires review by scholars of comparative religion and ethics.",
+      "The character analysis of shu is traditional, not a demonstrated etymology.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "与金规则的比较需比较宗教与伦理学者的审校。",
+      "对「恕」的字形分析属传统说法，并非已证成的字源。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

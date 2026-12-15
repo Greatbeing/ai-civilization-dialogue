@@ -1,0 +1,36 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@ewc/ai-core": [
+        "../../packages/ai-core/src/index.ts"
+      ],
+      "@ewc/content": [
+        "../../content/src/index.ts"
+      ],
+      "@ewc/content-schema": [
+        "../../packages/content-schema/src/index.ts"
+      ]
+    },
+    "baseUrl": "."
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "../../content/src/**/*.ts",
+    "../../packages/*/src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

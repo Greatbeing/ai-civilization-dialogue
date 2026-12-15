@@ -1,0 +1,134 @@
+{
+  "schema_version": "0.1",
+  "record_type": "learning_path",
+  "id": "path-daoist-noncoercion",
+  "title_zh": "不强行：道家的道、自然与无为",
+  "title_en": "Without forcing: dao, ziran and wuwei",
+  "subtitle_zh": "一条从宇宙论到行动方式的路径：为什么「无为」不是不作为。",
+  "subtitle_en": "A path from cosmology to conduct: why wuwei is not inaction.",
+  "tradition": {
+    "id": "daoist",
+    "name": "道家 / Daoist",
+    "school_or_lineage": "Laozi tradition",
+    "historical_scope": "Warring States period",
+    "geographical_scope": "China"
+  },
+  "audience_zh": "对道家思想有兴趣、希望区分流行误解与文本主张的读者。",
+  "audience_en": "Readers interested in Daoism who want to separate popular misconceptions from textual claims.",
+  "duration_minutes": 18,
+  "objectives_zh": [
+    "能解释「道可道，非常道」在说什么。",
+    "能说明「自然」为何不等于大自然。",
+    "能区分无为与不作为。",
+    "能指出把道家读成「躺平哲学」的困难。"
+  ],
+  "objectives_en": [
+    "Explain what 'the dao that can be told is not the constant dao' is doing.",
+    "Explain why ziran is not the natural world.",
+    "Distinguish wuwei from inaction.",
+    "Identify the problems with reading Daoism as a philosophy of passivity."
+  ],
+  "steps": [
+    {
+      "id": "step-dao",
+      "concept_id": "concept-dao",
+      "title_zh": "道：可说的与不可说的",
+      "title_en": "Dao: what can and cannot be said",
+      "prompt_zh": "《老子》开篇就说「道可道，非常道」。如果道不可被固定言说，文本为什么还要写五千言？",
+      "prompt_en": "The Laozi opens by saying the tellable dao is not the constant dao. If dao cannot be fixed in words, why write five thousand characters?"
+    },
+    {
+      "id": "step-ziran",
+      "concept_id": "concept-ziran",
+      "title_zh": "自然：自己如此",
+      "title_en": "Ziran: so of itself",
+      "prompt_zh": "「道法自然」常被译为「道遵循自然」。先检查一下：这里的「自然」是山川草木吗？",
+      "prompt_en": "'Dao models itself on ziran' is often rendered 'dao follows nature'. Check first: does ziran here mean mountains and rivers?"
+    },
+    {
+      "id": "step-wuwei",
+      "concept_id": "concept-wuwei",
+      "title_zh": "无为：不强行，而非不作为",
+      "title_en": "Wuwei: not forcing, not doing nothing",
+      "prompt_zh": "「道常无为而无不为」——如果无为等于什么都不做，后半句如何成立？",
+      "prompt_en": "'Dao constantly acts without acting, and nothing is left undone.' If wuwei meant doing nothing, how could the second half hold?"
+    }
+  ],
+  "before_question": {
+    "id": "q-daoist-before",
+    "prompt_zh": "「道法自然」中的「自然」最接近下列哪一项？",
+    "prompt_en": "In 'dao models itself on ziran', ziran is closest to which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "zh": "大自然、生态环境",
+        "en": "Nature as environment or wilderness"
+      },
+      {
+        "id": "b",
+        "zh": "自己如此、自发地如此",
+        "en": "Self-so, arising of itself"
+      },
+      {
+        "id": "c",
+        "zh": "自然科学的规律",
+        "en": "Laws discovered by natural science"
+      },
+      {
+        "id": "d",
+        "zh": "人的生物本能",
+        "en": "Human biological instinct"
+      }
+    ],
+    "answer_id": "b",
+    "explanation_zh": "先秦的「自然」是「自—然」：自己如此。把它读成现代意义的自然界，会把一个关于存在方式的概念误置为对象领域。",
+    "explanation_en": "Ziran is 'self-so': arising of itself. Reading it as the modern natural world turns a concept about a mode of being into a domain of objects."
+  },
+  "after_question": {
+    "id": "q-daoist-after",
+    "prompt_zh": "根据「道常无为而无不为」，「无为」最准确的理解是？",
+    "prompt_en": "Given 'dao constantly acts without acting, and nothing is left undone', wuwei is best understood as:",
+    "options": [
+      {
+        "id": "a",
+        "zh": "完全不采取任何行动。",
+        "en": "Taking no action at all."
+      },
+      {
+        "id": "b",
+        "zh": "不以强制、造作和勉强的方式行动。",
+        "en": "Acting without coercion, contrivance or forcing."
+      },
+      {
+        "id": "c",
+        "zh": "把一切交给命运。",
+        "en": "Leaving everything to fate."
+      },
+      {
+        "id": "d",
+        "zh": "拒绝承担任何责任。",
+        "en": "Refusing responsibility."
+      }
+    ],
+    "answer_id": "b",
+    "explanation_zh": "无为以「无不为」界定自身：它去除的是强加与造作，不是行动与责任。",
+    "explanation_en": "Wuwei defines itself by 'nothing left undone': what it removes is imposition and contrivance, not action or responsibility."
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The path focuses on the Laozi and does not represent the Zhuangzi or religious Daoism.",
+      "Comprehension questions are unvalidated pilot instruments."
+    ],
+    "limitations_zh": [
+      "本路径聚焦《老子》，不代表性《庄子》或道教。",
+      "理解题是未经验证的试点工具。"
+    ]
+  },
+  "version": "0.1"
+}

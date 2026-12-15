@@ -1,0 +1,108 @@
+[
+  {
+    "id": "contrib-seed-001",
+    "concept_id": "concept-li",
+    "type": "translation_note",
+    "title": "建议在「礼」的英文译名处说明 ritual propriety 的取舍",
+    "body": "记录把 li 译为 ritual propriety，但没有说明为何不用 ritual 或 rites。建议补充一句：propriety 强调「恰当性」，可避免把礼读成单纯仪节。",
+    "language": "zh",
+    "evidence": "本项目 concept-li 记录的 scope notes 与 Ames/Rosemont 的译名讨论；不涉及原文改动。",
+    "contributor": "匿名读者",
+    "status": "in_review",
+    "created_at": "2026-12-10T09:20:00Z",
+    "history": [
+      {
+        "at": "2026-12-10T09:20:00Z",
+        "actor": "匿名读者",
+        "action": "submitted",
+        "note_zh": "提交译名说明建议。"
+      },
+      {
+        "at": "2026-12-11T02:05:00Z",
+        "actor": "编辑台",
+        "action": "note",
+        "note_zh": "已确认建议与现有译注一致，等待译审确认后并入记录。"
+      }
+    ],
+    "seed": true
+  },
+  {
+    "id": "contrib-seed-002",
+    "concept_id": "concept-wuwei",
+    "type": "correction",
+    "title": "「无为」条目应更明确区分政治语境与个体修养",
+    "body": "当前释义同时谈到统治者与个体技艺，容易让读者以为两者是同一种主张。建议在 scope notes 中加入一句：无为在不同文本中分别指向治国、修身与技艺实践。",
+    "language": "zh",
+    "evidence": "《老子》37、57 章与《庄子·养生主》的语境差异；希望补充文本位置。",
+    "contributor": "研究型读者",
+    "status": "changes_requested",
+    "created_at": "2026-12-08T14:40:00Z",
+    "history": [
+      {
+        "at": "2026-12-08T14:40:00Z",
+        "actor": "研究型读者",
+        "action": "submitted"
+      },
+      {
+        "at": "2026-12-09T03:15:00Z",
+        "actor": "编辑台",
+        "action": "changes_requested",
+        "note_zh": "建议方向合理，但请补充具体章句与二手研究出处，以便审校时核对。",
+        "note_en": "The direction is reasonable. Please add specific chapter references and secondary scholarship for review."
+      }
+    ],
+    "seed": true
+  },
+  {
+    "id": "contrib-seed-003",
+    "concept_id": "concept-kong",
+    "type": "question",
+    "title": "「空」与道家的「无」为何不能互换？",
+    "body": "记录提到早期中国佛教以道家语汇「格义」，但结论说两者不同。能否更具体地说明：如果只在日常语言层面使用，两者会造成什么误解？",
+    "language": "zh",
+    "evidence": "希望得到基于 concept-kong 与 concept-you-wu 两条记录的回答。",
+    "contributor": "学习者",
+    "status": "accepted",
+    "created_at": "2026-12-05T11:00:00Z",
+    "history": [
+      {
+        "at": "2026-12-05T11:00:00Z",
+        "actor": "学习者",
+        "action": "submitted"
+      },
+      {
+        "at": "2026-12-06T08:30:00Z",
+        "actor": "编辑台",
+        "action": "approved",
+        "note_zh": "问题已纳入「思想桥」的候选问题集；回答仍需基于两条记录并显示双方来源。"
+      }
+    ],
+    "seed": true
+  },
+  {
+    "id": "contrib-seed-004",
+    "concept_id": "concept-junzi",
+    "type": "alternative_reading",
+    "title": "君子理想中的性别预设应进入正文而非仅列入局限",
+    "body": "性别与阶层预设目前只在 limitations 中出现。建议在 expanded 段落里直接指出：先秦语境中「修养主体」多为士人男性，读者不应把君子理想误认为普遍适用于所有人。",
+    "language": "zh",
+    "evidence": "概念记录自身的 scope notes 与女性主义儒学研究的相关讨论（待补充具体书目）。",
+    "contributor": "教育工作者",
+    "status": "in_review",
+    "created_at": "2026-12-12T07:10:00Z",
+    "history": [
+      {
+        "at": "2026-12-12T07:10:00Z",
+        "actor": "教育工作者",
+        "action": "submitted"
+      },
+      {
+        "at": "2026-12-13T01:45:00Z",
+        "actor": "编辑台",
+        "action": "note",
+        "note_zh": "同意该批评重要；需要补充可核对的参考书目后再修改正文。"
+      }
+    ],
+    "seed": true
+  }
+]

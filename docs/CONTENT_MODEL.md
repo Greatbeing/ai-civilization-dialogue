@@ -35,6 +35,22 @@ Question, annotation, correction or response with author, timestamp, language, r
 ### AI explanation
 Where practical, record model/provider and version; workflow version; source IDs and versions; generation time; language and audience level; uncertainty or abstention state; human review status; feedback and correction history. AI explanations are not primary sources.
 
+## Bilingual fields in the pilot schema
+
+Concept records keep English as the canonical research language and carry Chinese working translations alongside it:
+
+- `scope_notes_zh` aligns by index with `scope_notes`.
+- Each comparison may carry `compared_concept_zh`, `comparison_question_zh`, `similarities_zh`, `differences_zh` and `limits_of_analogy_zh`; arrays align by index with their English counterparts.
+- `target_concept_id` is optional. When present it must name a concept record in the corpus and must not name the owner record itself. It makes the comparandum clickable from `/compare/[id]`; when absent the dossier states that the comparandum has no standalone record and compares only the aspect invoked in the argument.
+- Comparisons are not stored separately. `/compare` is generated from the `comparisons` array of each concept record; the owner record, ordinal (`CMP—NN`), status and source ledger shown on a dossier all come from that record.
+- Interpretations may carry `claim_zh`, `author_or_school_zh` and `alternatives_zh` (aligned by index).
+- `rights.notes_zh` translates the rights note.
+- Each source reference may carry `supports_zh`, aligned by index with `supports`.
+- Passages may carry `translation_note_zh` alongside `translation_note_en`.
+- `editorial.limitations_zh` aligns by index with `editorial.limitations`.
+
+Rules: a Chinese field is a working translation of the English field, not an independent claim. If the English changes, update or remove the Chinese counterpart in the same pull request. Arrays must keep the same length and order, because the interface pairs them by index. A missing Chinese field falls back to English rather than being machine-translated at runtime.
+
 ## Provenance requirements
 Every public knowledge claim should connect to a primary text/reliable edition, peer-reviewed or authoritative scholarship, institutional/archival source, or clearly attributed and scoped practitioner testimony. A source must actually support the claim.
 

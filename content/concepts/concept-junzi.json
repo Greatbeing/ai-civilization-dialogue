@@ -1,0 +1,300 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-junzi",
+  "labels": {
+    "zh": "君子",
+    "en": "Exemplary person",
+    "original_script": "君子",
+    "transliteration": "jūnzǐ",
+    "aliases": [
+      "gentleman",
+      "noble person",
+      "exemplary person",
+      "superior person"
+    ]
+  },
+  "tradition": {
+    "id": "confucian",
+    "name": "儒家 / Confucian",
+    "school_or_lineage": "Classical Ruist tradition",
+    "historical_scope": "Western Zhou to Warring States; the term shifts from hereditary noble status to ethical achievement",
+    "geographical_scope": "Zhou China and later East Asia"
+  },
+  "definition": {
+    "short_zh": "君子原指封建贵族中的「君之子」，孔子及其后学把它转化为一种伦理理想：以仁义礼乐修养自身、在关系中承担责任的人。",
+    "short_en": "Junzi originally meant 'child of a lord', a hereditary noble; Confucius and his successors transformed it into an ethical ideal: a person cultivated through humaneness, ritual and learning, who bears responsibility in relationships.",
+    "expanded_zh": "在甲骨、金文与早期文献中，「君子」首先是一个身份词，指有位者、贵族子弟。春秋以降，社会流动与政治危机使「有位」与「有德」不再自然重合，孔子由此提出一个尖锐的问题：位高者未必配得其位，德与位应当一致。于是「君子」逐渐从血统身份转为可以通过学习与修养达成的品质。\n\n《论语》中的君子既不是完人，也不是天生的圣人。他有「三戒」「三畏」「九思」，会犯错，但「过则勿惮改」。他与小人的对照反复出现在义与利、和与同、求诸己与求诸人之间。需要注意的是，君子的理想带有明显的性别与阶层预设：先秦语境中的修养主体多为士人男性；同时，小人一词既可指道德上的反面，也曾指平民，翻译时必须区分。",
+    "expanded_en": "'Junzi' begins as a status term: in bronze inscriptions and early texts it designates a lord's son, a person of hereditary rank. By the Spring and Autumn period, social mobility and political crisis had prised status apart from virtue, and Confucius pressed the question: high rank does not guarantee fitness for it; virtue and position should coincide. Junzi therefore migrates from bloodline to an achievement available through learning and cultivation.\n\nThe junzi of the Analects is neither a flawless sage nor a born saint. The text lists things to guard against, to stand in awe of, to reflect upon; the junzi errs, but 'when he has erred, he does not fear to correct it'. His contrast with the petty person (xiaoren) recurs along axes of rightness versus profit, harmony versus mere agreement, and seeking in oneself versus seeking in others. The ideal also carries gendered and class assumptions: the presumed subject of cultivation in early China was typically a elite male; and xiaoren could denote moral smallness or commoner status. Translations must keep these layers visible.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Junzi is not a birthright in the Analects, although the word's earlier usage was hereditary.",
+    "The junzi is distinguished from the sage (shengren); the Analects does not claim that Confucius or his students are sages.",
+    "The term's gender and class history should be acknowledged rather than silently neutralised by translating it as 'gentleman'."
+  ],
+  "scope_notes_zh": [
+    "《论语》中君子并非出身特权，尽管该词更早的用法带有世袭色彩。",
+    "君子有别于圣人；《论语》并未声称孔子或其弟子已是圣人。",
+    "该词的性别与阶层史应被说明，而不是用「gentleman」悄然中性化。"
+  ],
+  "passages": [
+    {
+      "id": "passage-junzi-4-16",
+      "locator": "Analects 4.16 (里仁)",
+      "text_zh": "子曰：「君子喻於義，小人喻於利。」",
+      "translation_en": "The Master said: 'The junzi understands rightness; the petty person understands profit.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "Yu (喻) means to understand, be moved by, or be oriented toward. The line contrasts orientations, not the possession of interests; it has often been read as denying that the junzi may consider consequences at all.",
+      "translation_note_zh": "喻意为理解、被感动或朝向。此句对比的是取向，而非是否拥有利益；它常被读成否认君子可以顾及后果。",
+      "source_reference_id": "src-junzi-analects"
+    },
+    {
+      "id": "passage-junzi-13-23",
+      "locator": "Analects 13.23 (子路)",
+      "text_zh": "子曰：「君子和而不同，小人同而不和。」",
+      "translation_en": "The Master said: 'The junzi seeks harmony without sameness; the petty person seeks sameness without harmony.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "He 和 (harmony) is not agreement: it is the coordination of difference. This passage is frequently cited in modern discussions of pluralism, but it concerns the character of persons and the quality of counsel, not a full political theory.",
+      "translation_note_zh": "和不是同意：它是差异的协调。此句常被现代多元论讨论引用，但它关涉人的品格与谏诤的质量，不是完整的政治理论。",
+      "source_reference_id": "src-junzi-analects"
+    },
+    {
+      "id": "passage-junzi-15-21",
+      "locator": "Analects 15.21 (衛靈公)",
+      "text_zh": "子曰：「君子求諸己，小人求諸人。」",
+      "translation_en": "The Master said: 'The junzi seeks it in himself; the petty person seeks it in others.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The object of 'seeks' is left unstated in the Chinese. It may be the cause of failure, the standard of judgement, or the resources for improvement.",
+      "translation_note_zh": "中文里「求」的宾语未明说。它可能是失败的原因、判断的标准，或改进的资源。",
+      "source_reference_id": "src-junzi-analects"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-junzi-analects",
+      "source_type": "primary_text",
+      "title": "Analects (Lunyu), Chinese text",
+      "creator_or_translator": "Confucius (traditional attribution); compiled by later disciples",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "4.16; 13.23; 15.21",
+      "url": "https://ctext.org/analects",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis",
+        "contrast with xiaoren"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据",
+        "与小人的对照"
+      ]
+    },
+    {
+      "id": "src-junzi-nivison",
+      "source_type": "scholarship",
+      "title": "The Ways of Confucianism: Investigations in Chinese Philosophy",
+      "creator_or_translator": "David S. Nivison",
+      "publication_details": "Open Court, 1996",
+      "locator": "Essays on virtue and the Confucian self",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "ethical achievement reading of junzi",
+        "discussion of moral psychology"
+      ],
+      "supports_zh": [
+        "把君子读作伦理成就",
+        "道德心理学的讨论"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-junzi-ames",
+      "source_type": "scholarship",
+      "title": "The Analects of Confucius: A Philosophical Translation",
+      "creator_or_translator": "Roger T. Ames and Henry Rosemont Jr.",
+      "publication_details": "Ballantine Books, 1998",
+      "locator": "Introduction; glossary entry for junzi",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "role- and relation-based reading of the exemplary person"
+      ],
+      "supports_zh": [
+        "对君子（典范人格）的角色与关系性读法"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-junzi-slingerland",
+      "source_type": "translation",
+      "title": "Confucius: Analects, with Selections from Traditional Commentaries",
+      "creator_or_translator": "Edward Slingerland",
+      "publication_details": "Hackett Publishing, 2003",
+      "locator": "Commentary on 4.16 and 13.23",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "traditional commentary on harmony and rightness"
+      ],
+      "supports_zh": [
+        "对和与义的传统注疏"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-junzi-1",
+      "claim": "The Analects systematically contrasts the junzi with the xiaoren along the axes of rightness versus profit, harmony versus sameness, and self-directed versus other-directed evaluation.",
+      "claim_zh": "《论语》系统地在三条轴线上对照君子与小人：义与利、和与同、求诸己与求诸人。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-junzi-analects"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-junzi-2",
+      "claim": "Nivison and others read the junzi as an achievement of moral cultivation and reflective judgement, not a fixed status, while acknowledging that the vocabulary retains aristocratic and gendered residues.",
+      "claim_zh": "倪德卫等学者把君子读作道德修养与反思判断的成就，而非固定身份；同时承认这一词汇仍保留贵族与性别的历史痕迹。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "David S. Nivison and related scholarship",
+      "author_or_school_zh": "倪德卫及相关研究",
+      "source_reference_ids": [
+        "src-junzi-nivison",
+        "src-junzi-ames"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Readings that emphasise the junzi's embeddedness in ritual and social role rather than individual moral agency.",
+        "Readings that treat the junzi ideal as inseparable from the hierarchical society that produced it."
+      ],
+      "alternatives_zh": [
+        "强调君子嵌入礼与社会角色、而非个体道德能动性的读法。",
+        "把君子理想视为与其所产生的等级社会不可分割的读法。"
+      ]
+    },
+    {
+      "id": "interp-junzi-3",
+      "claim": "Translating junzi as 'gentleman' imports a different social history (English class and manners) and can obscure the text's shift from birth to ethical achievement.",
+      "claim_zh": "把君子译为 gentleman 会把另一段社会史（英国阶级与礼仪）带入文本，并可能遮蔽从血统到德性的转变。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk",
+      "author_or_school_zh": "项目编辑台",
+      "source_reference_ids": [
+        "src-junzi-ames",
+        "src-junzi-analects"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-junzi-gentleman",
+      "compared_concept": "The English 'gentleman'",
+      "compared_concept_zh": "英语 gentleman",
+      "comparison_question": "Can junzi be translated as 'gentleman'?",
+      "comparison_question_zh": "君子可以译成 gentleman 吗？",
+      "similarities": [
+        "Both carry connotations of cultivated conduct, self-restraint and social responsibility.",
+        "Both have histories in which status and character were once closely linked."
+      ],
+      "similarities_zh": [
+        "两者都含有修养、自我节制与社会责任的意味。",
+        "两者的历史中，身份与品格都曾紧密相连。"
+      ],
+      "differences": [
+        "Gentleman derives from a class of landowners and later from norms of manners and respectability; junzi in the Analects is defined primarily by ethical orientation and practice.",
+        "The junzi ideal is embedded in a cosmology of heaven, ritual and relational roles; the gentleman ideal is embedded in European social hierarchy and, later, bourgeois civility.",
+        "Junzi pairs with xiaoren within a single moral vocabulary; 'gentleman' pairs with 'cad' or 'vulgar person' in a different register."
+      ],
+      "differences_zh": [
+        "gentleman 源自地主阶层，后来指礼仪与体面规范；《论语》中的君子主要由伦理取向与实践界定。",
+        "君子理想嵌在天、礼与关系角色的宇宙论中；gentleman 理想嵌在欧洲社会等级及后来的市民文明中。",
+        "君子在同一套道德语汇中与小人相对；gentleman 则在不同语域中与 cad 或「粗人」相对。"
+      ],
+      "limits_of_analogy": [
+        "The translation is convenient but misleading when it suggests that manners or breeding constitute the ideal.",
+        "Similarity of connotation does not establish a shared conceptual structure."
+      ],
+      "limits_of_analogy_zh": [
+        "这一译法方便，但当它暗示礼貌或出身即构成理想时便会误导。",
+        "内涵相似并不确立共享的概念结构。"
+      ],
+      "source_reference_ids": [
+        "src-junzi-analects",
+        "src-junzi-ames",
+        "src-junzi-slingerland"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-ren",
+      "label": "仁 humaneness",
+      "note_zh": "君子以仁为核心品质，仁也需在具体人格中实现。",
+      "note_en": "The junzi is defined by ren, and ren requires realisation in a particular person."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-li",
+      "label": "礼 ritual propriety",
+      "note_zh": "君子的言行在礼中获得恰当形式。",
+      "note_en": "The junzi's speech and conduct take proper form through ritual."
+    },
+    {
+      "type": "contrasts_with",
+      "label": "小人 xiaoren (petty person)",
+      "note_zh": "小人既可指道德上的狭隘，也曾指身份上的平民；翻译需保留这一双重性。",
+      "note_en": "Xiaoren can denote moral smallness and, historically, commoner status; translations should not flatten the double meaning."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "君子和小人最根本的区别是什么？",
+      "en": "What most fundamentally distinguishes the junzi from the petty person?"
+    },
+    {
+      "zh": "「君子和而不同」可以用来支持多元主义吗？",
+      "en": "Can 'harmony without sameness' support a modern pluralism?"
+    },
+    {
+      "zh": "把君子翻译成 gentleman 会丢失什么？",
+      "en": "What is lost when junzi is translated as 'gentleman'?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The historical claim about Western Zhou usage should be checked against epigraphic scholarship.",
+      "Gender and class analysis is preliminary and needs specialist review.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "关于西周用法的历史判断应参照金文研究核实。",
+      "性别与阶层分析属初步尝试，需要专家审校。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

@@ -1,0 +1,338 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-wuwo",
+  "labels": {
+    "zh": "无我",
+    "en": "Non-self",
+    "original_script": "無我",
+    "transliteration": "wúwǒ / anattā / anātman",
+    "aliases": [
+      "non-self",
+      "not-self",
+      "anatta",
+      "anatman",
+      "selflessness"
+    ]
+  },
+  "tradition": {
+    "id": "buddhist",
+    "name": "佛教 / Buddhist",
+    "school_or_lineage": "Early Buddhist teaching; interpreted by Abhidharma, Pudgalavāda, Madhyamaka, Yogācāra and East Asian traditions",
+    "historical_scope": "c. 5th century BCE onward; the doctrine's scope and implications are contested across schools",
+    "geographical_scope": "South Asia; later Central Asia, East Asia and Tibet"
+  },
+  "definition": {
+    "short_zh": "无我并非否认人的存在，而是否认在身心之中有一个恒常、独立、主宰性的「我」。五蕴依缘而生，其中找不到这样的实体。",
+    "short_en": "Non-self does not deny that persons exist. It denies that there is a permanent, independent, controlling self within body and mind. The five aggregates arise dependently, and no such entity is found among them.",
+    "expanded_zh": "佛教的无我教说针对的是「我执」：我们把五蕴——色、受、想、行、识——执为「这是我，这是我所有的，这就是我」。早期经典通过无常分析指出：凡无常者皆苦，凡苦者非我。但这不等于说人不存在，也不等于说「我」只是一个可以随意取消的词。\n\n问题在于如何说明业与解脱的连续性。部派佛教中的犊子部提出「不可说的补特伽罗」，试图在五蕴之外安立一个既非同一也非相异的人格主体，遭到其他部派批评。大乘中观则以缘起与空重新解释无我；唯识学以识的相续说明经验流。现代哲学讨论中，德里克·帕菲特的无我论常被拿来比较，但佛教的无我始终嵌在业、轮回与解脱的实践框架里，不能被化约为一个形而上学命题。",
+    "expanded_en": "The Buddhist teaching of non-self targets self-grasping: our tendency to take the five aggregates — form, feeling, perception, formations, consciousness — as 'this is mine, this I am, this is my self'. Early texts argue from impermanence: whatever is impermanent is suffering; whatever is suffering is not self. This does not mean that persons do not exist, nor that 'I' is a word we can simply abolish.\n\nThe hard problem is continuity: how are karma and liberation to be explained? The Pudgalavāda school proposed an 'inexpressible person' neither identical with nor different from the aggregates, and was criticised by other schools. Mahāyāna Madhyamaka reinterprets non-self through dependent origination and emptiness; Yogācāra explains continuity through the stream of consciousness. Modern philosophy compares Derek Parfit's reductionism about personal identity, but Buddhist non-self remains embedded in karma, rebirth and liberation, and cannot be reduced to a metaphysical thesis.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Non-self is not the claim that persons do not exist; it denies a permanent, independent essence.",
+    "The doctrine is soteriological: its point is the cessation of suffering, not merely a theory of personal identity.",
+    "Buddhist schools disagree about the status of the person and the continuity of karma; there is no single Buddhist position."
+  ],
+  "scope_notes_zh": [
+    "无我不是说人不存在；它否定的是恒常、独立的自性。",
+    "此教说是救度论的：其要旨是苦的止息，而不只是一种人格同一性理论。",
+    "佛教各部派对「人」的地位与业的连续性看法不一；不存在单一的佛教立场。"
+  ],
+  "passages": [
+    {
+      "id": "passage-wuwo-diamond",
+      "locator": "《金剛般若波羅蜜經》(T235)",
+      "text_zh": "無我相、無人相、無眾生相、無壽者相。",
+      "translation_en": "No mark of self, no mark of a person, no mark of a being, no mark of a life-span.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The four 'marks' are not four entities to be denied one by one; they are the conceptual grips through which beings are reified. The sutra's point is the release of grasping, not the enumeration of absences.",
+      "translation_note_zh": "四「相」不是要逐一否定的四个实体；它们是使众生被实体化的概念抓取。此经的要旨是松开执取，而不是清点缺席。",
+      "source_reference_id": "src-wuwo-diamond"
+    },
+    {
+      "id": "passage-wuwo-heart",
+      "locator": "《般若波羅蜜多心經》(T251)",
+      "text_zh": "照見五蘊皆空，度一切苦厄。",
+      "translation_en": "Seeing that the five aggregates are all empty, one passes beyond all suffering and distress.",
+      "translation_status": "project_working_translation",
+      "source_reference_id": "src-wuwo-heart",
+      "translation_note_en": "The passage analyses the five aggregates to show that none is permanent or independent, so none should be grasped as 'self'.",
+      "translation_note_zh": "此段以五蕴说明「无我」：色受想行识皆非恒常、非独立，故不应执为「我」。"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-wuwo-diamond",
+      "source_type": "primary_text",
+      "title": "Diamond Sutra (金剛般若波羅蜜經), Chinese translation",
+      "creator_or_translator": "Kumārajīva (translator)",
+      "publication_details": "Taishō Tripiṭaka vol. 8, no. 235; CBETA digital edition",
+      "locator": "T235",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0235",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "Mahāyāna formulation of non-self"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "大乘的无我表述"
+      ]
+    },
+    {
+      "id": "src-wuwo-heart",
+      "source_type": "primary_text",
+      "title": "Heart Sutra (般若波羅蜜多心經), Chinese translation",
+      "creator_or_translator": "Xuanzang (translator, traditional attribution)",
+      "publication_details": "Taishō Tripiṭaka vol. 8, no. 251; CBETA digital edition",
+      "locator": "T251",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "emptiness of the five aggregates",
+        "passage text"
+      ],
+      "supports_zh": [
+        "五蕴的空性",
+        "段落文本"
+      ]
+    },
+    {
+      "id": "src-wuwo-sn2259",
+      "source_type": "primary_text",
+      "title": "Anattalakkhaṇa Sutta, Saṃyutta Nikāya 22.59",
+      "creator_or_translator": "Early Buddhist textual tradition",
+      "publication_details": "Pali canonical text; SuttaCentral edition",
+      "locator": "SN 22.59",
+      "url": "https://suttacentral.net/sn22.59",
+      "language": "pi",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (Pali canonical text); SuttaCentral translations have separate licences",
+      "supports": [
+        "analysis of the five aggregates as not self",
+        "early formulation of the doctrine"
+      ],
+      "supports_zh": [
+        "对五蕴非我的分析",
+        "该教说的早期表述"
+      ]
+    },
+    {
+      "id": "src-wuwo-gethin",
+      "source_type": "scholarship",
+      "title": "The Foundations of Buddhism",
+      "creator_or_translator": "Rupert Gethin",
+      "publication_details": "Oxford University Press, 1998",
+      "locator": "Chapters on the not-self teaching and the aggregates",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "early Buddhist doctrine of non-self",
+        "soteriological context"
+      ],
+      "supports_zh": [
+        "早期佛教的无我教说",
+        "救度论语境"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-wuwo-siderits",
+      "source_type": "scholarship",
+      "title": "Buddhism as Philosophy: An Introduction",
+      "creator_or_translator": "Mark Siderits",
+      "publication_details": "Ashgate, 2007",
+      "locator": "Chapters on non-self and personal identity",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "philosophical reconstruction of the reductionist reading",
+        "comparison with Parfit"
+      ],
+      "supports_zh": [
+        "还原论读法的哲学重构",
+        "与帕菲特的比较"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-wuwo-harvey",
+      "source_type": "scholarship",
+      "title": "An Introduction to Buddhism: Teachings, History and Practices",
+      "creator_or_translator": "Peter Harvey",
+      "publication_details": "Cambridge University Press, 2nd edition, 2013",
+      "locator": "Chapters on the Buddha's teachings",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "overview of non-self across traditions"
+      ],
+      "supports_zh": [
+        "跨传统无我概述"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-wuwo-1",
+      "claim": "Early Buddhist texts reach the not-self conclusion through an analysis of the five aggregates as impermanent and therefore unsatisfactory; the argument is soteriological in aim.",
+      "claim_zh": "早期佛教通过对五蕴无常、故苦的分析得出无我的结论；这一论证以解脱为目标。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary texts",
+      "author_or_school_zh": "项目编辑台，据诸原典",
+      "source_reference_ids": [
+        "src-wuwo-sn2259",
+        "src-wuwo-gethin"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-wuwo-2",
+      "claim": "Siderits reconstructs the Buddhist view as a form of reductionism about persons: persons are useful designations for bundles of psychophysical events, not additional entities over and above them.",
+      "claim_zh": "西德里茨把佛教观点重构为一种关于人的还原论：人是身心事件集合的有用指称，而不是在这些事件之外另立的实体。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Mark Siderits",
+      "author_or_school_zh": "马克·西德里茨",
+      "source_reference_ids": [
+        "src-wuwo-siderits",
+        "src-wuwo-gethin"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Pudgalavāda accounts that posit an inexpressible person for continuity.",
+        "Readings that treat non-self primarily as a meditative strategy rather than a metaphysical thesis.",
+        "Buddha-nature traditions that affirm a positive, luminous nature beyond the aggregates."
+      ],
+      "alternatives_zh": [
+        "为连续性而安立不可言说之人的补特伽罗论读法。",
+        "把无我主要视为禅修策略、而非形上学命题的读法。",
+        "在五蕴之外肯定一种积极、光明本性的佛性传统。"
+      ]
+    },
+    {
+      "id": "interp-wuwo-3",
+      "claim": "Parfit's reductionism and Buddhist non-self converge on the denial of a simple, unchanging self, but diverge on the significance of karma, rebirth and liberation.",
+      "claim_zh": "帕菲特的还原论与佛教无我在否认单纯恒常自我上相近，但在业、轮回与解脱的意义上分道扬镳。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk, drawing on Siderits",
+      "author_or_school_zh": "项目编辑台，参考西德里茨",
+      "source_reference_ids": [
+        "src-wuwo-siderits",
+        "src-wuwo-harvey"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-wuwo-parfit",
+      "compared_concept": "Parfit's reductionism about personal identity (and Hume's bundle theory)",
+      "compared_concept_zh": "帕菲特关于人格同一性的还原论（及休谟的束论）",
+      "comparison_question": "Is Buddhist non-self the same as the bundle theory of the self?",
+      "comparison_question_zh": "佛教的无我与「自我束论」是一回事吗？",
+      "similarities": [
+        "Both deny a simple, permanent, indivisible self underlying experience.",
+        "Both analyse the person into processes or aggregates and treat 'person' as a conventional designation.",
+        "Both draw radical practical conclusions from the analysis: attachment to self is a source of suffering."
+      ],
+      "similarities_zh": [
+        "两者都否认在经验背后有一个单纯、恒常、不可分的自我。",
+        "两者都把分析为人格的过程或聚合，并把「人」视为约定性指称。",
+        "两者都从分析引出激进的实际结论：对自我的执着是苦的来源。"
+      ],
+      "differences": [
+        "Buddhist non-self is embedded in karma, rebirth and a path to liberation; Parfit's argument is a contribution to analytic metaphysics and ethics.",
+        "Buddhist texts treat the realisation of non-self as a transformative meditative achievement, not only a philosophical conclusion.",
+        "The Buddhist analysis of the five aggregates is not identical to Hume's impressions and ideas, nor to Parfit's psychological continuity."
+      ],
+      "differences_zh": [
+        "佛教无我嵌在业、轮回与解脱道中；帕菲特的论证是对分析形上学与伦理学的贡献。",
+        "佛教文本把证悟无我视为一种转化的禅修成就，而不只是哲学结论。",
+        "佛教的五蕴分析不等同于休谟的印象与观念，也不等同于帕菲特的心理连续性。"
+      ],
+      "limits_of_analogy": [
+        "Equating the two flattens the soteriological framework that gives non-self its point.",
+        "Parfit's view is one position in a large debate; 'Western philosophy' does not speak with one voice.",
+        "Buddhist schools disagree on how to explain continuity, so there is no single doctrine to compare."
+      ],
+      "limits_of_analogy_zh": [
+        "把两者等同，会抹平赋予无我以意义的救度论框架。",
+        "帕菲特的观点是一场大争论中的一种立场；「西方哲学」并非只有一个声音。",
+        "佛教部派对如何解释连续性意见不一，因此没有单一教说可供比较。"
+      ],
+      "source_reference_ids": [
+        "src-wuwo-siderits",
+        "src-wuwo-gethin",
+        "src-wuwo-harvey"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-yuanqi",
+      "label": "缘起 dependent origination",
+      "note_zh": "五蕴依缘而生，故无恒常之我。",
+      "note_en": "The aggregates arise dependently, so no permanent self is found."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-kong",
+      "label": "空 emptiness",
+      "note_zh": "无我是空在人与经验层面的应用。",
+      "note_en": "Non-self applies emptiness to persons and experience."
+    },
+    {
+      "type": "not_equivalent_to",
+      "label": "denial of persons / nihilism",
+      "note_zh": "无我不否认人的存在，而是否认恒常独立的自我实体。",
+      "note_en": "Non-self does not deny persons; it denies a permanent, independent self-entity."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "如果没有我，是谁在承受业报？",
+      "en": "If there is no self, who experiences the fruits of karma?"
+    },
+    {
+      "zh": "无我是不是一种虚无主义？",
+      "en": "Is non-self a form of nihilism?"
+    },
+    {
+      "zh": "佛教无我和休谟的「自我束」理论相似吗？",
+      "en": "Is Buddhist non-self similar to Hume's bundle theory?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical Chinese passages are public domain. Pali canonical sources are cited without reproducing modern translations. Modern scholarship is summarised, not quoted.",
+    "notes_zh": "汉文古典段落属公共领域。巴利圣典来源仅作引用，不复制现代译本。现代研究仅作概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The Pudgalavāda and Buddha-nature alternatives are named but not analysed in detail.",
+      "The comparison with Parfit needs review by philosophers working on personal identity.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "补特伽罗论与佛性论两种替代解释仅被提及，未详细分析。",
+      "与帕菲特的比较需人格同一性领域哲学家的审校。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

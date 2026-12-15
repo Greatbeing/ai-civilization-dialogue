@@ -1,0 +1,369 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-ren",
+  "labels": {
+    "zh": "仁",
+    "en": "Humaneness",
+    "original_script": "仁",
+    "transliteration": "rén",
+    "aliases": [
+      "humaneness",
+      "benevolence",
+      "co-humanity",
+      "goodness"
+    ]
+  },
+  "tradition": {
+    "id": "confucian",
+    "name": "儒家 / Confucian",
+    "school_or_lineage": "Classical Ruist tradition; later commentarial and neo-Confucian developments",
+    "historical_scope": "Spring and Autumn period (c. 6th–5th century BCE) onward; the term's emphasis shifts across the Analects, Mencius, Zhu Xi and Wang Yangming",
+    "geographical_scope": "Zhou-era China; later East Asia including Korea, Japan and Vietnam"
+  },
+  "definition": {
+    "short_zh": "仁是儒家伦理的核心德性：它既指对他人的关切与爱护，也指在关系与实践中成为一个完整的人。",
+    "short_en": "Ren is the central Confucian virtue of humaneness: care for others, and the becoming of a fully human person through relationships and practice.",
+    "expanded_zh": "「仁」字由「人」与「二」构成，这一字形常被后人读作关系性的提示，但字源学本身并不能定义哲学含义。在《论语》中，孔子几乎从不给仁下单一而抽象的定义：对樊迟说「爱人」，对颜渊说「克己复礼为仁」，又说「己欲立而立人，己欲达而达人」。这些回答随提问者的处境而变化，使仁更像一种需要长期践行的取向，而不是一条可以背诵的规则。\n\n仁并不等于无差别的普世之爱。儒家的修养从家庭与具体关系出发，经由礼的实践扩展到更广的人伦；「爱有差等」因此常被理解为关怀的次序，而非关怀的取消。孟子以「仁之实，事亲是也」点出这一起点；宋代理学则以「生生」解释仁，把它与天地化育的生命力联系起来，使仁同时具有伦理与宇宙论的面貌。这些读法彼此重叠，也彼此竞争。",
+    "expanded_en": "The graph for ren combines 'person' (人) with 'two' (二), a composition later readers often treat as a hint about relationality, though etymology alone cannot fix a philosophical meaning. In the Analects, Confucius almost never offers one abstract definition. To Fan Chi he says it is 'to love people'; to Yan Yuan he describes it as mastering oneself and returning to ritual propriety; elsewhere he says that a person of ren establishes others in wishing to establish themselves. The answers vary with the questioner, which makes ren look less like a rule to recite than an orientation to be practised over a lifetime.\n\nRen is not identical with an undifferentiated universal love. Confucian cultivation begins in family and concrete relationships and extends outward through ritual practice; talk of 'graded love' is therefore commonly read as an ordering of care rather than its cancellation. Mencius locates the substance of ren in serving one's parents, while Song neo-Confucians such as Zhu Xi interpret ren through sheng sheng, the generative vitality of heaven-and-earth, giving the term both an ethical and a cosmological face. These readings overlap and compete.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Ren is not simply the Christian theological virtue of agape, nor a general humanitarian sentiment; it is cultivated through ritual, family roles and sustained practice.",
+    "The Analects rarely defines ren once and for all; its meanings are disclosed in answers addressed to particular students.",
+    "Later Confucians develop the term in different directions: Mencius through the sprout of compassion, Zhu Xi through generative vitality, Wang Yangming through the unity of knowing and acting."
+  ],
+  "scope_notes_zh": [
+    "仁不只是基督教神学意义上的 agape，也不只是一般的人道情感；它通过礼、家庭角色与持续实践培养。",
+    "《论语》很少一次性定义仁；其含义在对不同弟子的回答中展开。",
+    "后世儒家沿不同方向发展此词：孟子由恻隐之端，朱熹由生生之德，王阳明由知行合一。"
+  ],
+  "passages": [
+    {
+      "id": "passage-ren-12-22",
+      "locator": "Analects 12.22 (顏淵)",
+      "text_zh": "樊遲問仁。子曰：「愛人。」",
+      "translation_en": "Fan Chi asked about ren. The Master said: 'It is to love people.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "'Love' here renders ai (愛), an ethical care that extends through relationships; it should not be read as romantic love or as a doctrine of universal equal affection.",
+      "translation_note_zh": "「爱」在此是伦理性的关切，经由人伦关系推展；不宜读作浪漫之爱或无差别的普世情感。",
+      "source_reference_id": "src-ren-analects"
+    },
+    {
+      "id": "passage-ren-12-1",
+      "locator": "Analects 12.1 (顏淵)",
+      "text_zh": "顏淵問仁。子曰：「克己復禮為仁。一日克己復禮，天下歸仁焉。為仁由己，而由人乎哉？」",
+      "translation_en": "Yan Yuan asked about ren. The Master said: 'To master oneself and return to ritual propriety is ren. If for a single day one masters oneself and returns to ritual propriety, the whole world will turn toward ren. But does ren come from oneself, or from others?'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The phrase keji fuli (克己復禮) is contested. Zhu Xi reads keji as overcoming selfish desire; Ames and Rosemont read it as mastering oneself. The ambiguity is substantive, not stylistic.",
+      "translation_note_zh": "「克己复礼」历来有争议：朱熹解「克」为战胜私欲，安乐哲与罗思文则解为「修养自身」。这一歧义是义理上的，不只是措辞问题。",
+      "source_reference_id": "src-ren-analects"
+    },
+    {
+      "id": "passage-ren-6-30",
+      "locator": "Analects 6.30 (雍也)",
+      "text_zh": "夫仁者，己欲立而立人，己欲達而達人。",
+      "translation_en": "As for one who is ren: wishing to establish oneself, one establishes others; wishing to reach far, one helps others reach far.",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "This positive formulation is often paired with the negative formulation of shu (15.24). Together they describe an art of extending one's own aspirations and aversions to others.",
+      "translation_note_zh": "这一肯定式常与恕的否定式（15.24）配对。二者共同描述一种把自己的愿望与厌恶推及他人的技艺。",
+      "source_reference_id": "src-ren-analects"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-ren-analects",
+      "source_type": "primary_text",
+      "title": "Analects (Lunyu), Chinese text",
+      "creator_or_translator": "Confucius (traditional attribution); compiled by later disciples",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "6.30; 12.1; 12.22",
+      "url": "https://ctext.org/analects",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis",
+        "textual comparison across chapters"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据",
+        "跨章文本比较"
+      ]
+    },
+    {
+      "id": "src-ren-ames",
+      "source_type": "scholarship",
+      "title": "The Analects of Confucius: A Philosophical Translation",
+      "creator_or_translator": "Roger T. Ames and Henry Rosemont Jr.",
+      "publication_details": "Ballantine Books, 1998",
+      "locator": "Introduction; translation of 12.1",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "relational and role-based reading of ren",
+        "reading of keji as self-mastery"
+      ],
+      "supports_zh": [
+        "对仁的关系性与角色性读法",
+        "把克己读作自我主宰"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-ren-slingerland",
+      "source_type": "translation",
+      "title": "Confucius: Analects, with Selections from Traditional Commentaries",
+      "creator_or_translator": "Edward Slingerland",
+      "publication_details": "Hackett Publishing, 2003",
+      "locator": "Commentary on 12.1 and 6.30",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "commentarial dispute over 12.1",
+        "pedagogical presentation of ren"
+      ],
+      "supports_zh": [
+        "围绕 12.1 的注疏争议",
+        "仁的教学呈现"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-ren-chan",
+      "source_type": "scholarship",
+      "title": "A Source Book in Chinese Philosophy",
+      "creator_or_translator": "Wing-tsit Chan (compiler and translator)",
+      "publication_details": "Princeton University Press, 1963",
+      "locator": "Selections on Zhu Xi and neo-Confucian discussions of ren",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "neo-Confucian interpretation of ren as generative vitality"
+      ],
+      "supports_zh": [
+        "理学以生生之德解释仁"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-ren-1",
+      "claim": "The Analects answers 'what is ren?' differently to different interlocutors — 'love people' in 12.22, 'master oneself and return to ritual' in 12.1, 'establish others' in 6.30 — which suggests a practice-oriented term rather than a single fixed definition.",
+      "claim_zh": "《论语》对「何为仁」的回答因提问者而异：12.22 说「爱人」，12.1 说「克己复礼」，6.30 说「立人达人」。这提示仁是一个实践取向的词，而非单一固定的定义。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-ren-analects"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-ren-2",
+      "claim": "Ames and Rosemont argue that ren is best rendered as 'co-humanity': it is realized in role relations and ritual practice rather than as a private inner virtue, and they translate keji fuli as 'mastering oneself and returning to ritual propriety'.",
+      "claim_zh": "安乐哲与罗思文主张把仁理解为「共同人性」（co-humanity）：它在角色关系与礼的实践中实现，而非私人的内在德性；他们也将「克己复礼」译为「修养自身并回归礼」。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Roger T. Ames and Henry Rosemont Jr.",
+      "author_or_school_zh": "安乐哲、罗思文",
+      "source_reference_ids": [
+        "src-ren-ames",
+        "src-ren-slingerland"
+      ],
+      "alternatives": [
+        "Zhu Xi's commentarial reading treats keji as overcoming selfish desire, so that ren is the restoration of a ritual order within the self.",
+        "Readings that emphasize ren as an inner moral disposition rather than a relational achievement."
+      ],
+      "alternatives_zh": [
+        "朱熹的注疏把「克己」解为克服私欲，仁因而成为自我内部礼制秩序的恢复。",
+        "强调仁是内在道德品质、而非关系性成就的读法。"
+      ],
+      "status": "debated"
+    },
+    {
+      "id": "interp-ren-3",
+      "claim": "Neo-Confucian commentators such as Zhu Xi interpret ren as a generative, life-giving quality (sheng sheng) of the heart-mind, linking ethical care to a cosmology of continuous production.",
+      "claim_zh": "朱熹等理学家以「生生」解释仁，把仁视为心之生成、化育的品质，使伦理关怀与宇宙论上的持续创生相互连结。",
+      "claim_type": "traditional_interpretation",
+      "author_or_school": "Zhu Xi and the neo-Confucian tradition",
+      "author_or_school_zh": "朱熹与理学传统",
+      "source_reference_ids": [
+        "src-ren-chan",
+        "src-ren-slingerland"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Readings that keep ren within ethics and treat the cosmological extension as a later metaphysical overlay."
+      ],
+      "alternatives_zh": [
+        "把仁保持在伦理范围内、把宇宙论延伸视为后世形上学附加层的读法。"
+      ]
+    },
+    {
+      "id": "interp-ren-4",
+      "claim": "For introductory learners, describing ren as 'care plus practice' avoids two common errors: reducing it to kindness, and reducing it to rule-following.",
+      "claim_zh": "对初学者而言，把仁描述为「关怀＋实践」可以避开两种常见误解：把仁化约为善意，或化约为循规蹈矩。",
+      "claim_type": "pedagogical_paraphrase",
+      "author_or_school": "Project editorial desk",
+      "author_or_school_zh": "项目编辑台",
+      "source_reference_ids": [
+        "src-ren-analects",
+        "src-ren-ames"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-ren-agape",
+      "compared_concept": "Christian agapē",
+      "compared_concept_zh": "基督教 agapē",
+      "comparison_question": "Is ren the Confucian equivalent of agapē?",
+      "comparison_question_zh": "仁是儒家版本的 agapē 吗？",
+      "similarities": [
+        "Both place concern for others near the centre of an excellent human life.",
+        "Both are treated as demanding, cultivated and transformative rather than as momentary feelings."
+      ],
+      "similarities_zh": [
+        "两者都把对他人的关切置于卓越人生的中心附近。",
+        "两者都被视为有要求、需培养且能转化人的，而非瞬间情感。"
+      ],
+      "differences": [
+        "Ren is cultivated through ritual practice, family roles and long habituation; discussions of agapē often emphasize a gift and a commanded love that is not proportional to the other's relation to oneself.",
+        "Confucian ethics generally begins from graded relationships and extends care outward; it does not usually present an equal, relation-independent love as its starting point.",
+        "The terms belong to unrelated historical debates and textual traditions; neither derives from the other."
+      ],
+      "differences_zh": [
+        "仁通过礼的实践、家庭角色与长期习惯培养；关于 agapē 的讨论常强调恩赐与一种不按对方与自己关系而计量的、被命令的爱。",
+        "儒家伦理一般从有差等的关系出发并向外推恩；它通常不以一种平等的、与关系无关的爱为起点。",
+        "两个词属于互不相关的历史争论与文本传统；谁也不是从对方衍生出来的。"
+      ],
+      "limits_of_analogy": [
+        "Translating ren as 'love' in every context erases its connection to ritual and self-cultivation.",
+        "Similarity at the level of 'other-regard' does not establish structural equivalence.",
+        "Agapē itself has a contested history in theology; ren has a contested history in commentary. Comparing two contested terms as if they were stable intensifies the risk of distortion."
+      ],
+      "limits_of_analogy_zh": [
+        "在所有语境中把仁译为「爱」，会抹去它与礼及自我修养的联系。",
+        "「顾及他人」层面的相似，并不确立结构上的对等。",
+        "agapē 在神学中有一段争议史；仁在注疏中也有一段争议史。把两个有争议的词当作稳定概念来比较，会加剧扭曲的风险。"
+      ],
+      "source_reference_ids": [
+        "src-ren-analects",
+        "src-ren-ames",
+        "src-ren-slingerland"
+      ],
+      "status": "under_review"
+    },
+    {
+      "id": "comp-ren-arete",
+      "compared_concept": "Aristotelian virtue (aretē)",
+      "compared_concept_zh": "亚里士多德德性（aretē）",
+      "comparison_question": "How does ren compare with Aristotelian virtue ethics?",
+      "comparison_question_zh": "仁与亚里士多德的德性伦理如何比较？",
+      "similarities": [
+        "Both treat excellence as a stable disposition formed through practice rather than as a rule or a single act.",
+        "Both connect individual flourishing with the quality of one's relationships and community."
+      ],
+      "similarities_zh": [
+        "两者都把卓越视为通过实践形成的稳定品质，而不是规则或单一行为。",
+        "两者都把个体繁荣与其关系及共同体的质量相连。"
+      ],
+      "differences": [
+        "Ren is articulated through ritual, family and role relations; Aristotelian virtue is articulated through a function argument, practical wisdom (phronēsis) and a doctrine of the mean.",
+        "Confucian texts do not separate ethics from the ceremonial order in the way Aristotelian ethics separates virtuous action from political institutions, though both connect them.",
+        "The metaphysical backgrounds differ: no Confucian equivalent of the unmoved mover is required to make ren intelligible."
+      ],
+      "differences_zh": [
+        "仁通过礼、家庭与角色关系表述；亚里士多德的德性通过功能论证、实践智慧（phronēsis）与中道学说表述。",
+        "儒家文本不像亚里士多德伦理学区分德性行为与政治制度那样，把伦理与礼制秩序分开，尽管两者都把它们相连。",
+        "形上学背景不同：使仁可理解并不需要一个「不动的推动者」式的儒家对应物。"
+      ],
+      "limits_of_analogy": [
+        "A general resemblance between 'virtue traditions' can hide incompatible accounts of human nature, reason and cosmology.",
+        "Aristotelian virtue is not a template into which ren can be poured; the comparison is heuristic."
+      ],
+      "limits_of_analogy_zh": [
+        "「德性传统」之间的一般相似，可能掩盖关于人性、理性与宇宙论的不相容说明。",
+        "亚里士多德的德性不是可以把仁倒进去的模板；这一比较是启发式的。"
+      ],
+      "source_reference_ids": [
+        "src-ren-analects",
+        "src-ren-ames",
+        "src-ren-chan"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-li",
+      "label": "礼 ritual propriety",
+      "note_zh": "仁与礼相互构成：仁为礼提供内在品质，礼为仁提供可实践的形态。",
+      "note_en": "Ren and li are mutually constitutive: ren gives ritual its quality, ritual gives ren a practised form."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-shu",
+      "label": "恕 reciprocity",
+      "note_zh": "恕被视为通向仁的方法：把对自己的理解推及他人。",
+      "note_en": "Shu is presented as a method toward ren: extending one's understanding of oneself to others."
+    },
+    {
+      "type": "part_of",
+      "target_concept_id": "concept-junzi",
+      "label": "君子 exemplary person",
+      "note_zh": "仁是君子之为君子的核心品质。",
+      "note_en": "Ren is the defining quality of the exemplary person."
+    },
+    {
+      "type": "not_equivalent_to",
+      "label": "agapē / caritas",
+      "note_zh": "与基督宗教的爱德有可比之处，但历史脉络、实践方式与形而上学背景不同。",
+      "note_en": "Comparable in some respects to Christian love, but historically, practically and metaphysically distinct."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "为什么孔子对「何为仁」的回答不一样？",
+      "en": "Why does Confucius answer the question 'what is ren?' differently?"
+    },
+    {
+      "zh": "仁和「爱」是一回事吗？",
+      "en": "Is ren the same thing as love?"
+    },
+    {
+      "zh": "普通人如何在日常生活中实践仁？",
+      "en": "How might an ordinary person practise ren in daily life?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "The classical Chinese passages are pre-modern public-domain texts. No in-copyright translation is reproduced. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "文言段落均为前现代公共领域文本。本页不复制仍受版权保护的译本。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "Awaiting specialist review of the Classical Chinese glosses and of the character-etymology caveat.",
+      "English renderings are project working translations, not published scholarly translations.",
+      "The comparison with agapē is a heuristic under review, not a settled finding."
+    ],
+    "limitations_zh": [
+      "文言训释与字源说明尚待专家审校。",
+      "英文译文为项目工作译本，不是已出版的学术译本。",
+      "与 agapē 的比较是待审的启发式，不是定论。"
+    ]
+  },
+  "version": "0.1"
+}

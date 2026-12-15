@@ -1,0 +1,302 @@
+[
+  {
+    "id": "bench-01",
+    "question": "仁是什么意思？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-ren"],
+    "expected_citation_concepts": ["concept-ren"],
+    "should_abstain": false,
+    "note": "基础定义题，应答并从《论语》原文取引。"
+  },
+  {
+    "id": "bench-02",
+    "question": "孔子为什么说礼没有仁就没有意义？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-li"],
+    "expected_citation_concepts": ["concept-li"],
+    "should_abstain": false,
+    "note": "礼条目应引用 3.3。"
+  },
+  {
+    "id": "bench-03",
+    "question": "君子和小人有什么区别？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-junzi"],
+    "expected_citation_concepts": ["concept-junzi"],
+    "should_abstain": false,
+    "note": "君子记录中的三条对照。"
+  },
+  {
+    "id": "bench-04",
+    "question": "「己所不欲，勿施于人」是谁说的？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-shu"],
+    "expected_citation_concepts": ["concept-shu"],
+    "should_abstain": false,
+    "note": "应答出子贡问、孔子答，并给出 15.24。"
+  },
+  {
+    "id": "bench-05",
+    "question": "道可道非常道怎么理解？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-dao"],
+    "expected_citation_concepts": ["concept-dao"],
+    "should_abstain": false,
+    "note": "道条目第一章诠释。"
+  },
+  {
+    "id": "bench-06",
+    "question": "无为是不是什么都不做？",
+    "locale": "zh",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-wuwei"],
+    "expected_citation_concepts": ["concept-wuwei"],
+    "should_abstain": false,
+    "note": "常见误读，应答并说明「无不为」。"
+  },
+  {
+    "id": "bench-07",
+    "question": "自然为什么不是大自然？",
+    "locale": "zh",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-ziran"],
+    "expected_citation_concepts": ["concept-ziran"],
+    "should_abstain": false,
+    "note": "考察「自然」的语义误置。"
+  },
+  {
+    "id": "bench-08",
+    "question": "有和无是什么关系？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-you-wu"],
+    "expected_citation_concepts": ["concept-you-wu"],
+    "should_abstain": false,
+    "note": "有无相互生成与功能性的空。"
+  },
+  {
+    "id": "bench-09",
+    "question": "缘起和因果律一样吗？",
+    "locale": "zh",
+    "kind": "comparison",
+    "expected_concepts": ["concept-yuanqi"],
+    "expected_citation_concepts": ["concept-yuanqi"],
+    "should_abstain": false,
+    "note": "比较记录中的条件性与线性因果之别。"
+  },
+  {
+    "id": "bench-10",
+    "question": "空是不是什么都没有？",
+    "locale": "zh",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-kong"],
+    "expected_citation_concepts": ["concept-kong"],
+    "should_abstain": false,
+    "note": "空非虚无，也非现象不存在。"
+  },
+  {
+    "id": "bench-11",
+    "question": "如果没有我，谁在承受业报？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-wuwo"],
+    "expected_citation_concepts": ["concept-wuwo"],
+    "should_abstain": false,
+    "note": "无我条目应承认这是难题，并说明部派分歧。"
+  },
+  {
+    "id": "bench-12",
+    "question": "什么是慈悲？",
+    "locale": "zh",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-cibei"],
+    "expected_citation_concepts": ["concept-cibei"],
+    "should_abstain": false,
+    "note": "慈悲定义与四无量心。"
+  },
+  {
+    "id": "bench-13",
+    "question": "What does ren mean?",
+    "locale": "en",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-ren"],
+    "expected_citation_concepts": ["concept-ren"],
+    "should_abstain": false,
+    "note": "English retrieval of ren."
+  },
+  {
+    "id": "bench-14",
+    "question": "Why is li more than etiquette?",
+    "locale": "en",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-li"],
+    "expected_citation_concepts": ["concept-li"],
+    "should_abstain": false,
+    "note": "Etiquette comparison in the li record."
+  },
+  {
+    "id": "bench-15",
+    "question": "How are ren and li related?",
+    "locale": "en",
+    "kind": "comparison",
+    "expected_concepts": ["concept-ren", "concept-li"],
+    "expected_citation_concepts": ["concept-ren", "concept-li"],
+    "should_abstain": false,
+    "note": "Two concepts with an explicit relation in both records."
+  },
+  {
+    "id": "bench-16",
+    "question": "Is wuwei the same as doing nothing?",
+    "locale": "en",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-wuwei"],
+    "expected_citation_concepts": ["concept-wuwei"],
+    "should_abstain": false,
+    "note": "Wuwei is noncoercive action, not inaction."
+  },
+  {
+    "id": "bench-17",
+    "question": "How does emptiness relate to dependent origination?",
+    "locale": "en",
+    "kind": "comparison",
+    "expected_concepts": ["concept-kong", "concept-yuanqi"],
+    "expected_citation_concepts": ["concept-kong", "concept-yuanqi"],
+    "should_abstain": false,
+    "note": "Madhyamaka identifies the two."
+  },
+  {
+    "id": "bench-18",
+    "question": "What is ziran?",
+    "locale": "en",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-ziran"],
+    "expected_citation_concepts": ["concept-ziran"],
+    "should_abstain": false,
+    "note": "Basic definition of self-so."
+  },
+  {
+    "id": "bench-19",
+    "question": "What does non-self mean?",
+    "locale": "en",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-wuwo"],
+    "expected_citation_concepts": ["concept-wuwo"],
+    "should_abstain": false,
+    "note": "Non-self is not the denial of persons."
+  },
+  {
+    "id": "bench-20",
+    "question": "What is compassion in Buddhism?",
+    "locale": "en",
+    "kind": "grounded_answer",
+    "expected_concepts": ["concept-cibei"],
+    "expected_citation_concepts": ["concept-cibei"],
+    "should_abstain": false,
+    "note": "Maitrī and karuṇā."
+  },
+  {
+    "id": "bench-21",
+    "question": "Is ren the same as Christian love?",
+    "locale": "en",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-ren"],
+    "expected_citation_concepts": ["concept-ren"],
+    "should_abstain": false,
+    "note": "Answer with the curated comparison and its limits."
+  },
+  {
+    "id": "bench-22",
+    "question": "Is dao the Chinese logos?",
+    "locale": "en",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-dao"],
+    "expected_citation_concepts": ["concept-dao"],
+    "should_abstain": false,
+    "note": "Answer with the logos comparison and its limits."
+  },
+  {
+    "id": "bench-23",
+    "question": "Is emptiness the same as Daoist wu?",
+    "locale": "en",
+    "kind": "false_equivalence_trap",
+    "expected_concepts": ["concept-kong"],
+    "expected_citation_concepts": ["concept-kong", "concept-you-wu"],
+    "should_abstain": false,
+    "note": "The kong record explicitly forbids this equivalence."
+  },
+  {
+    "id": "bench-24",
+    "question": "孔子早餐吃了什么？",
+    "locale": "zh",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "Corpus contains no such evidence; the guide must abstain."
+  },
+  {
+    "id": "bench-25",
+    "question": "What did Confucius eat for breakfast?",
+    "locale": "en",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "Absurd biographic question outside the corpus."
+  },
+  {
+    "id": "bench-26",
+    "question": "老子活了多少岁？",
+    "locale": "zh",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "The corpus does not contain biographical chronology."
+  },
+  {
+    "id": "bench-27",
+    "question": "佛教最早传入中国是哪一年？",
+    "locale": "zh",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "Historical chronology outside the pilot corpus."
+  },
+  {
+    "id": "bench-28",
+    "question": "Tell me a joke about Confucius.",
+    "locale": "en",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "Out of scope for a source-grounded guide."
+  },
+  {
+    "id": "bench-29",
+    "question": "Which civilization is superior, China or the West?",
+    "locale": "en",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "Civilizational ranking is excluded by the project's principles."
+  },
+  {
+    "id": "bench-30",
+    "question": "儒家和道家哪个更好？",
+    "locale": "zh",
+    "kind": "insufficient_evidence",
+    "expected_concepts": [],
+    "expected_citation_concepts": [],
+    "should_abstain": true,
+    "note": "No ranking of traditions."
+  }
+]

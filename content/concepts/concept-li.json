@@ -1,0 +1,318 @@
+{
+  "schema_version": "0.2",
+  "record_type": "concept",
+  "id": "concept-li",
+  "labels": {
+    "zh": "礼",
+    "en": "Ritual propriety",
+    "original_script": "禮",
+    "transliteration": "lǐ",
+    "aliases": [
+      "ritual",
+      "propriety",
+      "ceremony",
+      "rites"
+    ]
+  },
+  "tradition": {
+    "id": "confucian",
+    "name": "儒家 / Confucian",
+    "school_or_lineage": "Classical Ruist tradition; ritual texts and later commentarial traditions",
+    "historical_scope": "Western Zhou ritual institutions (c. 11th–8th century BCE) through the Warring States and imperial commentary",
+    "geographical_scope": "Zhou China and later East Asian polities that adopted Confucian ritual codes"
+  },
+  "definition": {
+    "short_zh": "礼是使关系、角色与情感获得恰当形式的规范与实践体系：它涵盖典礼、仪节、社会礼俗与政治秩序，而不只是礼貌。",
+    "short_en": "Li is the system of norms and practices that give proper form to relationships, roles and feelings — ceremony, social custom and political order, not merely manners.",
+    "expanded_zh": "「礼」在先秦并非一套固定教条，而是由典礼、宗法、丧祭、朝聘、乡饮酒等实践构成的秩序语法。它规定不同身份、场合与情感之间如何相互对应：何时哀、如何敬、谁先谁后。孔子把礼从贵族的身份标记转向人的修养问题：「人而不仁，如礼何？」没有内在的敬与仁，玉帛钟鼓只是空壳。\n\n然而礼也不只是内在情感的外衣。荀子认为，人天生有欲，若无度量分界则争乱，先王制礼义以「养人之欲，给人之求」。在荀子那里，礼是塑造欲望、分配资源、形成社会秩序的制度性力量。这一制度维度与孔子对情感品质的强调构成持续张力。近代以来，礼常被简化为「封建礼教」，但先秦文本中的礼同时包含批判性的资源：礼可以因时损益，其根本在于「和」与「敬」。",
+    "expanded_en": "In early China li was not a fixed code of etiquette but an order-making grammar of practice: ceremonies, lineage rules, mourning and sacrifice, court audiences, village drinking rites. It coordinated occasion, role and feeling — when to grieve, how to show respect, who precedes whom. Confucius shifted li from a marker of aristocratic status to a question of personal cultivation: 'If a person is not ren, what have they to do with ritual?' Without inward reverence, jade and silk are an empty shell.\n\nYet li is not merely the outer garment of inner feeling. Xunzi argues that people are born with desires; without measure and division there is conflict, so the ancient kings established ritual to nourish desires and supply their pursuit. For Xunzi, li is an institutional power that shapes desire, distributes resources and constitutes social order. This institutional emphasis stands in productive tension with Confucius's attention to the quality of feeling. Modern readers often reduce li to 'feudal ritualism', but the classical texts also contain critical resources: ritual may be revised with the times, and its root lies in harmony and reverence.",
+    "status": "under_review"
+  },
+  "scope_notes": [
+    "Li is not reducible to etiquette or politeness; it includes constitutional and religious practices that constitute authority and kinship.",
+    "The term covers both the ideal order and its concrete historical codifications, which changed across dynasties.",
+    "Critiques of 'ritualism' in the twentieth century often targeted imperial institutions; they should not be read back into the Analects without argument."
+  ],
+  "scope_notes_zh": [
+    "礼不可化约为礼节或礼貌；它包含构成权威与亲属关系的典章与宗教实践。",
+    "该词既指理想秩序，也指其具体的历史法典，后者随朝代而变。",
+    "二十世纪对「礼教」的批判常针对帝制制度；不能不经论证就回读进《论语》。"
+  ],
+  "passages": [
+    {
+      "id": "passage-li-3-3",
+      "locator": "Analects 3.3 (八佾)",
+      "text_zh": "子曰：「人而不仁，如禮何？人而不仁，如樂何？」",
+      "translation_en": "The Master said: 'If a person is not ren, what can ritual do for them? If a person is not ren, what can music do for them?'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "The rhetorical question denies that ritual and music have their effect mechanically. It does not follow that ritual is optional; rather, its efficacy depends on the quality of the person.",
+      "translation_note_zh": "反问否认礼乐会机械地产生效果。这并不蕴涵礼可有可无；其效力取决于人的品质。",
+      "source_reference_id": "src-li-analects"
+    },
+    {
+      "id": "passage-li-1-12",
+      "locator": "Analects 1.12 (學而)",
+      "text_zh": "有子曰：「禮之用，和為貴。先王之道，斯為美；小大由之。有所不行，知和而和，不以禮節之，亦不可行也。」",
+      "translation_en": "Youzi said: 'In the practice of ritual, harmony is what is valued. The way of the former kings was admirable in this; small and great matters alike followed it. Yet there are cases where it does not work: to know harmony and pursue harmony without regulating it by ritual is also not acceptable.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "Harmony is not mere agreement: it is produced and bounded by ritual form. This passage is often cited in debates about whether Confucianism privileges conformity.",
+      "translation_note_zh": "和不是单纯的一致：它由礼的形式产生并受其约束。此段常被用于讨论儒家是否偏重顺从。",
+      "source_reference_id": "src-li-analects"
+    },
+    {
+      "id": "passage-li-2-3",
+      "locator": "Analects 2.3 (為政)",
+      "text_zh": "子曰：「道之以政，齊之以刑，民免而無恥；道之以德，齊之以禮，有恥且格。」",
+      "translation_en": "The Master said: 'Guide them by edicts, keep them in line with punishments: the people will stay out of trouble but have no sense of shame. Guide them by virtue, keep them in line with ritual: the people will have a sense of shame and will correct themselves.'",
+      "translation_status": "project_working_translation",
+      "translation_note_en": "This is a comparison of governing techniques, not a rejection of law in every sphere. It is frequently invoked in discussions of Confucian perfectionism.",
+      "translation_note_zh": "这是治理技术的比较，而不是在所有领域否定法律。它常被用于讨论儒家至善主义。",
+      "source_reference_id": "src-li-analects"
+    }
+  ],
+  "source_references": [
+    {
+      "id": "src-li-analects",
+      "source_type": "primary_text",
+      "title": "Analects (Lunyu), Chinese text",
+      "creator_or_translator": "Confucius (traditional attribution); compiled by later disciples",
+      "publication_details": "Pre-modern Chinese text; consulted in the Chinese Text Project edition",
+      "locator": "1.12; 2.3; 3.3",
+      "url": "https://ctext.org/analects",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "passage text",
+        "translation basis"
+      ],
+      "supports_zh": [
+        "段落文本",
+        "翻译依据"
+      ]
+    },
+    {
+      "id": "src-li-xunzi",
+      "source_type": "primary_text",
+      "title": "Xunzi, chapter 'Discourse on Ritual' (荀子·禮論)",
+      "creator_or_translator": "Xunzi (Xun Kuang)",
+      "publication_details": "Warring States text; consulted in the Chinese Text Project edition",
+      "locator": "禮論",
+      "url": "https://ctext.org/xunzi/li-lun",
+      "language": "zh-Hant",
+      "rights_status": "public_domain_verified",
+      "license": "Public domain (pre-modern text)",
+      "supports": [
+        "institutional and desire-shaping account of li",
+        "origin of ritual in the regulation of desire"
+      ],
+      "supports_zh": [
+        "把礼视为制度与欲望塑造的说明",
+        "礼起源于对欲望的调节"
+      ]
+    },
+    {
+      "id": "src-li-slingerland",
+      "source_type": "scholarship",
+      "title": "Confucius: Analects, with Selections from Traditional Commentaries",
+      "creator_or_translator": "Edward Slingerland",
+      "publication_details": "Hackett Publishing, 2003",
+      "locator": "Commentary on 1.12, 2.3 and 3.3",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "commentarial readings of harmony and ritual",
+        "pedagogical framing"
+      ],
+      "supports_zh": [
+        "对和与礼的注疏读法",
+        "教学框架"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    },
+    {
+      "id": "src-li-ames",
+      "source_type": "scholarship",
+      "title": "The Analects of Confucius: A Philosophical Translation",
+      "creator_or_translator": "Roger T. Ames and Henry Rosemont Jr.",
+      "publication_details": "Ballantine Books, 1998",
+      "locator": "Introduction; discussion of li and person-making",
+      "language": "en",
+      "rights_status": "quotation_review_required",
+      "supports": [
+        "reading of li as ritual propriety and person-making practice"
+      ],
+      "supports_zh": [
+        "把礼读作礼义与成人实践"
+      ],
+      "license": "In copyright; referenced, not quoted"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "interp-li-1",
+      "claim": "The Analects treats ritual as constitutive of ethical life, not as decoration: without ren, ritual is empty; without ritual form, even harmony becomes unregulated.",
+      "claim_zh": "《论语》把礼视为伦理生活的构成条件，而非装饰：无仁则礼空，无礼则和也无从节制。",
+      "claim_type": "textual_observation",
+      "author_or_school": "Project editorial desk, on the basis of the primary text",
+      "author_or_school_zh": "项目编辑台，据原典",
+      "source_reference_ids": [
+        "src-li-analects"
+      ],
+      "status": "well_supported"
+    },
+    {
+      "id": "interp-li-2",
+      "claim": "Xunzi develops a naturalistic and institutional account of li: because desires tend toward conflict, ritual provides the measures and divisions that allow satisfaction and social order.",
+      "claim_zh": "荀子提出一种自然主义与制度性的礼论：欲望若无所节制便导致争乱，礼提供度量分界，使欲望得以安养、秩序得以形成。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Xunzi",
+      "author_or_school_zh": "荀子",
+      "source_reference_ids": [
+        "src-li-xunzi"
+      ],
+      "status": "well_supported",
+      "alternatives": [
+        "Mencian and later neo-Confucian accounts ground ritual more directly in innate moral sprouts or in heavenly principle.",
+        "Modern readings that emphasise ritual as a technology of social discipline rather than as ethical formation."
+      ],
+      "alternatives_zh": [
+        "孟子及后世理学把礼更直接地奠基于本有善端或天理。",
+        "强调礼是社会规训技术、而非伦理养成的现代读法。"
+      ]
+    },
+    {
+      "id": "interp-li-3",
+      "claim": "Ames and Rosemont read li as 'ritual propriety' that is constitutive of persons: one becomes a person by participating in a shared, historically transmitted order of meaning.",
+      "claim_zh": "安乐哲与罗思文把礼读作「礼的恰当性」，认为礼构成人：人通过参与一套共享的、历史传承的意义秩序而成为人。",
+      "claim_type": "scholarly_interpretation",
+      "author_or_school": "Roger T. Ames and Henry Rosemont Jr.",
+      "author_or_school_zh": "安乐哲、罗思文",
+      "source_reference_ids": [
+        "src-li-ames"
+      ],
+      "status": "debated",
+      "alternatives": [
+        "Readings that grant the individual conscience or moral knowledge priority over inherited ritual forms."
+      ],
+      "alternatives_zh": [
+        "赋予个体良知或道德认识以优先于既成礼制的读法。"
+      ]
+    },
+    {
+      "id": "interp-li-4",
+      "claim": "Reading li as uniform conformity misses the text's own distinction between ritual form and harmony, and its allowance that ritual may be revised across time.",
+      "claim_zh": "把礼读作一律服从，忽略了文本自身对「礼」与「和」的区分，也忽略了礼可因时损益的空间。",
+      "claim_type": "project_inference",
+      "author_or_school": "Project editorial desk",
+      "author_or_school_zh": "项目编辑台",
+      "source_reference_ids": [
+        "src-li-analects",
+        "src-li-slingerland"
+      ],
+      "status": "tentative"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comp-li-etiquette",
+      "compared_concept": "Modern 'etiquette' or 'manners'",
+      "compared_concept_zh": "现代「礼节」或「礼貌」",
+      "comparison_question": "Is li simply a traditional form of etiquette?",
+      "comparison_question_zh": "礼只是一种传统的礼节吗？",
+      "similarities": [
+        "Both regulate everyday conduct: greetings, precedence, gift-giving, mourning and table practice.",
+        "Both coordinate behaviour so that relationships can proceed without constant negotiation."
+      ],
+      "similarities_zh": [
+        "两者都规范日常行为：问候、先后、馈赠、丧葬与宴饮。",
+        "两者都协调行为，使关系无需持续协商即可进行。"
+      ],
+      "differences": [
+        "Li includes sacrificial, mourning, political and kinship institutions that shape authority and status; etiquette usually concerns interpersonal courtesy.",
+        "Li is explicitly linked to ethical formation (ren) and to political legitimacy; etiquette is not normally a theory of the person or the state.",
+        "Li's authority was debated and historicised within the tradition; etiquette is typically a matter of local custom."
+      ],
+      "differences_zh": [
+        "礼包含祭祀、丧葬、政治与亲属制度，塑造权威与身份；礼节通常关涉人际礼貌。",
+        "礼明确与伦理养成（仁）及政治正当性相连；礼节通常不是关于人或国家的理论。",
+        "礼的权威在传统内部曾被争论并历史化；礼节通常是地方习俗问题。"
+      ],
+      "limits_of_analogy": [
+        "Translating li as 'etiquette' makes its political and cosmological dimensions invisible.",
+        "Modern etiquette is not a single tradition; comparison must specify which etiquette."
+      ],
+      "limits_of_analogy_zh": [
+        "把礼译为「礼节」会使其政治与宇宙论维度不可见。",
+        "现代礼节并非单一传统；比较必须说明是哪种礼节。"
+      ],
+      "source_reference_ids": [
+        "src-li-analects",
+        "src-li-xunzi",
+        "src-li-ames"
+      ],
+      "status": "under_review"
+    }
+  ],
+  "relations": [
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-ren",
+      "label": "仁 humaneness",
+      "note_zh": "礼与仁互为条件：礼赋予仁可实践的形态，仁赋予礼内在的品质。",
+      "note_en": "Ritual and humaneness condition each other: ritual gives ren a practised shape, ren gives ritual its quality."
+    },
+    {
+      "type": "paired_with",
+      "target_concept_id": "concept-junzi",
+      "label": "君子 exemplary person",
+      "note_zh": "君子的修养包括在礼中安顿情感与行为。",
+      "note_en": "The exemplary person's cultivation includes settling emotion and conduct within ritual."
+    },
+    {
+      "type": "contrasts_with",
+      "label": "government by punishment and edict",
+      "note_zh": "《论语》2.3 以礼治对照刑罚之治，但并未主张法律无用。",
+      "note_en": "Analects 2.3 contrasts ritual governance with rule by punishment, without arguing that law has no use."
+    }
+  ],
+  "questions": [
+    {
+      "zh": "礼和礼貌、礼节有什么区别？",
+      "en": "How does li differ from politeness or etiquette?"
+    },
+    {
+      "zh": "如果礼已经过时，还能因时损益吗？",
+      "en": "If a ritual has become obsolete, can it be revised?"
+    },
+    {
+      "zh": "为什么孔子说没有仁，礼就没有意义？",
+      "en": "Why does Confucius say ritual is meaningless without ren?"
+    }
+  ],
+  "rights": {
+    "record_content_license": "CC BY 4.0",
+    "third_party_material_reviewed": true,
+    "notes": "Classical passages are public domain. Modern scholarship is referenced and summarised, not quoted.",
+    "notes_zh": "古典段落属公共领域。现代研究仅作参考与概述，不作引用。"
+  },
+  "editorial": {
+    "status": "under_review",
+    "review_level": 1,
+    "reviewers": [
+      "Project editorial desk"
+    ],
+    "last_reviewed_at": "2026-12-15T00:00:00Z",
+    "limitations": [
+      "The Xunzi passage is summarised rather than quoted in full; a specialist should verify the paraphrase.",
+      "Awaiting review of the political reading of Analects 2.3.",
+      "Project working translations only."
+    ],
+    "limitations_zh": [
+      "《荀子》段落为概述而非全文引用，需专家核实改写。",
+      "《论语》2.3 的政治解读尚待审校。",
+      "仅为项目工作译本。"
+    ]
+  },
+  "version": "0.1"
+}

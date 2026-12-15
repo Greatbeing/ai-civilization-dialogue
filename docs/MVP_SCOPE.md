@@ -61,6 +61,18 @@ These are candidates, not settled definitions. Identify Buddhist school, textual
 - No copyrighted source text is published without a documented rights basis.
 - Basic accessibility, privacy, security and abuse-reporting checks pass.
 
+## Implementation status (2026-12-15)
+
+| MVP requirement | Status in the research preview |
+| --- | --- |
+| Curated concept pages | Implemented for 12 records; all at L1 editorial review, none at specialist review. |
+| Grounded AI guide | Implemented as deterministic retrieval + composition with citation validation and abstention. No generative model is used. |
+| Contribution workflow | Implemented as a demo state machine persisted to a local JSON file; no authentication or production moderation. |
+| Multilingual foundation | Implemented: zh/en routes, records, navigation, editorial metadata and a locale proxy. |
+| Trust and accessibility | Implemented: status badges, source ledger, AI disclosure, keyboard search palette, semantic headings, skip link. A formal accessibility audit has not been run. |
+| New user completes the journey unaided | **Not yet tested.** Requires the pilot study described under Validation. |
+| Security, privacy and abuse checks | **Incomplete.** The demo store, rate limiting and hosting model are not production-grade. |
+
 ## Validation
 Test with readers familiar and unfamiliar with each tradition, bilingual readers, translators and people from distinct cultural or educational backgrounds. Measure task completion, comprehension gain, misinterpretations, citation use, perceived fairness and trust.
 
