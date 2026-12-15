@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { BrandMark } from "@/components/brand-mark";
+
 import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/instrument-sans";
 import "@fontsource-variable/noto-sans-sc";
@@ -30,9 +32,7 @@ export default function GlobalNotFound() {
         />
         <main className="wrap flex min-h-screen flex-col justify-center py-16">
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center bg-vermilion font-serif text-[15px] text-paper">
-              東西
-            </span>
+            <BrandMark size={42} />
             <div>
               <p className="font-serif text-[15px] leading-none">东西会客厅</p>
               <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.12em] text-ink-3">
