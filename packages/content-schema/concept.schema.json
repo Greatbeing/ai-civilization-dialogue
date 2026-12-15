@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "East-West Commons Concept Record",
+  "description": "A source-grounded, versioned concept record. Interpretations and comparisons must remain distinguishable from primary-source claims.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "id",
+    "labels",
+    "tradition",
+    "definition",
+    "source_references",
+    "interpretations",
+    "comparisons",
+    "rights",
+    "editorial",
+    "version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "record_type": {
+      "const": "concept"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^concept-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "zh",
+        "en"
+      ],
+      "properties": {
+        "zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_script": {
+          "type": "string"
+        },
+        "transliteration": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "tradition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "school_or_lineage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "historical_scope": {
+          "type": "string"
+        },
+        "geographical_scope": {
+          "type": "string"
+        }
+      }
+    },
+    "definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "short_zh",
+        "short_en",
+        "status"
+      ],
+      "properties": {
+        "short_zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "short_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expanded_zh": {
+          "type": "string"
+        },
+        "expanded_en": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "under_review",
+            "reviewed"
+          ]
+        }
+      }
+    },
+    "scope_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_type",
+          "title",
+          "rights_status",
+          "supports"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_type": {
+            "enum": [
+              "primary_text",
+              "critical_edition",
+              "translation",
+              "scholarship",
+              "institutional_source",
+              "practitioner_testimony",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "creator_or_translator": {
+            "type": "string"
+          },
+          "publication_details": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "language": {
+            "type": "string"
+          },
+          "rights_status": {
+            "enum": [
+              "public_domain_verified",
+              "open_license_verified",
+              "permission_granted",
+              "quotation_review_required",
+              "restricted",
+              "unknown"
+            ]
+          },
+          "license": {
+            "type": "string"
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "interpretations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "claim",
+          "claim_type",
+          "source_reference_ids",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim_type": {
+            "enum": [
+              "textual_observation",
+              "scholarly_interpretation",
+              "traditional_interpretation",
+              "project_inference",
+              "pedagogical_paraphrase"
+            ]
+          },
+          "author_or_school": {
+            "type": "string"
+          },
+          "source_reference_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "enum": [
+              "well_supported",
+              "debated",
+              "tentative",
+              "needs_review"
+            ]
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "compared_concept",
+          "comparison_question",
+          "similarities",
+          "differences",
+          "limits_of_analogy",
+          "source_reference_ids",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "compared_concept": {
+            "type": "string",
+            "minLength": 1
+          },
+          "comparison_question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "similarities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "differences": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limits_of_analogy": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "source_reference_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "under_review",
+              "reviewed",
+              "contested"
+            ]
+          }
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_content_license",
+        "third_party_material_reviewed"
+      ],
+      "properties": {
+        "record_content_license": {
+          "type": "string"
+        },
+        "third_party_material_reviewed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "review_level"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "needs_sources",
+            "under_review",
+            "approved",
+            "published",
+            "contested",
+            "needs_revision",
+            "withdrawn"
+          ]
+        },
+        "review_level": {
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "reviewers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "last_reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+(?:\\.[0-9]+)?$"
+    }
+  }
+}
