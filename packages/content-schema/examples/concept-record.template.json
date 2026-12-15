@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1",
+  "record_type": "concept",
+  "id": "concept-example",
+  "labels": {
+    "zh": "待填写",
+    "en": "To be completed",
+    "original_script": "",
+    "transliteration": "",
+    "aliases": []
+  },
+  "tradition": {
+    "id": "tradition-to-be-confirmed",
+    "name": "待核实",
+    "school_or_lineage": null,
+    "historical_scope": "待研究",
+    "geographical_scope": "待研究"
+  },
+  "definition": {
+    "short_zh": "待研究与审校",
+    "short_en": "Research and review pending",
+    "expanded_zh": "",
+    "expanded_en": "",
+    "status": "draft"
+  },
+  "scope_notes": [
+    "This is a blank template, not a factual or scholarly claim."
+  ],
+  "source_references": [],
+  "interpretations": [],
+  "comparisons": [],
+  "rights": {
+    "record_content_license": "pending project licence decision",
+    "third_party_material_reviewed": false,
+    "notes": "Do not add copyrighted material until rights are verified."
+  },
+  "editorial": {
+    "status": "draft",
+    "review_level": 0,
+    "reviewers": [],
+    "limitations": [
+      "Not for publication; complete sources and expert review first."
+    ]
+  },
+  "version": "0.1"
+}
