@@ -1,0 +1,46 @@
+name: Research or content review
+description: Suggest a source, correction, translation note or interpretation review
+title: "[Research]: "
+labels: []
+body:
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Contribution type
+      options:
+        - New source or bibliography
+        - Source correction
+        - Translation comparison
+        - Concept explanation
+        - Cross-cultural comparison
+        - Historical or contextual correction
+        - AI answer evaluation
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim or passage to review
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Evidence and source details
+      description: Provide edition, author/translator, publication details and a stable URL or identifier where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: Interpretation, uncertainty and alternative readings
+      description: Distinguish source text, interpretation, analogy and your own inference.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Rights and attribution
+      description: State the rights status of any proposed quotation, translation or dataset.
+    validations:
+      required: true
