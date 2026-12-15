@@ -2,12 +2,17 @@
 
 This roadmap is outcome-based. Re-estimate scope after each validation gate. The long-term ambition is global reach; the near-term objective is a trustworthy, useful pilot.
 
-## Phase 0 — Foundation (now)
-Outcomes: brand and product positioning; product vision and MVP boundaries; research, content, technical and governance standards; collaboration workflow; licensing and visibility decisions recorded.
+## Phase 0 — Foundation (completed: 2026-12-15)
+- Brand and product positioning established.
+- Product vision and MVP boundaries documented.
+- Research, content, technical and governance standards drafted.
+- Contribution workflow and repository templates added.
+- Apache-2.0 and CC BY 4.0 selected and documented.
+- Repository made public and verified.
 
-Exit gate: project lead reviews key product and governance decisions.
+Exit gate: foundation documents and public repository are available. Application features are not yet implemented.
 
-## Phase 1 — Discovery and schema (weeks 1–4)
+## Phase 1 — Discovery and schema (current)
 - Interview 10–15 prospective users across learner, bilingual, educator/researcher and developer groups.
 - Test brand comprehension with Chinese and English speakers.
 - Create three fully sourced concept records from different pilot traditions.
@@ -15,9 +20,9 @@ Exit gate: project lead reviews key product and governance decisions.
 - Build a 30–50 question benchmark, including ambiguity and insufficient-evidence cases.
 - Decide first deployment and technology stack after a small technical spike.
 
-Exit gate: clear first user, problem, journey and quality workflow.
+Exit gate: clear first user, problem, journey and quality workflow; schema validated against real records.
 
-## Phase 2 — Working vertical slice (weeks 5–8)
+## Phase 2 — Working vertical slice
 - Deliver a responsive concept page.
 - Add source and translation records with rights metadata.
 - Implement search and an AI guide limited to approved sources.
@@ -27,7 +32,7 @@ Exit gate: clear first user, problem, journey and quality workflow.
 
 Exit gate: internal users complete explore–read–compare–ask–contribute.
 
-## Phase 3 — Closed pilot (weeks 9–12)
+## Phase 3 — Closed pilot
 - Expand to 12–20 reviewed concepts if reviewer capacity permits.
 - Test with a small, diverse group.
 - Measure comprehension gain, citation precision, unsupported claims, usability and moderation load.
@@ -35,16 +40,16 @@ Exit gate: internal users complete explore–read–compare–ask–contribute.
 
 Exit gate: evidence of learning value and sustainable review.
 
-## Phase 4 — Public beta and developer opening (months 4–6)
-- Resolve repository visibility, licences and contributor terms.
-- Open repository and issue/discussion channels after safeguards are ready.
-- Publish contribution templates, schema/API documentation and starter tasks.
+## Phase 4 — Public beta and developer ecosystem
+- Recruit external contributors through public issues and pull requests.
+- Publish stable schema/API documentation and starter tasks.
 - Add localization and accessibility improvements.
-- Invite a first external contributor cohort.
+- Establish multilingual review and moderation operations before opening user dialogue features.
+- Invite an initial external contributor cohort and document onboarding friction.
 
-Exit gate: external contributors can land a change without private hand-holding.
+Exit gate: external contributors can complete and merge a contribution without private hand-holding; moderation and editorial processes are sustainable.
 
-## Phase 5 — Ecosystem growth (months 7–12)
+## Phase 5 — Ecosystem growth
 - Add learning paths and traditions based on demand and review capacity.
 - Introduce public APIs or export formats where stable.
 - Establish working groups and maintainer succession.
