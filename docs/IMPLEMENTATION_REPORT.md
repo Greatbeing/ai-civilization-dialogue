@@ -81,14 +81,14 @@ All commands were run locally on 2026-12-15.
 | Dialogue page, unconfigured server | Renders `审校写入关闭` / closed-state copy |
 | Dialogue page, configured server | Renders the single-operator-credential state |
 | Browser QA, dialogue page at 1440 px and 390 px | No console errors, no horizontal overflow, closed notice present; token field absent when unconfigured |
+| CI workflow | `verify` passed on push run `49522901546` and pull-request run `49522934346` (typecheck, 50 tests, production build) |
 
 The manual review probe created one temporary contribution in `apps/web/.data/`; that directory was deleted after the probe. The test token was a local literal and was never committed.
 
 Not verified in this environment:
 
-- GitHub Actions execution of the new workflows (the branch must be pushed; the PR run is the first observation).
+- The **Pages deployment** after this change (requires merge to `main`); CI verification is confirmed, but the main-only deploy path has not run for this commit.
 - Branch protection settings (403 from the integration token).
-- A live Pages redeploy after this change (requires merge to `main`).
 - External accessibility, security or scholarly review.
 - A full browser visual regression across all changed routes; the dialogue page was checked in a real browser at desktop and mobile widths, and the configured state was checked in server-rendered HTML.
 
